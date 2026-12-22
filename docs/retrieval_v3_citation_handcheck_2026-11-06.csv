@@ -1,0 +1,11 @@
+change_id,category,topic,current_chunk_id,prior_chunk_id,verdict,reason
+JPM_2024Q3_system_140,6,Consumer deposit balances,JPM_2024Q3_2024-10-11_hf_kurry#0002,JPM_2024Q2_2024-07-12_hf_kurry#0013,partial,"Both chunks discuss deposit trends; current source supports stabilization, but not the later tailwind claimed."
+JPM_2024Q3_system_141,6,Duration extension and NII,JPM_2024Q3_2024-10-11_hf_kurry#0016,JPM_2024Q2_2024-07-12_hf_kurry#0034,partial,"Current source supports conditional NII neutrality; prior source expresses duration caution, not the specific risk/timing stance claimed."
+JPM_2024Q3_system_142,6,Buybacks / capital return,JPM_8-K_2024-10-11_0000019617-24-000555_EX-99.2#0034,JPM_2024Q2_2024-07-12_hf_kurry#0057,wrong,"Current citation is a repurchase-authorization footnote, not management commentary on valuation, patience, or repurchase pace."
+JPM_2024Q3_system_143,7,Non-bank market makers and market structure risk,JPM_2024Q3_2024-10-11_hf_kurry#0061,,ok,"Current chunk explicitly discusses non-bank market makers, changing market structure, and regulatory-perimeter risk."
+JPM_2024Q3_system_144,8,Dimon government service,JPM_2024Q3_2024-10-11_hf_kurry#0053,,ok,Current analyst question directly concerns possible government service.
+JPM_2024Q3_system_145,8,Private label credit card,JPM_2024Q3_2024-10-11_hf_kurry#0082,,ok,Current analyst question directly raises private-label credit cards.
+JPM_2024Q3_system_146,8,Year-end market liquidity and QT risk,JPM_2024Q3_2024-10-11_hf_kurry#0063,,ok,Current analyst question explicitly addresses year-end liquidity and QT timing.
+JPM_2024Q3_system_147,8,Non-bank market makers disrupting fixed income trading,JPM_2024Q3_2024-10-11_hf_kurry#0060,,ok,Current analyst question directly addresses non-bank market makers and fixed-income disruption.
+JPM_2024Q3_system_148,8,2025 expense growth and investment priorities,JPM_2024Q3_2024-10-11_hf_kurry#0012,,ok,Current analyst question asks about expense deployment and investment priorities for next year.
+JPM_2024Q3_system_149,8,Preferred yield curve shape for NII,JPM_2024Q3_2024-10-11_hf_kurry#0023,,ok,Current analyst question contrasts rate-cut and curve-shape scenarios for bank NII.

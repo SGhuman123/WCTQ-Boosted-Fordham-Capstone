@@ -1,0 +1,172 @@
+ticker,quarter,missing,priority
+BAC,2026Q3,transcript,0 held-out (development bank)
+BNY,2026Q3,transcript,0 held-out (development bank)
+COF,2026Q3,transcript,0 held-out (development bank)
+GS,2026Q3,transcript,0 held-out (development bank)
+HBAN,2026Q3,transcript,0 held-out (development bank)
+JPM,2026Q3,transcript,0 held-out (development bank)
+KEY,2026Q3,transcript,0 held-out (development bank)
+MTB,2026Q3,transcript,0 held-out (development bank)
+TFC,2026Q3,transcript,0 held-out (development bank)
+USB,2026Q3,transcript,0 held-out (development bank)
+C,2026Q3,transcript,0 held-out test (test bank)
+CFG,2026Q3,transcript,0 held-out test (test bank)
+FITB,2026Q3,transcript,0 held-out test (test bank)
+MS,2026Q3,transcript,0 held-out test (test bank)
+NTRS,2026Q3,transcript,0 held-out test (test bank)
+PNC,2026Q3,transcript,0 held-out test (test bank)
+RF,2026Q3,transcript,0 held-out test (test bank)
+SCHW,2026Q3,transcript,0 held-out test (test bank)
+STT,2026Q3,transcript,0 held-out test (test bank)
+WFC,2026Q3,transcript,0 held-out test (test bank)
+C,2023Q4,deck,1 development
+C,2024Q1,deck,1 development
+C,2024Q2,deck,1 development
+C,2024Q3,deck,1 development
+C,2024Q4,deck,1 development
+COF,2023Q4,deck,1 development
+COF,2024Q1,deck,1 development
+COF,2024Q2,deck,1 development
+COF,2024Q3,deck,1 development
+COF,2024Q4,deck,1 development
+HBAN,2023Q4,deck,1 development
+HBAN,2024Q1,deck,1 development
+HBAN,2024Q2,deck,1 development
+HBAN,2024Q3,deck,1 development
+HBAN,2024Q4,deck,1 development
+MS,2024Q1,deck,1 development
+MS,2024Q2,deck,1 development
+MS,2024Q3,deck,1 development
+SCHW,2023Q4,deck,1 development
+SCHW,2024Q1,deck,1 development
+SCHW,2024Q2,deck,1 development
+SCHW,2024Q3,deck,1 development
+SCHW,2024Q4,deck,1 development
+C,2026Q2,transcript,1 prior quarter for test
+C,2026Q2,deck,1 prior quarter for test
+CFG,2026Q2,transcript,1 prior quarter for test
+FITB,2026Q2,transcript,1 prior quarter for test
+MS,2026Q2,transcript,1 prior quarter for test
+MS,2026Q2,deck,1 prior quarter for test
+NTRS,2026Q2,transcript,1 prior quarter for test
+PNC,2026Q2,transcript,1 prior quarter for test
+RF,2026Q2,transcript,1 prior quarter for test
+SCHW,2026Q2,transcript,1 prior quarter for test
+SCHW,2026Q2,deck,1 prior quarter for test
+STT,2026Q2,transcript,1 prior quarter for test
+WFC,2026Q2,transcript,1 prior quarter for test
+BAC,2025Q2,transcript,2 recent history
+BAC,2025Q3,transcript,2 recent history
+BAC,2025Q4,transcript,2 recent history
+BAC,2026Q1,transcript,2 recent history
+BAC,2026Q2,transcript,2 recent history
+BNY,2025Q2,transcript,2 recent history
+BNY,2025Q3,transcript,2 recent history
+BNY,2025Q4,transcript,2 recent history
+BNY,2026Q1,transcript,2 recent history
+BNY,2026Q2,transcript,2 recent history
+C,2025Q1,deck,2 recent history
+C,2025Q2,transcript,2 recent history
+C,2025Q2,deck,2 recent history
+C,2025Q3,transcript,2 recent history
+C,2025Q3,deck,2 recent history
+C,2025Q4,transcript,2 recent history
+C,2025Q4,deck,2 recent history
+C,2026Q1,transcript,2 recent history
+C,2026Q1,deck,2 recent history
+CFG,2025Q2,transcript,2 recent history
+CFG,2025Q3,transcript,2 recent history
+CFG,2025Q4,transcript,2 recent history
+CFG,2026Q1,transcript,2 recent history
+COF,2025Q1,deck,2 recent history
+COF,2025Q2,transcript,2 recent history
+COF,2025Q2,deck,2 recent history
+COF,2025Q3,transcript,2 recent history
+COF,2025Q3,deck,2 recent history
+COF,2025Q4,transcript,2 recent history
+COF,2025Q4,deck,2 recent history
+COF,2026Q1,transcript,2 recent history
+COF,2026Q1,deck,2 recent history
+COF,2026Q2,transcript,2 recent history
+COF,2026Q2,deck,2 recent history
+FITB,2025Q2,transcript,2 recent history
+FITB,2025Q3,transcript,2 recent history
+FITB,2025Q4,transcript,2 recent history
+FITB,2026Q1,transcript,2 recent history
+GS,2025Q2,transcript,2 recent history
+GS,2025Q3,transcript,2 recent history
+GS,2025Q4,transcript,2 recent history
+GS,2026Q1,transcript,2 recent history
+GS,2026Q2,transcript,2 recent history
+HBAN,2025Q1,deck,2 recent history
+HBAN,2025Q2,transcript,2 recent history
+HBAN,2025Q3,transcript,2 recent history
+HBAN,2025Q3,deck,2 recent history
+HBAN,2025Q4,transcript,2 recent history
+HBAN,2025Q4,deck,2 recent history
+HBAN,2026Q1,transcript,2 recent history
+HBAN,2026Q1,deck,2 recent history
+HBAN,2026Q2,transcript,2 recent history
+HBAN,2026Q2,deck,2 recent history
+JPM,2025Q2,transcript,2 recent history
+JPM,2025Q3,transcript,2 recent history
+JPM,2025Q4,transcript,2 recent history
+JPM,2026Q1,transcript,2 recent history
+JPM,2026Q2,transcript,2 recent history
+KEY,2025Q2,transcript,2 recent history
+KEY,2025Q3,transcript,2 recent history
+KEY,2025Q4,transcript,2 recent history
+KEY,2026Q1,transcript,2 recent history
+KEY,2026Q2,transcript,2 recent history
+MS,2025Q1,deck,2 recent history
+MS,2025Q2,transcript,2 recent history
+MS,2025Q2,deck,2 recent history
+MS,2025Q3,transcript,2 recent history
+MS,2025Q3,deck,2 recent history
+MS,2025Q4,transcript,2 recent history
+MS,2026Q1,transcript,2 recent history
+MS,2026Q1,deck,2 recent history
+MTB,2025Q2,transcript,2 recent history
+MTB,2025Q3,transcript,2 recent history
+MTB,2025Q4,transcript,2 recent history
+MTB,2026Q1,transcript,2 recent history
+MTB,2026Q2,transcript,2 recent history
+NTRS,2025Q2,transcript,2 recent history
+NTRS,2025Q3,transcript,2 recent history
+NTRS,2025Q4,transcript,2 recent history
+NTRS,2026Q1,transcript,2 recent history
+PNC,2025Q2,transcript,2 recent history
+PNC,2025Q3,transcript,2 recent history
+PNC,2025Q4,transcript,2 recent history
+PNC,2026Q1,transcript,2 recent history
+RF,2025Q2,transcript,2 recent history
+RF,2025Q3,transcript,2 recent history
+RF,2025Q4,transcript,2 recent history
+RF,2026Q1,transcript,2 recent history
+SCHW,2025Q1,deck,2 recent history
+SCHW,2025Q2,transcript,2 recent history
+SCHW,2025Q2,deck,2 recent history
+SCHW,2025Q3,transcript,2 recent history
+SCHW,2025Q3,deck,2 recent history
+SCHW,2025Q4,transcript,2 recent history
+SCHW,2025Q4,deck,2 recent history
+SCHW,2026Q1,transcript,2 recent history
+SCHW,2026Q1,deck,2 recent history
+STT,2025Q2,transcript,2 recent history
+STT,2025Q3,transcript,2 recent history
+STT,2025Q4,transcript,2 recent history
+STT,2026Q1,transcript,2 recent history
+TFC,2025Q2,transcript,2 recent history
+TFC,2025Q3,transcript,2 recent history
+TFC,2025Q4,transcript,2 recent history
+TFC,2026Q1,transcript,2 recent history
+TFC,2026Q2,transcript,2 recent history
+USB,2025Q2,transcript,2 recent history
+USB,2025Q3,transcript,2 recent history
+USB,2025Q4,transcript,2 recent history
+USB,2026Q1,transcript,2 recent history
+USB,2026Q2,transcript,2 recent history
+WFC,2025Q2,transcript,2 recent history
+WFC,2025Q3,transcript,2 recent history
+WFC,2025Q4,transcript,2 recent history
+WFC,2026Q1,transcript,2 recent history

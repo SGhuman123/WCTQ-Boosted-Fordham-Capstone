@@ -1,0 +1,21 @@
+ticker,release_exhibit,supplement_exhibit,deck_exhibit,notes,quarters_checked
+JPM,EX-99.1,EX-99.2,EX-99 (separate 7.01 8-K),Deck filed same day in a separate Item 7.01 8-K.,10
+BAC,EX-99.1,EX-99.3,EX-99.2,Supplement is EX-99.3 and deck EX-99.2 (reverse of the usual order).,10
+GS,EX-99.1,not filed,EX-99.2,No financial supplement on EDGAR; KPIs from release tables.,10
+BNY,EX-99.1,EX-99.2,EX-99.3,Standard layout.,10
+USB,EX-99.1,EX-99.2,EX-99.3,Standard layout.,10
+TFC,EX-99.1,EX-99.2,EX-99.3,Standard layout.,10
+MTB,EX-99.1,not filed,EX-99.2,No financial supplement on EDGAR; deck EX-99.2 in 9/10 quarters (EX-99 once).,10
+HBAN,EX-99.1,EX-99.2,mostly not filed,"Deck on EDGAR in 1/10 quarters (EX-99.2, same number as the supplement): use IR site. Supplement EX-99.2 in 9/10 quarters.",10
+KEY,EX-99.1,EX-99.3,EX-99.2,Supplement is EX-99.3 and deck EX-99.2 (reverse of the usual order).,10
+COF,EX-99.1,EX-99.2,not filed,No deck on EDGAR: use IR site.,10
+C,EX-99.1,EX-99.2,not filed,No deck on EDGAR: use IR site.,10
+WFC,EX-99.1,EX-99.2,EX-99.3,Standard layout.,10
+MS,EX-99.1,EX-99.2,EX-99.3 (2/10 quarters),Deck on EDGAR only in 2/10 quarters (v2: Q4 only): use IR site.,10
+STT,EX-99.1,EX-99.2,EX-99.3,Standard layout.,10
+NTRS,EX-99.1,EX-99.3,EX-99.2,Supplement is EX-99.3 and deck EX-99.2 (reverse of the usual order).,10
+PNC,EX-99.1,EX-99.2,EX-99.1 (separate 7.01 8-K),Deck filed same day as EX-99.1 of a separate Item 7.01 8-K; do not confuse with the release EX-99.1.,10
+FITB,EX-99.1,not filed,EX-99.2,No financial supplement on EDGAR; KPIs from release tables.,10
+RF,EX-99.1,EX-99.2,EX-99.3,Standard layout.,10
+CFG,EX-99.1,EX-99.3,EX-99.2,"Supplement EX-99.3 and deck EX-99.2 in 9/10 quarters (2024Q1: supplement missing, v2 Appendix A).",10
+SCHW,EX-99.1,not filed,not filed,No supplement and no deck on EDGAR: use IR site.,10

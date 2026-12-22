@@ -1,0 +1,24 @@
+kpi,xbrl_concept,unit,period_type,ibes_measure,tickers_using,notes
+total_net_revenue,RevenuesNetOfInterestExpense,usd,quarter,SAL,JPM,"Interim (James, 16 Oct): concept checked for JPM only. I/B/E/S SAL definition not yet confirmed as net revenue; compare with a definition flag. Release figure is managed basis (FTE), XBRL is GAAP."
+nii,InterestIncomeExpenseNet,usd,quarter,,JPM,"GAAP NII. Release 'NII ex-Markets' and managed-basis NII are not comparable to this concept."
+noninterest_income,NoninterestIncome,usd,quarter,,JPM,
+noninterest_expense,NoninterestExpense,usd,quarter,,JPM,
+provision,ProvisionForLoanLeaseAndOtherLosses,usd,quarter,,JPM,
+pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,usd,quarter,PRE,JPM,I/B/E/S PRE definition to confirm.
+net_income,NetIncomeLoss,usd,quarter,NET,JPM,
+eps_diluted,EarningsPerShareDiluted,usd_per_share,quarter,EPS,JPM,"I/B/E/S EPS may exclude items the bank calls notable; flag basis when comparing."
+ib_fees,InvestmentBankingRevenue,usd,quarter,,JPM,
+markets_revenue,TradingGainsLosses,usd,quarter,,JPM,"Principal transactions only; the release's Markets revenue also includes NII. Do not validate Markets revenue against this concept."
+dividend_per_share,CommonStockDividendsPerShareDeclared,usd_per_share,quarter,,JPM,
+period_end_deposits,Deposits,usd,instant,,JPM,
+period_end_loans,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,usd,instant,,JPM,
+acl,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,usd,instant,,JPM,"Allowance for loan losses only; JPM's total ACL in the release also includes lending-related commitments and securities."
+nim,,pct,quarter,,,check against release table
+efficiency_ratio,,pct,quarter,,,check against release table
+cet1_ratio,,pct,instant,,,"check against release table (CET1 tagged in XBRL only by MS)"
+nco_ratio,,pct,quarter,,,check against release table
+nco,,usd,quarter,,,check against release table
+rotce,,pct,quarter,,,check against release table
+tbvps,,usd_per_share,instant,,,check against release table
+avg_loans,,usd,quarter,,,check against release table
+avg_deposits,,usd,quarter,,,check against release table

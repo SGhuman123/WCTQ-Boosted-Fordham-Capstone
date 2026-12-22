@@ -1,0 +1,8 @@
+wrds
+pandas
+pyarrow
+requests
+beautifulsoup4
+fredapi
+yfinance
+datasets

@@ -1,0 +1,45 @@
+kpi,xbrl_concept,unit,period_type,ibes_measure,tickers_using,notes,ticker_overrides
+total_net_revenue,RevenuesNetOfInterestExpense,usd,quarter,SAL,JPM GS WFC MS NTRS,"Equals NII + noninterest income exactly for all 5 users. Release headline is often managed/FTE basis; XBRL is GAAP. I/B/E/S SAL definition not yet confirmed as net revenue (James's interim note). Banks with neither concept: BNY TFC MTB HBAN FITB RF -> code can compute nii + noninterest_income. Revenues = NII + noninterest income exactly for BAC COF C PNC CFG; off by up to 0.5% USB, 1.8% KEY, 2.4% STT (validate those against release); SCHW unverified (no NoninterestIncome tag).",BAC:Revenues;COF:Revenues;C:Revenues;PNC:Revenues;CFG:Revenues;USB:Revenues;KEY:Revenues;STT:Revenues;SCHW:Revenues
+nii,InterestIncomeExpenseNet,usd,quarter,,JPM BAC GS BNY USB TFC MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG SCHW,"GAAP NII, all 20 banks. Release 'NII ex-Markets' and managed (FTE) NII are not comparable to this concept. Partial: C 6/8",
+nii_ex_markets,,usd,quarter,,,check against release table (JPM-specific non-GAAP),
+noninterest_income,NoninterestIncome,usd,quarter,,JPM BAC GS BNY USB TFC MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG,"All banks except SCHW (SCHW reports revenue lines, not a noninterest income total).",
+noninterest_expense,NoninterestExpense,usd,quarter,,JPM BAC GS BNY USB TFC MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG SCHW,All 20 banks.,
+ppnr,,usd,quarter,,,Derived: total_net_revenue minus noninterest_expense (code computes). check against release table,
+provision,ProvisionForLoanLeaseAndOtherLosses,usd,quarter,,JPM GS BNY USB TFC KEY WFC FITB RF,"Total provision for credit losses. Other banks: check against release table. Do NOT substitute FinancingReceivableExcludingAccruedInterestCreditLossExpenseReversal: it is loans-only and differed from total provision by 0.67x to 1.22x where both are tagged (GS, FITB, RF). COF override tags ProvisionForLoanLossesExpensed: verify it equals the release total before relying on it.",COF:ProvisionForLoanLossesExpensed
+pretax_income,IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,usd,quarter,PRE,JPM BAC GS USB TFC MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG SCHW,All banks except BNY. I/B/E/S PRE definition to confirm.,
+net_income,NetIncomeLoss,usd,quarter,NET,JPM BAC GS BNY USB MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG SCHW,"Net income attributable to the bank. Partial: C 6/8, PNC 2/8. TFC and PNC override uses ProfitLoss, which INCLUDES noncontrolling interests (small for both; flag basis).",TFC:ProfitLoss;PNC:ProfitLoss
+eps_diluted,EarningsPerShareDiluted,usd_per_share,quarter,EPS,JPM BAC GS BNY USB TFC MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG SCHW,All 20 banks. GAAP diluted EPS. I/B/E/S EPS may exclude items the bank calls notable; flag basis when comparing.,
+eps_adjusted,,usd_per_share,quarter,,,"check against release table (non-GAAP, bank-defined)",
+ib_fees,InvestmentBankingRevenue,usd,quarter,,JPM GS MS PNC,"KEY, C, FITB tag a broader concept (includes brokerage and underwriting commissions): validate against the release IB line only with a definition flag. Others: check against release table.",KEY:InvestmentBankingAdvisoryBrokerageAndUnderwritingFeesAndCommissions;C:InvestmentBankingAdvisoryBrokerageAndUnderwritingFeesAndCommissions;FITB:InvestmentBankingAdvisoryBrokerageAndUnderwritingFeesAndCommissions
+markets_revenue,TradingGainsLosses,usd,quarter,,JPM BAC BNY MTB WFC MS,Principal transactions/trading gains only; the release's Markets revenue also includes NII. Do not validate Markets revenue against this concept (James's interim note).,
+fixed_income_markets,,usd,quarter,,,check against release table,
+equity_markets,,usd,quarter,,,check against release table,
+nim,,pct,quarter,,,check against release table,
+efficiency_ratio,,pct,quarter,,,check against release table,
+rotce,,pct,quarter,,,check against release table,
+roe,,pct,quarter,,,check against release table,
+deposit_cost,,pct,quarter,,,check against release table,
+tbvps,,usd_per_share,instant,,,"check against release table. Derivable from StockholdersEquity, Goodwill, IntangibleAssetsNetExcludingGoodwill and shares, but bank TCE definitions differ.",
+avg_loans,,usd,quarter,,,check against release table (averages are not tagged in XBRL),
+avg_deposits,,usd,quarter,,,check against release table (averages are not tagged in XBRL),
+period_end_loans,FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss,usd,instant,,JPM BAC BNY USB TFC HBAN KEY COF C MS STT NTRS PNC FITB RF CFG SCHW,"Gross loans held for investment. Missing: GS, WFC (v2 Appendix A). MTB and SCHW override includes fees and loans in process. Partial: BNY 7/10, TFC 7/10, C 8/10, RF 7/10, SCHW 2/10",MTB:FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossFeeAndLoanInProcess;SCHW:FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossFeeAndLoanInProcess;TFC:FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLossFeeAndLoanInProcess
+period_end_deposits,Deposits,usd,instant,,JPM BAC GS BNY USB TFC MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG SCHW,"All 20 banks, but TFC tags Deposits in only 2 of 10 quarters: for TFC use InterestBearingDepositLiabilities + NoninterestBearingDepositLiabilities (both tagged all 10 quarters; summing them is not yet in structured.py, James).",
+acl,FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest,usd,instant,,JPM BAC BNY USB TFC MTB HBAN KEY COF C MS STT NTRS PNC FITB RF CFG SCHW,Allowance for LOAN losses only; release ACL often also includes lending-related commitments (JPM) and securities. GS override uses the older concept.,GS:FinancingReceivableAllowanceForCreditLosses
+acl_ratio,,pct,instant,,,check against release table,
+nco,,usd,quarter,,,"check against release table. Derivable as write-offs minus recoveries (FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff / ...Recovery), but quarterly coverage is patchy: write-offs tagged quarterly by JPM BAC BNY USB MTB HBAN COF C MS STT NTRS PNC FITB RF CFG SCHW.",
+nco_ratio,,pct,quarter,,,check against release table,
+npl,FinancingReceivableExcludingAccruedInterestNonaccrual,usd,instant,,BAC BNY USB MTB MS NTRS FITB CFG,Nonaccrual loans. Banks on the older concept are in ticker_overrides. Others: check against release table.,GS:FinancingReceivableRecordedInvestmentNonaccrualStatus;TFC:FinancingReceivableRecordedInvestmentNonaccrualStatus;HBAN:FinancingReceivableRecordedInvestmentNonaccrualStatus;COF:FinancingReceivableRecordedInvestmentNonaccrualStatus;STT:FinancingReceivableRecordedInvestmentNonaccrualStatus;RF:FinancingReceivableRecordedInvestmentNonaccrualStatus;SCHW:FinancingReceivableRecordedInvestmentNonaccrualStatus
+card_nco_rate,,pct,quarter,,,"check against release table (COF, JPM Card)",
+card_delinquency_30plus,,pct,instant,,,check against release table (COF),
+cet1_ratio,,pct,instant,,,"check against release table. CommonEquityTierOneCapitalRatio is tagged quarterly only by MS (10/10); BNY, HBAN, CFG 2/10 each (v2 Appendix A).",MS:CommonEquityTierOneCapitalRatio
+slr,,pct,instant,,,check against release table,
+buybacks,,usd,quarter,,,"check against release table. PaymentsForRepurchaseOfCommonStock is a year-to-date cash-flow figure in 10-Qs (quarterly facts only for Q1); a quarterly value needs differencing, which structured.py does not do.",
+dividend_per_share,CommonStockDividendsPerShareDeclared,usd_per_share,quarter,,JPM BAC GS USB TFC MTB HBAN KEY COF C WFC MS STT NTRS PNC FITB RF CFG SCHW,"All banks except BNY (cash paid, override).",BNY:CommonStockDividendsPerShareCashPaid
+auc_a,,usd,instant,,,"check against release table (custody/trust (BNY, STT, NTRS))",
+aum,,usd,instant,,,"check against release table (custody, AWM, SCHW)",
+client_assets,,usd,instant,,,"check against release table (SCHW, wealth)",
+net_new_assets,,usd,quarter,,,check against release table (SCHW),
+segment_revenue,,usd,quarter,,,Segment figures are checked against the supplement segment table; XBRL segment members vary by bank and are not mapped in v1.,
+segment_net_income,,usd,quarter,,,Segment figures are checked against the supplement segment table; XBRL segment members vary by bank and are not mapped in v1.,
+notable_item,,usd,quarter,,,Not an XBRL concept; from release significant-items disclosure.,
+other,,,,,,Bank-specific KPI; name it in metric_or_topic.,

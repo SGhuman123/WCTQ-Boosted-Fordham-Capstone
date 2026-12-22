@@ -1,0 +1,1773 @@
+=== 02_edgar_index.py started 2026-10-13 19:42:59
+JPM    CIK    19617  10-Q/10-K:  15  earnings 8-K:  16  JPMORGAN CHASE & CO
+BAC    CIK    70858  10-Q/10-K:  15  earnings 8-K:  16  BANK OF AMERICA CORP /DE/
+C      CIK   831001  10-Q/10-K:  15  earnings 8-K:  16  CITIGROUP INC
+WFC    CIK    72971  10-Q/10-K:  15  earnings 8-K:  16  WELLS FARGO & COMPANY/MN
+GS     CIK   886982  10-Q/10-K:  15  earnings 8-K:  17  GOLDMAN SACHS GROUP INC
+MS     CIK   895421  10-Q/10-K:  15  earnings 8-K:  15  MORGAN STANLEY
+!! BK: not in SEC ticker file - fix the ticker
+STT    CIK    93751  10-Q/10-K:  15  earnings 8-K:  15  STATE STREET CORP
+NTRS   CIK    73124  10-Q/10-K:  15  earnings 8-K:  16  NORTHERN TRUST CORP
+USB    CIK    36104  10-Q/10-K:  15  earnings 8-K:  15  US BANCORP \DE\
+PNC    CIK   713676  10-Q/10-K:  15  earnings 8-K:  19  PNC FINANCIAL SERVICES GROUP, INC.
+TFC    CIK    92230  10-Q/10-K:  15  earnings 8-K:  15  TRUIST FINANCIAL CORP
+MTB    CIK    36270  10-Q/10-K:  15  earnings 8-K:  15  M&T BANK CORP
+FITB   CIK    35527  10-Q/10-K:  15  earnings 8-K:  15  FIFTH THIRD BANCORP
+HBAN   CIK    49196  10-Q/10-K:  15  earnings 8-K:  17  HUNTINGTON BANCSHARES INC /MD/
+RF     CIK  1281761  10-Q/10-K:  15  earnings 8-K:  16  REGIONS FINANCIAL CORP
+KEY    CIK    91576  10-Q/10-K:  15  earnings 8-K:  15  KEYCORP /NEW/
+CFG    CIK   759944  10-Q/10-K:  15  earnings 8-K:  15  CITIZENS FINANCIAL GROUP INC/RI
+COF    CIK   927628  10-Q/10-K:  15  earnings 8-K:  15  CAPITAL ONE FINANCIAL CORP
+SCHW   CIK   316709  10-Q/10-K:  15  earnings 8-K:  15  SCHWAB CHARLES CORP
+
+879 filings listed -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/filings_index.csv
+=== finished 2026-10-13 19:43:39
+=== 02_edgar_index.py rerun (BK->BNY) started 2026-10-13 19:44:09
+JPM    CIK    19617  10-Q/10-K:  15  earnings 8-K:  16  JPMORGAN CHASE & CO
+BAC    CIK    70858  10-Q/10-K:  15  earnings 8-K:  16  BANK OF AMERICA CORP /DE/
+C      CIK   831001  10-Q/10-K:  15  earnings 8-K:  16  CITIGROUP INC
+WFC    CIK    72971  10-Q/10-K:  15  earnings 8-K:  16  WELLS FARGO & COMPANY/MN
+GS     CIK   886982  10-Q/10-K:  15  earnings 8-K:  17  GOLDMAN SACHS GROUP INC
+MS     CIK   895421  10-Q/10-K:  15  earnings 8-K:  15  MORGAN STANLEY
+BNY    CIK  1390777  10-Q/10-K:  15  earnings 8-K:  15  Bank of New York Mellon Corp
+STT    CIK    93751  10-Q/10-K:  15  earnings 8-K:  15  STATE STREET CORP
+NTRS   CIK    73124  10-Q/10-K:  15  earnings 8-K:  16  NORTHERN TRUST CORP
+USB    CIK    36104  10-Q/10-K:  15  earnings 8-K:  15  US BANCORP \DE\
+PNC    CIK   713676  10-Q/10-K:  15  earnings 8-K:  19  PNC FINANCIAL SERVICES GROUP, INC.
+TFC    CIK    92230  10-Q/10-K:  15  earnings 8-K:  15  TRUIST FINANCIAL CORP
+MTB    CIK    36270  10-Q/10-K:  15  earnings 8-K:  15  M&T BANK CORP
+FITB   CIK    35527  10-Q/10-K:  15  earnings 8-K:  15  FIFTH THIRD BANCORP
+HBAN   CIK    49196  10-Q/10-K:  15  earnings 8-K:  17  HUNTINGTON BANCSHARES INC /MD/
+RF     CIK  1281761  10-Q/10-K:  15  earnings 8-K:  16  REGIONS FINANCIAL CORP
+KEY    CIK    91576  10-Q/10-K:  15  earnings 8-K:  15  KEYCORP /NEW/
+CFG    CIK   759944  10-Q/10-K:  15  earnings 8-K:  15  CITIZENS FINANCIAL GROUP INC/RI
+COF    CIK   927628  10-Q/10-K:  15  earnings 8-K:  15  CAPITAL ONE FINANCIAL CORP
+SCHW   CIK   316709  10-Q/10-K:  15  earnings 8-K:  15  SCHWAB CHARLES CORP
+
+909 filings listed -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/filings_index.csv
+=== finished 2026-10-13 19:44:59
+=== 02_edgar_index.py rerun (C EXTRA_ACCESSIONS) started 2026-10-13 19:46:10
+JPM    CIK    19617  10-Q/10-K:  15  earnings 8-K:  16  JPMORGAN CHASE & CO
+BAC    CIK    70858  10-Q/10-K:  15  earnings 8-K:  16  BANK OF AMERICA CORP /DE/
+   C: kept 0001104659-24-079431 (2024-07-12) from EXTRA_ACCESSIONS
+C      CIK   831001  10-Q/10-K:  15  earnings 8-K:  17  CITIGROUP INC
+WFC    CIK    72971  10-Q/10-K:  15  earnings 8-K:  16  WELLS FARGO & COMPANY/MN
+GS     CIK   886982  10-Q/10-K:  15  earnings 8-K:  17  GOLDMAN SACHS GROUP INC
+MS     CIK   895421  10-Q/10-K:  15  earnings 8-K:  15  MORGAN STANLEY
+BNY    CIK  1390777  10-Q/10-K:  15  earnings 8-K:  15  Bank of New York Mellon Corp
+STT    CIK    93751  10-Q/10-K:  15  earnings 8-K:  15  STATE STREET CORP
+NTRS   CIK    73124  10-Q/10-K:  15  earnings 8-K:  16  NORTHERN TRUST CORP
+USB    CIK    36104  10-Q/10-K:  15  earnings 8-K:  15  US BANCORP \DE\
+PNC    CIK   713676  10-Q/10-K:  15  earnings 8-K:  19  PNC FINANCIAL SERVICES GROUP, INC.
+TFC    CIK    92230  10-Q/10-K:  15  earnings 8-K:  15  TRUIST FINANCIAL CORP
+MTB    CIK    36270  10-Q/10-K:  15  earnings 8-K:  15  M&T BANK CORP
+FITB   CIK    35527  10-Q/10-K:  15  earnings 8-K:  15  FIFTH THIRD BANCORP
+HBAN   CIK    49196  10-Q/10-K:  15  earnings 8-K:  17  HUNTINGTON BANCSHARES INC /MD/
+RF     CIK  1281761  10-Q/10-K:  15  earnings 8-K:  16  REGIONS FINANCIAL CORP
+KEY    CIK    91576  10-Q/10-K:  15  earnings 8-K:  15  KEYCORP /NEW/
+CFG    CIK   759944  10-Q/10-K:  15  earnings 8-K:  15  CITIZENS FINANCIAL GROUP INC/RI
+COF    CIK   927628  10-Q/10-K:  15  earnings 8-K:  15  CAPITAL ONE FINANCIAL CORP
+SCHW   CIK   316709  10-Q/10-K:  15  earnings 8-K:  15  SCHWAB CHARLES CORP
+
+910 filings listed -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/filings_index.csv
+=== finished 2026-10-13 19:46:57
+=== 03_edgar_download.py started 2026-10-13 19:47:06
+=== 07_yahoo.py started 2026-10-13 19:47:12
+[                       0%                       ][***                    6%                       ]  2 of 34 completed[****                   9%                       ]  3 of 34 completed[******                12%                       ]  4 of 34 completed[*******               15%                       ]  5 of 34 completed[*********             18%                       ]  6 of 34 completed[**********            21%                       ]  7 of 34 completed[************          24%                       ]  8 of 34 completed[************          26%                       ]  9 of 34 completed[**************        29%                       ]  10 of 34 completed[***************       32%                       ]  11 of 34 completed[*****************     35%                       ]  12 of 34 completed[******************    38%                       ]  13 of 34 completed[********************  41%                       ]  14 of 34 completed[********************* 44%                       ]  15 of 34 completed[**********************47%                       ]  16 of 34 completed[**********************50%                       ]  17 of 34 completed[**********************53%                       ]  18 of 34 completed[**********************56%**                     ]  19 of 34 completed[**********************59%***                    ]  20 of 34 completed[**********************62%*****                  ]  21 of 34 completed[**********************65%******                 ]  22 of 34 completed[**********************68%********               ]  23 of 34 completed[**********************71%*********              ]  24 of 34 completed[**********************74%***********            ]  25 of 34 completed[**********************76%***********            ]  26 of 34 completed[**********************79%*************          ]  27 of 34 completed[**********************82%**************         ]  28 of 34 completed[**********************85%****************       ]  29 of 34 completed[**********************88%*****************      ]  30 of 34 completed[**********************91%*******************    ]  31 of 34 completed[**********************94%********************   ]  32 of 34 completed[**********************97%********************** ]  33 of 34 completed[*********************100%***********************]  34 of 34 completed
+/Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_data_scripts/wctq_data/07_yahoo.py:29: FutureWarning: The previous implementation of stack is deprecated and will be removed in a future version of pandas. See the What's New notes for pandas 2.1.0 for details. Specify future_stack=True to adopt the new implementation and silence this warning.
+  long = prices.stack(level=0).reset_index()
+JPM    25 earnings dates
+BAC    25 earnings dates
+C      25 earnings dates
+WFC    25 earnings dates
+GS     25 earnings dates
+MS     25 earnings dates
+BNY    25 earnings dates
+STT    25 earnings dates
+NTRS   25 earnings dates
+USB    25 earnings dates
+PNC    25 earnings dates
+TFC    25 earnings dates
+MTB    25 earnings dates
+FITB   25 earnings dates
+HBAN   25 earnings dates
+RF     25 earnings dates
+KEY    25 earnings dates
+CFG    25 earnings dates
+COF    25 earnings dates
+SCHW   25 earnings dates
+=== finished 2026-10-13 19:47:24
+=== 06_fred_macro.py started 2026-10-13 19:48:03
+DFF              2111 obs  Federal Funds Effective Rate
+DGS2             1506 obs  Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity, Quoted on an Investment Basis
+DGS10            1506 obs  Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis
+T10Y2Y           1508 obs  10-Year Treasury Constant Maturity Minus 2-Year Treasury Constant Maturity
+MORTGAGE30US      301 obs  30-Year Fixed Rate Mortgage Average in the United States
+BAMLH0A0HYM2      792 obs  ICE BofA US High Yield Index Option-Adjusted Spread
+BAA10Y           1506 obs  Moody's Seasoned Baa Corporate Bond Yield Relative to Yield on 10-Year Treasury Constant Maturity
+TOTLL             300 obs  Loans and Leases in Bank Credit, All Commercial Banks
+DPSACBW027SBOG    300 obs  Deposits, All Commercial Banks
+DRTSCILM           23 obs  Net Percentage of Domestic Banks Tightening Standards for Commercial and Industrial Loans to Large and Middle-Market Firms
+CORALACBS          22 obs  Charge-Off Rate on All Loans, All Commercial Banks
+CORCCACBS          22 obs  Charge-Off Rate on Credit Card Loans, All Commercial Banks
+CORCREXFACBS       22 obs  Charge-Off Rate on Commercial Real Estate Loans (Excluding Farmland), Booked in Domestic Offices, All Commercial Banks
+CPIAUCSL           68 obs  Consumer Price Index for All Urban Consumers: All Items in U.S. City Average
+CPILFESL           68 obs  Consumer Price Index for All Urban Consumers: All Items Less Food and Energy in U.S. City Average
+PCEPI              68 obs  Personal Consumption Expenditures: Chain-type Price Index
+RSAFS              68 obs  Advance Retail Sales: Retail Trade and Food Services
+UMCSENT            68 obs  University of Michigan: Consumer Sentiment
+UNRATE             69 obs  Unemployment Rate
+PAYEMS             69 obs  All Employees, Total Nonfarm
+INDPRO             68 obs  Industrial Production: Total Index
+GDPC1              22 obs  Real Gross Domestic Product
+HOUST              68 obs  New Privately-Owned Housing Units Started: Total Units
+DCOILWTICO       1503 obs  Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma
+DHHNGSP          1503 obs  Henry Hub Natural Gas Spot Price
+DTWEXBGS         1506 obs  Nominal Broad U.S. Dollar Index
+VIXCLS           1507 obs  CBOE Volatility Index: VIX
+=== finished 2026-10-13 19:48:58
+=== 08_transcripts_public.py started 2026-10-13 19:49:06
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Columns: ['symbol', 'quarter', 'year', 'date', 'content', 'structured_content', 'company_name', 'company_id']
+ticker
+BAC     17
+C       17
+CFG     17
+COF     17
+FITB    17
+GS      17
+HBAN    17
+JPM     17
+KEY     17
+MS      17
+MTB     17
+NTRS    17
+PNC     17
+RF      17
+SCHW    13
+STT     17
+TFC     17
+USB     17
+WFC     17
+Fiscal quarters with more than one call: 0
+Latest call date: earliest company 2025-04-11 | latest company 2025-04-22
+First call date overall: 2021-04-14
+No transcripts for: ['BNY']
+=== finished 2026-10-13 19:49:12
+=== 08_transcripts_public.py rerun (BK->BNY alias) started 2026-10-13 19:49:48
+Columns: ['symbol', 'quarter', 'year', 'date', 'content', 'structured_content', 'company_name', 'company_id']
+ticker
+BAC     17
+BNY     17
+C       17
+CFG     17
+COF     17
+FITB    17
+GS      17
+HBAN    17
+JPM     17
+KEY     17
+MS      17
+MTB     17
+NTRS    17
+PNC     17
+RF      17
+SCHW    13
+STT     17
+TFC     17
+USB     17
+WFC     17
+Fiscal quarters with more than one call: 0
+Latest call date: earliest company 2025-04-11 | latest company 2025-04-22
+First call date overall: 2021-04-14
+No transcripts for: []
+=== finished 2026-10-13 19:49:52
+=== 05_wrds_pull.py started 2026-10-13 19:55:55
+Loading library list...
+Done
+[ok]   compustat company: comp.company -> 20 rows
+[ok]   compustat fundq: comp.fundq -> 440 rows
+[ok]   compustat segments: comp_segments_hist_daily.wrds_segmerged -> 1,369 rows
+[ok]   ccm link: crsp.ccmxpf_lnkhist -> 25 rows
+[ok]   crsp daily: crsp.dsf_v2 -> 25,100 rows
+[ok]   market / factors: ff.factors_daily -> 1,421 rows
+[ok]   ibes-crsp link: wrdsapps_link_crsp_ibes.ibcrsphist -> 43 rows
+Crosswalk: 20 companies -> reference/id_crosswalk.csv
+[ok]   ibes actuals: ibes.actu_epsus -> 522 rows
+[ok]   ibes consensus eps: ibes.statsumu_epsus -> 10,571 rows
+[ok]   ibes consensus other: ibes.statsumu_xepsus -> 34,975 rows
+[ok]   ibes detail: ibes.detu_epsus -> 60,196 rows
+[skip] ibes guidance: ibes_guidance.det_guidance ((psycopg2.errors.UndefinedTable) relation "ibes_guidance.det_guidance" does not exist)
+[skip] ibes guidance: tr_ibes_guidance.det_guidance ((psycopg2.errors.InsufficientPrivilege) permission denied for schema tr_ibes_guidance)
+[skip] ibes guidance: ibes.det_guidance ((psycopg2.errors.InsufficientPrivilege) permission denied for schema tr_ibes_guidance)
+[ok]   ciq gvkey link: ciq_common.wrds_gvkey -> 22 rows
+[skip] ciq transcript list: ciq_transcripts.wrds_transcript_detail ((psycopg2.errors.InsufficientPrivilege) permission denied for schema ciq_transcripts)
+[skip] ciq transcript list: ciq.wrds_transcript_detail ((psycopg2.errors.InsufficientPrivilege) permission denied for schema ciq_transcripts)
+
+=== Summary ===
+compustat company                   20  comp.company
+compustat fundq                    440  comp.fundq
+compustat segments               1,369  comp_segments_hist_daily.wrds_segmerged
+ccm link                            25  crsp.ccmxpf_lnkhist
+crsp daily                      25,100  crsp.dsf_v2
+market / factors                 1,421  ff.factors_daily
+ibes-crsp link                      43  wrdsapps_link_crsp_ibes.ibcrsphist
+ibes actuals                       522  ibes.actu_epsus
+ibes consensus eps              10,571  ibes.statsumu_epsus
+ibes consensus other            34,975  ibes.statsumu_xepsus
+ibes detail                     60,196  ibes.detu_epsus
+ibes guidance                        0  FAILED - none of the table names worked
+ciq gvkey link                      22  ciq_common.wrds_gvkey
+ciq transcript list                  0  FAILED - none of the table names worked
+=== finished 2026-10-13 19:56:03
+=== 15_wrds_bank_checks.py started 2026-10-13 19:57:26
+Loading library list...
+Done
+=== 1. ibes.idsum candidates (US firms) ===
+Traceback (most recent call last):
+  File "/Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_data_scripts/wctq_data/15_wrds_bank_checks.py", line 109, in <module>
+    main()
+  File "/Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_data_scripts/wctq_data/15_wrds_bank_checks.py", line 30, in main
+    ids = db.raw_sql(f"""
+          ^^^^^^^^^^^^^^^
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/wrds/sql.py", line 575, in raw_sql
+    df = pd.read_sql_query(
+         ^^^^^^^^^^^^^^^^^^
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/pandas/io/sql.py", line 526, in read_sql_query
+    return pandas_sql.read_query(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/pandas/io/sql.py", line 1836, in read_query
+    result = self.execute(sql, params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/pandas/io/sql.py", line 1659, in execute
+    return self.con.exec_driver_sql(sql, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1781, in exec_driver_sql
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2368, in _handle_dbapi_exception
+    raise exc_info[1].with_traceback(exc_info[2])
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+  File "/Applications/anaconda3/envs/wctq/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+KeyError: 0
+=== finished 2026-10-13 19:57:28
+=== 15_wrds_bank_checks.py rerun (%% fix) started 2026-10-13 19:58:01
+Loading library list...
+Done
+=== 1. ibes.idsum candidates (US firms) ===
+ticker    cusip oftic                            cname first_date  last_date
+  AABB 00723110  AAAB           ADMIRALTY BANCORP INC. 1999-05-20 1999-09-16
+  AABB 00723110 AABBB           ADMIRALTY BANCORP INC. 1999-03-18 1999-03-18
+  AABC 00431F10  AABC       ACCESS ANYTIME BANCORP INC 1997-10-16 2002-08-15
+  AADV 00755C10  AADV            ADVANTAGE BANCORP INC 1993-03-18 1993-03-18
+  AANB 00339010  AANB       ABIGAIL ADAMS NATL BANCORP 1996-10-17 2002-02-14
+  ABAN 04822210  ABAN                 ATLANTIC BANCORP 1978-04-20 1978-04-20
+  ABBC 00350L10  ABBC             ABINGTON BANCORP INC 2007-08-16 2007-08-16
+  ABBC 00350R10  ABBC   ABINGTON COMMUNITY BANCORP INC 2005-04-14 2006-02-16
+  ABBC 00350L10 ABBCD             ABINGTON BANCORP INC 2007-07-19 2007-07-19
+  ABBK 00350P10  ABBK             ABINGTON BANCORP INC 1997-02-20 2003-06-19
+  ABBK 00358610  ABBK             ABINGTON BANCORP INC 1993-01-14 1993-01-14
+  ABBK 00350710  ABBK             ABINGTON BANCORP INC 1992-09-17 1992-09-17
+  ABBK 00350P10 ABBKE             ABINGTON BANCORP INC 2003-05-15 2003-05-15
+  ABCB 03076K10  ABCB                   AMERIS BANCORP 2005-12-15 2012-02-16
+  ABCB 00040010  ABCB                      ABC BANCORP 1994-12-15 2002-01-17
+  HNFC 01852J10  ABCL             ALLIANCE BANCORP INC 1997-02-20 2001-02-15
+  00DX 03283P10  ABCW     ANCHOR BANCORP WISCONSIN INC 2014-12-18 2014-12-18
+  ABCW 03283910  ABCW         ANCHOR BANCORP WISCONSIN 1993-05-20 2005-08-18
+  ABCW 03283910 ABCWE         ANCHOR BANCORP WISCONSIN 2005-07-14 2005-07-14
+  ABCW 03283910 ABCWQ         ANCHOR BANCORP WISCONSIN 2013-08-15 2013-08-15
+  AMAB 01852P10  ABKP                 ALLIANCE BANCORP 1995-12-14 1995-12-14
+  ABK1 03283710  ABKR                   ANCHOR BANCORP 1993-07-15 1993-07-15
+  SWBT 02343R10  ABNK                AMEGY BANCORP INC 2005-05-19 2005-05-19
+  SWBT 84476R10  ABNK   SOUTHWEST BANCORP OF TEXAS INC 2005-03-17 2005-03-17
+  ACBP 02521B10  ACBP   AMERICAN COMMUNITY BANCORP INC 2004-10-14 2005-05-19
+   AFB 01072610   AFB         BNF BANCORP INCORPORATED 1991-05-16 1991-05-16
+  AFBC 00743710  AFBC             ADVANCE FINL BANCORP 1997-09-18 1998-11-19
+  AFCB 00818810  AFCB     AFFILIATED COMMUNITY BANCORP 1996-02-15 1998-02-19
+  AFED 00106110  AFED               AFSALA BANCORP INC 1997-09-18 1997-09-18
+  ALAB 01031710  ALAB   ALABAMA NATIONAL BANCORP / DEL 1995-03-16 2002-01-17
+  ALGC 01560010  ALGC              ALGIERS BANCORP INC 1997-09-18 1998-05-14
+  GDVS 01890A10  ALLB ALLIANCE BANCORP INC OF PENNSYLV 2015-01-15 2015-01-15
+  GDVS 01892110  ALLB ALLIANCE BANCORP INC OF PENNSYLV 2007-03-15 2007-03-15
+  GDVS 01890A10 ALLBD ALLIANCE BANCORP INC OF PENNSYLV 2011-01-20 2011-01-20
+  GDVS 01892110 ALLBD ALLIANCE BANCORP INC OF PENNSYLV 2007-02-15 2007-02-15
+  ALLE 01747610  ALLE            ALLEGIANT BANCORP INC 2000-02-17 2001-01-18
+   PUB 02134710  ALTA                      ALTABANCORP 2020-07-16 2020-07-16
+  AMBC 02407640  AMBC          AMERICAN BANCORPORATION 1998-12-17 1998-12-17
+  02DY 02357610  AMTB             AMERANT BANCORP INC. 2026-08-20 2026-08-20
+  02DY 02357610  AMTB              AMERANT BANCORP INC 2019-06-20 2019-06-20
+  AMTY 03157810  AMTY                    AMITY BANCORP 1987-06-18 1993-06-17
+  ANBK 02772210  ANBK    AMERICAN NATIONAL BANCORP INC 1996-06-20 1996-06-20
+  ANCB 03283810  ANCB                   ANCHOR BANCORP 2011-03-17 2011-05-19
+  ANDB 03425810  ANDB              ANDOVER BANCORP INC 1995-12-14 2001-02-15
+  TOBK 01852Q10   ANE  ALLIANCE BANCORP OF NEW ENGLAND 1997-10-16 2002-02-14
+  ANNB 03584810  ANNB            ANNAPOLIS BANCORP INC 2001-07-19 2004-11-18
+  ANNB 03584810  ANNB       ANNAPOLIS NATIONAL BANCORP 1997-12-18 1998-04-16
+  ANSN 03638910  ANSN       ANSON BANCORP INCORPORATED 1998-11-19 1998-11-19
+  APPL 03782910   APK                    APPLE BANCORP 1989-10-19 1989-10-19
+  ASBI 02361310  ASBI                 AMERIANA BANCORP 1993-05-20 2010-02-18
+   ASO 03216510   ASO           AMSOUTH BANCORPORATION 1995-12-14 2001-01-18
+   ASO 03216510   ASO                  AMSOUTH BANCORP 1984-03-15 1984-03-15
+  ATAN 03891910  ATAN                  MFC BANCORP LTD 1996-08-15 1996-08-15
+  AA3C 05047310  AUBN AUBURN NATIONAL BANCORPORATION I 2013-04-18 2013-04-18
+  AA3C 05047310  AUBN   AUBURN NATIONAL BANCORPORATION 2001-05-17 2007-08-16
+  05K3 05369T10  AVBC               AVIDIA BANCORP INC 2025-12-18 2025-12-18
+  USBN 03058P10  AWBC      AMERICANWEST BANCORPORATION 2001-03-15 2010-03-18
+  USBN 03058P10 AWBCQ      AMERICANWEST BANCORPORATION 2010-11-18 2010-11-18
+  BANA 05968610  BANA                 BANCORP MISS INC 1986-01-16 1986-01-16
+  FPTB 33589V10  BANC       FIRST PACTRUST BANCORP INC 2011-10-20 2011-10-20
+  ASAL 06590810  BANC         BANKATLANTIC BANCORP INC 1994-08-18 1999-12-16
+  BARI 05969010  BARI        BANCORP RHODE ISLAND INC. 2000-09-14 2002-02-14
+  BBCM 05902910   BBB                BALTIMORE BANCORP 1990-02-15 1991-05-16
+  BBCM 05902910   BBB                     BALT BANCORP 1988-02-18 1988-02-18
+  BBCM 05902910  BBCM                     BALT BANCORP 1986-01-16 1986-01-16
+  NARA 07329510  BBCN                 BBCN BANCORP INC 2011-12-15 2012-02-16
+  BBKY 08953710  BBKY             BIG SKY BANCORP INC. 1998-07-16 1998-07-16
+  ASAL 06590880   BBX         BANKATLANTIC BANCORP INC 2011-10-20 2011-10-20
+  ASAL 06590860   BBX         BANKATLANTIC BANCORP INC 2008-10-16 2008-10-16
+  ASAL 06590850   BBX         BANKATLANTIC BANCORP INC 1997-09-18 2003-07-17
+  FBBN 84252A10  BCAL               CALIFORNIA BANCORP 2024-08-15 2024-08-15
+  FBBN 84252A10  BCAL      SOUTHERN CALIFORNIA BANCORP 2021-10-14 2023-07-20
+  BC05 05529810  BCBP                  BCB BANCORP INC 2021-02-18 2021-02-18
+  BC05 05529810  BCBP                 BCB BANCORP INC. 2004-06-17 2006-01-19
+  BC05 05529810  BCBP                BCB BANCORP, INC. 2004-04-15 2004-04-15
+  BCNJ 05968P10  BCNJ                       BANCORP NJ 1989-06-15 1989-06-15
+  BDGE 10803510  BDGE               BRIDGE BANCORP INC 2018-08-16 2018-08-16
+  BDGE 10803510  BDGE              BRIDGE BANCORP INC. 2004-06-17 2012-02-16
+  BDGE 10803510  BDGE                   BRIDGE BANCORP 2003-10-16 2003-10-16
+  BDJI 31997910  BDJI     FIRST FEDERAL BANCORPORATION 1996-08-15 2002-01-17
+  BEL2 07790210  BELL                 BELL BANCORP INC 1992-01-16 1992-01-16
+  ZAPS 08459720  BERK            BERKSHIRE BANCORP INC 2004-07-15 2013-12-19
+  ZAPS 08459720 BERKD            BERKSHIRE BANCORP INC 2004-05-20 2004-05-20
+  BEVB 08783010  BEVB       BEVERLY BANCORPORATION INC 1996-03-14 1998-02-19
+  BFBC 08207310  BFBC    BENJAMIN FRANKLIN BANCORP INC 2005-09-15 2005-09-15
+  JOEP 10117810   BFD            BOSTONFED BANCORP INC 1996-06-20 2001-02-15
+  BFED 07358210  BFED       BEACON FEDERAL BANCORP INC 2007-10-18 2008-07-17
+  FWMC 32076T10  BFNC      FIRST MANITOWOC BANCORP INC 2013-05-16 2013-05-16
+  BFSI 11403910  BFSB     BROOKLYN FEDERAL BANCORP INC 2005-05-19 2006-08-17
+  WFSG 08786610  BHBC        BEVERLY HILLS BANCORP INC 2004-08-19 2005-05-19
+  WFSG 08786610 BHBCQ        BEVERLY HILLS BANCORP INC 2014-04-17 2014-04-17
+  BHBK 09557310  BHBK           BLUE HILLS BANCORP INC 2014-08-14 2014-08-14
+   BHL 08468010   BHL     BERKSHIRE HILLS BANCORP INC. 2000-09-14 2000-11-16
+   BHL 08468010  BHLB      BERKSHIRE HILLS BANCORP INC 2021-02-18 2021-02-18
+   BHL 08468010  BHLB     BERKSHIRE HILLS BANCORP INC. 2005-11-17 2012-12-20
+  SSBB 05968410  BKCT BANCORP CONNECTICUT INCORPORATED 1994-11-17 2002-01-17
+  BLFY 09549B10  BLFY             BLUE FOUNDRY BANCORP 2021-08-19 2021-08-19
+  BA3T 06342510  BMRC            BANK OF MARIN BANCORP 2021-01-14 2021-01-14
+  BA3T 06342510  BMRC         BANK OF MARIN BANCORP/CA 2007-08-16 2007-08-16
+  BA3T 06342510 BMRCD         BANK OF MARIN BANCORP/CA 2007-07-19 2007-07-19
+  BNBC 11123910  BNBC        BROAD NATL BANCORPORATION 1992-11-19 1999-02-18
+  BNCL 08171T10  BNCL           BENEFICIAL BANCORP INC 2015-02-19 2015-02-19
+  BNCL 08171T10  BNCL    BENEFICIAL MUTUAL BANCORP INC 2015-01-15 2015-01-15
+  BNCL 08173R10  BNCL    BENEFICIAL MUTUAL BANCORP INC 2007-07-19 2012-02-16
+  BN04 05566T10  BNCN                      BNC BANCORP 2004-04-15 2009-12-17
+   AFB 05561K10   BNF                  BNF BANCORP INC 1994-03-17 1994-03-17
+   AFB 05944910   BNF         BNF BANCORP INCORPORATED 1993-03-18 1993-03-18
+  BNHI 05968510  BNHI                   BANCORP HAWAII 1978-06-15 1989-07-20
+  BANA 05969210  BOMS                 BANCORPSOUTH INC 1992-10-15 1997-06-19
+  BANA 05968610  BOMS                 BANCORPSOUTH INC 1991-10-17 1991-10-17
+  BANA 05968610  BOMS                 BANCORP MISS INC 1985-12-19 1986-04-17
+  BORD 09661Q10  BORD            BOARDWALK BANCORP INC 2006-08-17 2007-03-15
+  BOYL 05606410  BOYL                      BYL BANCORP 1997-12-18 2000-02-17
+  BPBC 10111910  BPBC      BOSTON PRIVATE BANCORP, INC 1995-11-16 1998-04-16
+  BPRN 74179A10  BPRN            PRINCETON BANCORP INC 2023-02-16 2023-02-16
+  BRBC 07253110  BRBC            BAY RIDGE BANCORP INC 1994-06-16 1994-06-16
+  BRKB 11380910  BRKB                 BROOKLYN BANCORP 1996-02-15 1996-02-15
+  BRKB 11380910  BRKB             BROOKLYN BANCORP INC 1994-12-15 1994-12-15
+  BRKL 11373M10  BRKL            BROOKLINE BANCORP INC 2002-07-18 2012-02-16
+  BRKL 11373910  BRKL            BROOKLINE BANCORP INC 1998-05-14 1998-05-14
+  BING 05565210  BSBN                  BSB BANCORP INC 1995-12-14 2002-02-14
+  BING 05565210  BSBN                   BSB BANCORP NY 1988-10-20 1988-10-20
+   BSD 05565510   BSD                      BSD BANCORP 1989-07-20 1989-07-20
+  BSRR 82620P10  BSRR                   SIERRA BANCORP 2016-08-18 2016-08-18
+  BANA 05971J10   BXS                BANCORPSOUTH BANK 2017-11-16 2017-11-16
+  BANA 05969210   BXS                 BANCORPSOUTH INC 1997-07-17 1998-02-19
+    BY 12441110    BY               BYLINE BANCORP INC 2017-08-17 2017-08-17
+  AA2U 07203T10  BYBK               CARROLLTON BANCORP 2013-11-14 2013-11-14
+  BYSI 07261110   BYS            BAY STATE BANCORP INC 1998-05-14 2002-05-16
+  BZBC 12323X10  BZBC                 BUSINESS BANCORP 2003-07-17 2003-07-17
+  CAB1 13974410  CABK                 CAPITAL BANCORPO 1995-12-14 1995-12-14
+  CAB1 13974410  CABK       CAPITAL BANCORPORATION INC 1983-05-19 1983-05-19
+  CACB 14715420  CACB                  CASCADE BANCORP 2011-02-17 2011-02-17
+  CACB 14715410  CACB                  CASCADE BANCORP 1994-06-16 2002-01-17
+  CACB 14715420 CACBD                  CASCADE BANCORP 2010-12-16 2010-12-16
+  01JE 12739A10  CADE                  CADENCE BANCORP 2017-05-18 2017-05-18
+   CAL 12802610   CAL                  CAL FED BANCORP 1996-01-18 1996-01-18
+   CAL 13020930   CAL     CAL FED BANCORP INCORPORATED 1993-03-18 1993-03-18
+   CAL 13020920   CAL     CAL FED BANCORP INCORPORATED 1993-01-14 1993-01-14
+   CAL 12958310   CAL     CAL FED BANCORP INCORPORATED 1990-02-15 1992-04-16
+  02IL 13005U10  CALB  CALIFORNIA BANCORP (PRE-MERGER) 2024-08-15 2024-08-15
+  02IL 13005U10  CALB               CALIFORNIA BANCORP 2019-06-20 2019-06-20
+  CAPB 14056A10  CAPB             CAPITALSOUTH BANCORP 2005-12-15 2009-04-16
+  CAPS 14045910  CAPS      CAPITAL SAVINGS BANCORP INC 1996-08-15 1996-08-15
+  CNY1 14687560  CARV               CARVER BANCORP INC 2011-12-15 2011-12-15
+  CNY1 14687510  CARV               CARVER BANCORP INC 2007-07-19 2007-07-19
+  CNY1 14687560 CARVD               CARVER BANCORP INC 2011-11-17 2011-11-17
+  CATC 13215210  CATC                CAMBRIDGE BANCORP 2004-05-20 2005-05-19
+  CATY 14915010  CATY           CATHAY GENERAL BANCORP 2005-08-18 2012-02-16
+  CATY 14915010  CATY              CATHAY BANCORP INC. 1998-07-16 2002-01-17
+  CAVB 14954710  CAVB              CAVALRY BANCORP INC 1998-05-14 1998-05-14
+  CBAN 15242010  CBAN                  CENTRAL BANCORP 1984-03-15 1984-03-15
+   CBC 19325210  CBAN                  CENTRAL BANCORP 1976-11-18 1976-11-18
+  CBBO 19723110  CBBO              COLUMBIA BANCORP/OR 1999-02-18 2010-02-18
+  CBCL 14056D10   CBC          CAPITOL BANCORP LIMITED 2003-07-17 2005-01-20
+  CFCC 14631710   CBC                 CARTERET BANCORP 1987-09-17 1987-10-15
+  AMTY 12478610  CBCB         CBC BANCORP INCORPORATED 1995-12-14 1995-12-14
+  AMTY 12478610  CBCB                    AMITY BANCORP 1993-07-15 1993-07-15
+  CBCI 13138610  CBCI                  CALUMET BANCORP 1993-05-20 1999-02-18
+  CBCL 14056D10  CBCL          CAPITOL BANCORP LIMITED 1996-03-14 2001-02-15
+  CBCN 19549910  CBCN                 COLONIAL BANCORP 1983-08-18 1983-08-18
+  CBCO 12493610  CBCO                   CB BANCORP INC 1995-08-17 1995-08-17
+  CBCP 13973410  CBCP      CAPITAL BANCORP / MIAMI, FL 1995-10-19 1995-10-19
+  CBCL 14056D10  CBCR          CAPITOL BANCORP LIMITED 2011-02-17 2011-02-17
+  CBCL 14056D10 CBCRQ          CAPITOL BANCORP LIMITED 2012-08-16 2012-08-16
+  CBES 12479410  CBES                 CBES BANCORP INC 1997-05-15 1998-06-18
+  COBA 20051910   CBH          COMMERCE BANCORP INC NJ 1996-10-17 2002-01-17
+  CBMD 19722710  CBMD                 COLUMBIA BANCORP 1995-07-20 2002-02-14
+  CBNA 15746L10  CBNA         CHAIN BRIDGE BANCORP INC 2024-11-14 2024-11-14
+  CBNB 20084110  CBNB              COMMERCE BANCORP CA 1995-12-14 1995-12-14
+  CBNC 13920910  CBNJ                 CAPE BANCORP INC 2007-12-20 2012-02-16
+  CNJB 20343B10  CBNJ  COMMUNITY BANCORP OF NEW JERSEY 1999-11-18 2001-01-18
+  CNGB 14349010  CBNJ                 CARNEGIE BANCORP 1997-10-16 1997-11-20
+  02AQ 13973710  CBNK              CAPITAL BANCORP INC 2018-11-15 2018-11-15
+  CBNP 16856510  CBNK             CHICOPEE BANCORP INC 2006-08-17 2006-09-14
+  CBON 20343T10  CBON         COMMUNITY BANCORP/NEVADA 2005-01-20 2009-09-17
+  CBON 20343T10 CBONQ         COMMUNITY BANCORP/NEVADA 2010-06-17 2010-06-17
+  CBRP 21103010  CBRP                    CONTL BANCORP 1986-02-20 1986-02-20
+  CBSA 19041P10  CBSA     COASTAL BANCORP INCORPORATED 1994-08-18 2001-01-18
+  CBSA 19041510  CBSA     COASTAL BANCORP INCORPORATED 1992-07-16 1992-07-16
+  CCBI 20162L10  CCBI       COMMERCIAL CAP BANCORP INC 2003-03-20 2003-03-20
+  CCBN 15314510  CCBN            CENTRAL COAST BANCORP 2004-06-17 2004-06-17
+  CCBN 15314510  CCBN             CENTRAL COST BANCORP 2002-08-15 2002-08-15
+  AA49 20046810  CCBP                COMM BANCORP INC. 2001-05-17 2003-08-14
+  CCBT 12487S10  CCBT                CCBT BANCORP INC. 1999-02-18 1999-02-18
+  CEBC 15133T10  CEBC               CENTENNIAL BANCORP 1995-10-19 2001-02-15
+  CEN3 15643310  CENB         CENTURY BANCORP INC (NC) 1997-12-18 1998-04-16
+  CEN3 15643310  CENB              CENTURY BANCORP INC 1997-09-18 1997-09-18
+   CFB 17461910   CFB       CITIZENS FIRST BANCORP N J 1991-02-14 1991-05-16
+  CFBN 12519710  CFBN                  CFB BANCORP INC 1995-10-19 1995-10-19
+   CFK 20038010   CFK                   COMFED BANCORP 1995-12-14 1995-12-14
+  CFS2 12492710  CFSB                     CFSB BANCORP 1992-08-20 1999-02-18
+  CFTP 20364Q10  CFTP        COMMUNITY FEDERAL BANCORP 1996-06-20 1999-11-18
+  CIBN 17294810  CIBC         CITIZENS BANCORP/INDIANA 1997-12-18 1999-01-14
+  CIBI 20371910  CIBI  COMMUNITY INVESTORS BANCORP INC 1995-07-20 2000-08-17
+  CIBI 20371920  CIBN  COMMUNITY INVESTORS BANCORP INC 2005-12-15 2005-12-15
+  CITY 31959110  CITY FIRST CITY BANCORP INC TENNESSEE 1990-04-19 1990-04-19
+  CITZ 12525D10  CITZ                  CFS BANCORP INC 1998-08-20 1998-08-20
+  CIVC 17878810  CIVC                    CIVIC BANCORP 1991-02-14 2001-02-15
+  MO1K 15377010  CJBK           CENTRAL JERSEY BANCORP 2005-01-20 2005-01-20
+  CKFB 12561J10  CKFB         CKF BANCORP INCORPORATED 1998-11-19 2012-08-16
+  CKFB 12561J10 CKFBE         CKF BANCORP INCORPORATED 2006-12-14 2006-12-14
+  CMBC 20342P10  CMBC           COMMUNITY BANCORP INC. 2003-10-16 2004-02-19
+  CMSB 20268X10  CMSB         COMMONWEALTH BANCORP INC 1996-06-20 2001-01-18
+  CMSB 20328010  CMSB         COMMONWEALTH BANCORP INC 1994-08-18 1994-08-18
+  CMSB 20281110  CMSB         COMMONWEALTH BANCORP INC 1994-06-16 1994-06-16
+  CNBA 16490310  CNBA              CHESTER BANCORP INC 1996-11-14 2015-04-16
+  AA3O 15140810  CNBC              CENTER BANCORP INC. 2001-05-17 2012-02-16
+  CNBD 12612M10  CNBD                     CNBC BANCORP 2000-04-20 2001-08-16
+  CNBK 15643210  CNBK         CENTURY BANCORP INC (MA) 1997-12-18 1998-02-19
+  CNBK 15643210  CNBK              CENTURY BANCORP INC 1990-01-18 1990-01-18
+  CNBK 15643210 CNBKA              CENTURY BANCORP INC 2021-01-14 2021-01-14
+  CNBK 15643210 CNBKA         CENTURY BANCORP INC (MA) 2003-03-20 2003-03-20
+  CNIT 15131W10  CNIT                CENIT BANCORP INC 1994-08-18 2001-02-15
+  AA3O 20786W10  CNOB         CONNECTONE BANCORP, INC. 2026-08-20 2026-08-20
+  AA3O 20786W10  CNOB           CONNECTONE BANCORP INC 2014-07-17 2014-07-17
+  CNOB 20786U10  CNOB           CONNECTONE BANCORP INC 2013-02-14 2013-03-14
+  CNSB 12613P10  CNSB                  CNS BANCORP INC 1996-07-18 1999-03-18
+  CNSK 22290610  CNSK             COVENANT BANCORP INC 1997-06-19 1997-06-19
+  CNSK 22283710  CNSK             COVENANT BANCORP INC 1995-10-19 1995-10-19
+  CNY1 14687510   CNY               CARVER BANCORP INC 1997-09-18 1998-05-14
+  FA1A 20416Q10   COB             COMMUNITYONE BANCORP 2013-07-18 2013-07-18
+  COBA 20051910  COBA          COMMERCE BANCORP INC NJ 1990-02-15 1996-01-18
+  COBH 70867710  COBH        PENNSYLVANIA COMM BANCORP 2003-10-16 2004-02-19
+  COBI 19075010  COBI                    COBANCORP INC 1995-07-20 1998-05-14
+  COFD 19390110  COFD           COLLECTIVE BANCORP INC 1994-08-18 1994-08-18
+  COHB 19251310  COHB              COHOES BANCORP INC. 1999-03-18 1999-09-16
+  CPBC 20401810  CPBC       COMMUNITY PARTNERS BANCORP 2007-05-17 2007-05-17
+  CBCF 17442030  CRBC    CITIZENS REPUBLIC BANCORP INC 2013-03-14 2013-03-14
+  CBCF 17442030  CRBC        CITIZENS REPUBLIC BANCORP 2011-08-18 2011-08-18
+  CBCF 17442010  CRBC        CITIZENS REPUBLIC BANCORP 2007-01-18 2010-04-15
+  CBCF 17442030 CRBCD        CITIZENS REPUBLIC BANCORP 2011-07-14 2011-07-14
+  AA2U 14528210  CRRB               CARROLLTON BANCORP 2001-05-17 2005-05-19
+  CRZ2 22523310  CRZY    CRAZY WOMAN CREEK BANCORP INC 1997-10-16 2004-09-16
+  CLFT 18687310  CSBK              CLIFTON BANCORP INC 2014-04-17 2014-04-17
+  CLFT 18712Q10  CSBK      CLIFTON SAVINGS BANCORP INC 2004-05-20 2012-02-16
+  CTBC 15200710  CTBC                 CENTERRE BANCORP 1986-01-16 1986-01-16
+  PKVL 20414910  CTBI    COMMUNITY TRUST BANCORP, INC. 2026-08-20 2026-08-20
+  PKVL 20414910  CTBI      COMMUNITY TRUST BANCORP INC 1997-01-16 2012-02-16
+  SKAN 15140910  CTBK          SKANEATELES BANCORP INC 1990-05-17 1990-05-17
+  CTZN 17461R10  CTZN      CITIZENS FIRST BANCORP INC. 2001-03-15 2010-03-18
+  CTZ1 17302910  CTZN               CITFED BANCORP INC 1992-04-16 1998-05-14
+  CUUU 23204G10  CUBI          CUSTOMERS BANCORP, INC. 2026-08-20 2026-08-20
+  CUUU 23204G10  CUBI            CUSTOMERS BANCORP INC 2013-05-16 2016-05-19
+  LCNB 12652910  CUBN                       CU BANCORP 1990-07-19 1990-07-19
+  CUBN 12653410  CUNB                       CU BANCORP 2014-08-14 2014-08-14
+  CUUU 23204G10  CUUU            CUSTOMERS BANCORP INC 2012-11-15 2012-11-15
+  AA4S 16633510  CVAL           CHESTER VALLEY BANCORP 2001-05-17 2001-11-15
+  CE1E 15568510  CVCY CENTRAL VALLEY COMMUNITY BANCORP 2004-04-15 2009-12-17
+  AA3F 19202510  CVLY       CODORUS VALLEY BANCORP INC 2021-01-14 2021-01-14
+  AA3F 19202510  CVLY      CODORUS VALLEY BANCORP INC. 2001-05-17 2001-10-18
+  CO5L 12671L10  CWBK                       CW BANCORP 2021-01-14 2021-01-14
+  CWLZ 22376720  CWLZ                  COWLITZ BANCORP 2010-04-15 2010-07-15
+  CWLZ 22376710  CWLZ                  COWLITZ BANCORP 1998-05-14 2001-02-15
+  CWLZ 22376720 CWLZD                  COWLITZ BANCORP 2010-03-18 2010-03-18
+  CYNA 13875210  CYBA                   CANYON BANCORP 2006-07-20 2011-08-18
+  CYNA 13875210 CYBAE                   CANYON BANCORP 2011-06-16 2011-06-16
+  CZWI 17490310  CZWI   CITIZENS COMMUNITY BANCORP INC 2006-11-16 2006-11-16
+  CZWI 17453V10  CZWI CITIZENS COMM BANCORP/EAU CLAIRE 2005-10-20 2005-10-20
+  USBI 23744410  DBCI                DARTMOUTH BANCORP 1990-04-19 1990-04-19
+  DCBI 24717910  DCBI     DELPHOS CITIZENS BANCORP INC 1997-10-16 1998-04-16
+  DEAR 24242R10  DEAR             DEARBORN BANCORP INC 1998-08-20 1998-08-20
+  DIM1 25392210  DIME           DIME COMMUNITY BANCORP 1997-11-20 1997-11-20
+  DIME 25429Q10   DME     DIME BANCORP INCORPORATED NY 1995-01-19 2000-01-20
+  DIME 25429P10   DME     DIME BANCORP INCORPORATED NY 1994-06-16 1994-06-16
+  DNBK 23644210  DNBK              DANVERS BANCORP INC 2007-12-20 2008-09-18
+  VFBK 27626910  EBCP     EASTERN BANCORP INCORPORATED 1995-07-20 1995-07-20
+   EBI 29439810   EBI    EQUALITY BANCORP INCORPORATED 1998-11-19 2000-07-20
+  EA0V 26942G10  EBMT        EAGLE BANCORP MONTANA INC 2010-05-20 2010-05-20
+  EA0V 26942B10  EBMT                 EAGLE BANCORP MT 2004-04-15 2005-08-18
+  EA0V 26942G10 EBMTD                 EAGLE BANCORP MT 2010-04-15 2010-04-15
+  EBSB 58958U10  EBSB  MERIDIAN BANCORP INC (MARYLAND) 2019-08-15 2019-08-15
+  EBSB 58958U10  EBSB             MERIDIAN BANCORP INC 2014-08-14 2014-08-14
+  EBSB 58964Q10  EBSB  MERIDIAN INTERSTATE BANCORP INC 2007-12-20 2012-02-16
+  AA37 26825310  ECBE                  ECB BANCORP INC 2001-05-17 2012-05-17
+  EFBC 29165710  EFBC       EMPIRE FEDERAL BANCORP INC 1997-11-20 1998-03-19
+   EFC 26842310   EFC                  EFC BANCORP INC 1998-05-14 1998-05-14
+  EBGN 26894810  EGBN              EAGLE BANCORP, INC. 2026-08-20 2026-08-20
+  EBGN 26894810  EGBN                EAGLE BANCORP INC 2002-01-17 2002-01-17
+  HSBK 29092310  EIRE         EMERALD ISLE BANCORP INC 1996-10-17 1998-02-19
+   ELB 28467910   ELB                 ELDORADO BANCORP 1989-04-20 1997-03-20
+   ELB 28467910   ELB              ELDORADO BANCORP CA 1995-12-14 1995-12-14
+  EPIK 29425010  EPIK                     EPIC BANCORP 2005-01-20 2005-01-20
+  ESBB 26884010  ESBB                  ESB BANCORP INC 1991-01-17 1991-01-17
+  ESBI 26892310  ESBI               ESB BANCORP INC/NC 1997-10-16 1997-10-16
+  ESSA 29667D10  ESSA                 ESSA BANCORP INC 2007-04-19 2012-02-16
+  EVBN 29911Q20  EVBN                EVANS BANCORP INC 2002-05-16 2011-03-17
+  EVGN 30018210  EVGN            EVERGREEN BANCORP DEL 1995-12-14 1998-02-19
+  EWBC 27579R10  EWBC          EAST WEST BANCORP, INC. 1999-02-18 2026-08-20
+  EWBC 27579R10  EWBC            EAST WEST BANCORP INC 2021-02-18 2021-02-18
+  EXBN 30087110  EXBN                 EXCHANGE BANCORP 1977-09-15 1977-09-15
+  EXCG 30086910  EXCG                 EXCHANGE BANCORP 1988-06-16 1988-06-16
+   FAB 33792910   FAB     FIRSTFED AMERICA BANCORP INC 1997-10-16 1998-05-14
+  FALN 31793810  FALN       FIRST ALLEN PARISH BANCORP 1997-10-16 1998-05-14
+  FAMA 31846710  FAMA       FIRST AMARILLO BANCORP TEX 1992-11-19 1992-11-19
+  FBAN 33761510  FBAN                 FIRSTBANCORP INC 1983-10-20 1983-10-20
+  FBBC 31930110  FBBC           FIRST BELL BANCORP INC 1995-07-20 2002-03-14
+  FLGS 33793070   FBC             FLAGSTAR BANCORP INC 2012-10-18 2012-10-18
+  FLGS 33793050   FBC             FLAGSTAR BANCORP INC 2010-06-17 2010-06-17
+  FLGS 33793010   FBC             FLAGSTAR BANCORP INC 2001-07-19 2001-07-19
+  FBCI 31583B10  FBCI           FIDELITY BANCORP, INC. 1995-03-16 2001-11-15
+  FBCV 31867L10  FBCV   FIRST BANCORP VINENNES INDIANA 1993-05-20 1994-08-18
+  FBEI 31867T10  FBEI   FIRST BANCORP OF INDIANA, INC. 1999-05-20 1999-09-16
+  FBER 31891510  FBER             FIRST BERGEN BANCORP 1997-10-16 1999-02-18
+  FBFW 33741110  FBFW                  1ST UTD BANCORP 1979-12-20 1979-12-20
+  FBNC 31891010  FBNC   FIRST BANCORP (NORTH CAROLINA) 2020-04-16 2020-04-16
+  FBNC 31891010  FBNC                    FIRST BANCORP 2016-12-15 2016-12-15
+  FBNC 31891010  FBNC                FIRST BANCORP N C 1995-12-14 2012-02-16
+  FBNK 31985010  FBNK    FIRST CONNECTICUT BANCORP INC 2011-08-18 2018-10-18
+  FBOH 31867710  FBOH                 1ST BANCORP OHIO 1989-06-15 1989-06-15
+  FBOH 31867710  FBOH                 FIRST BANCORPORA 1986-08-14 1986-08-14
+  FFPR 31867270   FBP                    FIRST BANCORP 2014-06-19 2014-06-19
+  FFPR 31867270   FBP        FIRST BANCORP PUERTO RICO 2011-01-20 2011-01-20
+  FFPR 31867210   FBP        FIRST BANCORP PUERTO RICO 2004-02-19 2004-02-19
+  FBEI 31867T20  FBPI   FIRST BANCORP OF INDIANAI INC. 2008-05-15 2008-05-15
+   FBS 31927910   FBS                     U.S. BANCORP 1994-01-20 1996-02-15
+   FBT 31959310   FBT         FIRST CITY BANCORP TEXAS 1990-01-18 1991-02-14
+  027W 31948P10  FCBP FIRST CHOICE BANCORP (CALIFORNIA 2020-03-19 2020-03-19
+  027W 31948P10  FCBP             FIRST CHOICE BANCORP 2018-09-20 2018-09-20
+  FCBP 31983B10  FCBP          FIRST COMMUNITY BANCORP 2003-02-20 2003-02-20
+  CN05 31943010  FCBX            FIRST CAPITAL BANCORP 2005-01-20 2005-01-20
+  FCCY 31986N10  FCCY         1ST CONSTITUTION BANCORP 2002-02-14 2002-02-14
+  FCEN 31942410  FCEN           1ST CENTENNIAL BANCORP 2004-05-20 2004-07-15
+  FCBO 31971610  FCOB         1ST COLONIAL BANCORP INC 2004-05-20 2006-07-20
+  FCOB 31990030  FCOB     FIRST COMMERCIAL BANCORP INC 1997-01-16 1997-01-16
+  FCOB 31990010  FCOB     FIRST COMMERCIAL BANCORP INC 1990-06-14 1990-06-14
+  FCOB 31990010  FCOB                 1ST COML BANCORP 1987-09-17 1987-09-17
+  CITY 31959110   FCT FIRST CITY BANCORP INC TENNESSEE 1992-02-20 1995-04-20
+  FCTB 31739610  FCTB         FINANCIAL CENTER BANCORP 1990-04-19 1990-04-19
+  FCRV 31943810  FCVA        FIRST CAPITAL BANCORP INC 2007-06-14 2015-08-20
+  FCRV 31943810  FCVA         FIRST CAPITAL BANCORPINC 2014-10-16 2014-10-16
+  FFD1 31592120  FDLB         FIDELITY FEDERAL BANCORP 2005-03-17 2005-03-17
+  FESX 32010310  FESX              FIRST ESSEX BANCORP 1995-12-14 2002-02-14
+   FFB 32019510   FFB    FIRST FIDELITY BANCORPORATION 1992-01-16 1995-01-19
+  FFBA 31976410  FFBA FIRST COLORADO BANCORP INCORPORA 1996-01-18 1997-11-20
+  FFBA 31995110  FFBA FIRST COLORADO BANCORP INCORPORA 1994-07-14 1994-07-14
+  FFBC 32020910  FFBC         FIRST FINANCIAL BANCORP. 2026-08-20 2026-08-20
+  FFBC 32020910  FFBC          FIRST FINANCIAL BANCORP 1995-04-20 2012-02-16
+  FFBI 32020X10  FFBI FIRST FINANCIAL BANCORP ILLINOIS 1996-03-14 1998-03-19
+  FFBF 34325810  FFBK             FLORIDAFIRST BANCORP 2001-01-18 2001-01-18
+  FFBF 34325710  FFBK             FLORIDAFIRST BANCORP 1999-04-15 1999-09-16
+  FFBZ 31996610  FFBZ   FIRST FEDERAL BANCORP INC OHIO 1993-07-15 2001-11-15
+  FFDB 33761Q10  FFDB     FIRSTFED BANCORP BESSEMER AL 1997-10-16 2002-02-14
+  FFD1 31592110  FFED         FIDELITY FEDERAL BANCORP 1997-11-20 2000-05-18
+  FFFB 31998810  FFFB  FIRST FEDERAL FINANCIAL BANCORP 1997-09-18 1997-09-18
+  FFLC 30242W10  FFLC                 FFLC BANCORP INC 1994-07-14 2002-02-14
+  OLTH 32018A10  FFOL  FIRST FEDERAL OF OLATHE BANCORP 2000-10-19 2000-10-19
+  FFPB 33589B10  FFPB         FIRST PALM BEACH BANCORP 1994-06-16 1998-10-15
+  FFPC 34090210  FFPC   FLORIDA 1ST BANCORPORATION INC 1995-05-18 1995-05-18
+  FFPC 34065310  FFPC   FLORIDA 1ST BANCORPORATION INC 1994-01-20 1995-02-16
+  FFPC 32018010  FFPC   FLORIDA 1ST BANCORPORATION INC 1992-12-17 1992-12-17
+  FFWD 97823710  FFWD                 WOOD BANCORP INC 1995-09-14 1998-11-19
+  MHBK 32054T10  FIBI     FIRST INTER-BANCORP NEW YORK 1990-01-18 1990-01-18
+  FIBP 32055710  FIBP           FIRST INTERNET BANCORP 2009-05-14 2009-05-14
+  FINW 31813A10  FINW                  FINWISE BANCORP 2022-01-20 2022-01-20
+  FIOW 32021210  FIOW     FIRST FINANCIAL BANCORP IOWA 1996-03-14 1996-03-14
+  FITB 31677310  FITB              FIFTH THIRD BANCORP 1995-12-14 2012-02-16
+  FITB 31677310  FITB                  5TH 3RD BANCORP 1984-03-15 1984-03-15
+  FKKY 35212820  FKKY      FRANKFORT FIRST BANCORP INC 1997-12-18 2001-08-16
+  FKKY 35212810  FKKY      FRANKFORT FIRST BANCORP INC 1996-04-18 1996-04-18
+  FLBC 31787C10  FLBC         FINGER LAKES BANCORP INC 2002-02-14 2002-02-14
+  FLGS 33793010  FLGS             FLAGSTAR BANCORP INC 1997-11-20 2001-04-19
+  FMAO 30779N10  FMAO  FARMERS & MERCHANTS BANCORP INC 2014-07-17 2014-07-17
+  FMAO 30779N10  FMAO FARMERS & MERCHANTS BANCORP INC/ 2005-07-14 2011-08-18
+  FMAR 32079510 FMAQE            FIRST MARINER BANCORP 2014-06-19 2014-06-19
+  FMAR 32079510  FMAR        FIRST MARINER BANCORP INC 1997-11-20 1998-02-19
+  FMAR 32079510 FMARQ            FIRST MARINER BANCORP 2014-02-20 2014-02-20
+  FMBC 32085910  FMBC           FIRST MICHIGAN BANCORP 1995-12-14 1995-12-14
+  FMBD 32094110  FMBD         FIRST MUTUAL BANCORP INC 1995-08-17 1998-02-19
+  FMBI 32086710  FMBI        FIRST MIDWEST BANCORP INC 2021-02-18 2021-02-18
+  FMBI 32086710  FMBI            FIRST MIDWEST BANCORP 1995-12-14 2012-02-16
+  FMBK 30237110  FMBK        F&M BANCORPORATION INC/WI 1994-06-16 1999-02-18
+  FMBN 30236710  FMBN         F&M BANCORP/FREDERICK MD 1997-04-17 2000-02-17
+  FMBN 30236710  FMBN                      F&M BANCORP 1996-12-19 1996-12-19
+  FMCB 30779510  FMCB      FARMERS & MERCHANTS BANCORP 2004-07-15 2004-10-14
+  FMDB 32080610  FMDB                   1ST MD BANCORP 1977-12-15 1988-10-20
+  FMDB 32080610  FMDB                 FIRST MD BANCORP 1984-03-15 1984-03-15
+  FML1 30688310  FMLY       FAMILY BANCORPORATION MASS 1991-02-14 1991-02-14
+  FWMC 32076T10  FMWC      FIRST MANITOWOC BANCORP INC 2009-07-16 2009-07-16
+  FNBC 33590110    FN        FIRST NATIONAL BANCORP CA 1990-02-15 1992-04-16
+  FNBC 33590110  FNBQ        FIRST NATIONAL BANCORP CA 2003-03-20 2003-07-17
+  FNCE 32054Q10  FNCE  FIRST INTERNATIONAL BANCORP INC 1997-11-20 2001-06-14
+  FNLC 31866P10  FNLC                FIRST BANCORP INC 2008-05-15 2012-02-16
+  013S 33583410  FNWB          FIRST NORTHWEST BANCORP 2016-06-16 2021-09-16
+  FNWB 30253510  FNWB                      FNW BANCORP 1987-06-18 1987-06-18
+  NWIN 31812F10  FNWD                  FINWARD BANCORP 2021-06-17 2022-01-20
+  FOBC 31309110  FOBC             FED ONE BANCORP INC. 1995-04-20 1998-02-19
+  FOKL 33585510  FOKL                 1ST OKLA BANCORP 1976-04-15 1976-04-15
+  FOOT 34490510  FOOT           FOOTHILL INDPT BANCORP 1990-01-01 2002-02-14
+  FORF 34963010  FORB          FORTUNE BANCORP FLORIDA 1992-02-20 1992-03-19
+  FOUN 34991210  FOUN           FOUNDATION BANCORP INC 1997-10-16 1998-05-14
+  FPBN 30255110  FPBN                  F P BANCORP INC 1997-07-17 1997-08-14
+  FCRV 31943810  FPBX        FIRST CAPITAL BANCORP INC 2006-10-19 2006-10-19
+  FPRY 32021010  FPRY     FIRST FINANCIAL BANCORP FLOR 1991-08-15 1991-08-15
+  FPTB 33589V10  FPTB       FIRST PACTRUST BANCORP INC 2004-06-17 2004-06-17
+  FPTB 33589V10  FPTB           FIRST PACTRUST BANCORP 2003-10-16 2003-11-20
+  RFBI 76041610  FRBK       REPUBLIC FIRST BANCORP INC 1998-04-16 2002-02-14
+  RFBI 76041610 FRBKQ       REPUBLIC FIRST BANCORP INC 2024-09-19 2024-09-19
+  FRFD 31983110  FRFD      FIRST COMMUNITY BANCORP DEL 1995-12-14 1995-12-14
+  FI2T 33615C10  FRGB           FIRST REGIONAL BANCORP 2004-04-15 2010-02-18
+  FI2T 33615C10 FRGBQ           FIRST REGIONAL BANCORP 2013-01-17 2013-01-17
+  03HC 33830T10  FSBC                FIVE STAR BANCORP 2021-06-17 2021-06-17
+  FSBC 33645S10  FSBC            1ST STATE BANCORP INC 2005-04-14 2005-04-14
+  FSBC 33645S10  FSBC         FIRST STATE BANCORP INC. 2000-06-15 2000-06-15
+  FSVA 31583110  FSBI              FIDELITY BANCORP PA 1995-12-14 2001-12-20
+  NSBC 33646W10  FSBK              FIRST SOUTH BANCORP 2000-03-16 2012-02-16
+  FSBW 30263Y10  FSBW                   FS BANCORP INC 2017-04-20 2017-04-20
+  FSDB 33740N10  FSDB           1ST UNITED BANCORP INC 2009-09-17 2009-09-17
+  SLAN 33640T10  FSLA      FIRST SENTINEL BANCORP INC. 1999-01-14 2001-02-15
+  SLAN 33646K10  FSLA         FIRST SOURCE BANCORP INC 1998-05-14 1998-05-14
+  FSNM 33645310  FSNM       FIRST STATE BANCORPORATION 1994-07-14 2010-08-19
+  FSNM 33645310 FSNMQ       FIRST STATE BANCORPORATION 2012-02-16 2012-02-16
+  FSOU 33644G10  FSOU       FIRST SOUTHERN BANCORP INC 1994-06-16 1994-06-16
+  FSPG 32094710  FSPG           FIRST HOME BANCORP INC 1996-06-20 1998-02-19
+  FSPG 32051P10  FSPG           FIRST HOME BANCORP INC 1992-11-19 1992-11-19
+  FSUN 33767U10  FSUN         FIRSTSUN CAPITAL BANCORP 2024-09-19 2024-09-19
+  FTNB 35989410  FTNB               FULTON BANCORP INC 1997-07-17 1998-05-14
+  FSDB 33740N10  FUBC           1ST UNITED BANCORP INC 2009-10-15 2012-02-16
+  FUBC 33740710  FUBC               1ST UNITED BANCORP 1997-10-16 1997-10-16
+  FUBC 33740710  FUBC             FIRST UNITED BANCORP 1983-02-17 1983-02-17
+   USB 33744V10  FUSB          FIRST US BANCSHARES INC 2016-10-20 2016-10-20
+  FUSC 33741010  FUSC      FIRST UNITED BANCORPORATION 1995-07-20 1995-07-20
+  FWBI 33750510  FWBI        FIRST WESTERN BANCORP INC 1992-09-17 1999-02-18
+  FWWB 33748T10  FWWB     FIRST WASHINGTON BANCORP INC 1998-08-20 2000-04-20
+  FXCB 35137T10  FXCB            FOX CHASE BANCORP INC 2010-08-19 2012-02-16
+  FXCB 35137P10  FXCB            FOX CHASE BANCORP INC 2006-09-14 2007-02-15
+  FXCB 35137T10 FXCBD            FOX CHASE BANCORP INC 2010-07-15 2010-07-15
+  AA5G 37386510  GABC      GERMAN AMERICAN BANCORP INC 2016-03-17 2016-03-17
+  AA5G 37386510  GABC          GERMAN AMERICAN BANCORP 2001-05-17 2012-02-16
+    GB 40132110    GB                 GUARDIAN BANCORP 1989-07-20 1990-02-15
+  GBAN 36758010  GBAN                  GATEWAY BANCORP 1987-05-14 1987-05-14
+  GBBK 39164810  GBBK              GREATER BAY BANCORP 1997-10-16 2001-01-18
+  GBCB 36147510  GBCB           GBC BANCORP CALIFORNIA 1995-12-14 2002-02-14
+  GBCB 36147510  GBCB                   GBC BANCORP CA 1989-03-16 1989-03-16
+  FFSM 37637Q10  GBCI              GLACIER BANCORP INC 2021-02-18 2021-02-18
+  FFSM 37637Q10  GBCI     GLACIER BANCORP INCORPORATED 1998-08-20 2012-02-16
+  FFSM 37637610  GBCI     GLACIER BANCORP INCORPORATED 1991-01-17 1998-02-19
+  CBHQ 40075T60  GBNK                 GUARANTY BANCORP 2013-06-20 2013-06-20
+  CBHQ 40075T10  GBNK                 GUARANTY BANCORP 2008-05-15 2012-02-16
+  GBNK 36730410  GBNK      GASTON FEDERAL BANCORP INC. 1998-11-19 1998-11-19
+  GCBC 39435710  GCBC        GREENE COUNTY BANCORP INC 2021-01-14 2021-01-14
+  GCBC 39435710  GCBC       GREENE COUNTY BANCORP INC. 1999-06-17 2002-08-15
+  GFLS 39167M10  GFLS        GREATER COMMUNITY BANCORP 1999-03-18 2001-01-18
+  GFSB 36169410  GFSB         GFS BANCORP INCORPORATED 1996-03-14 1996-03-14
+  GLBK 36177810  GLBK                  GLB BANCORP INC 1998-08-20 1998-08-20
+  BVF1 39091410   GLK          GREAT LAKES BANCORP INC 2006-05-18 2006-05-18
+   GLN 37850750   GLN         GOLDEN STATE BANCORP INC 1993-09-16 1993-09-16
+   GLN 37867110   GLN         GOLDEN STATE BANCORP INC 1990-08-16 1992-04-16
+  0097 39260X10  GNBC                GREEN BANCORP INC 2014-09-18 2014-09-18
+  GNBC 37836110  GNBC                 GLENDALE BANCORP 1992-11-19 1992-11-19
+   GOV 38358410   GOV          GOUVERNEUR BANCORP INC. 1999-04-15 2005-02-17
+   GOV 38358M10  GOVB           GOUVERNEUR BANCORP INC 2023-11-16 2023-11-16
+   GOV 38358420  GOVB           GOUVERNEUR BANCORP INC 2008-10-16 2008-10-16
+  GRRB 38662730  GRRB               GRANDSOUTH BANCORP 2020-01-16 2022-02-17
+  GRRB 38662730  GRRB        GRANDSOUTH BANCORPORATION 2010-08-19 2010-08-19
+  GRRB 38662710  GRRB        GRANDSOUTH BANCORPORATION 2009-08-20 2009-08-20
+   GLN 38119710   GSB         GOLDEN STATE BANCORP INC 1997-08-14 2002-01-17
+  GSBC 39090510  GSBC       GREAT SOUTHERN BANCORP INC 1991-03-14 2012-02-16
+  GTPS 38982K10  GTPS       GREAT AMERICAN BANCORP INC 1995-10-19 2005-02-17
+  GUPB 36169210  GUPB                 GFSB BANCORP INC 1997-10-16 2004-10-14
+   GWB 39141610   GWB        GREAT WESTERN BANCORP INC 2014-11-20 2014-11-20
+  HABC 40445910  HABC                HABERSHAM BANCORP 2003-05-15 2010-01-14
+  HABK 40701310  HABK             HAMILTON BANCORP INC 1997-10-16 2015-04-16
+  HABK 40701310  HABP             HAMILTON BANCORP INC 2001-05-17 2001-05-17
+  HARB 41190110  HARB       HARBOR FLORIDA BANCORP INC 1998-03-19 1998-03-19
+  HARB 41151010  HARB       HARBOR FLORIDA BANCORP INC 1995-04-20 1998-01-15
+  HAVN 41935210  HAVN                HAVEN BANCORP INC 1994-06-16 2000-02-17
+  HBBI 43705810  HBBI        HOME BUILDING BANCORP INC 1997-10-16 1999-07-15
+  MNBC 42691510  HBCI    HERITAGE BANCORP INCORPORATED 1995-03-16 1995-03-16
+  HBCI 41315810  HBCI                 HARMONIA BANCORP 1990-01-18 1990-01-18
+  HBCP 43689E10  HBCP                 HOME BANCORP INC 2008-09-18 2013-02-14
+  HBEI 43689210  HBEI        HOME BANCORP OF ELGIN INC 1996-10-17 1998-02-19
+  HBEK 44506910  HBEK                 HUMBOLDT BANCORP 2001-11-15 2001-11-15
+  HBFW 43688910  HBFW                     HOME BANCORP 1996-03-14 1999-10-14
+  HBMD 44249610  HBMD               HOWARD BANCORP INC 2015-12-17 2015-12-17
+  HBNC 44040710  HBNC              HORIZON BANCORP INC 2018-05-17 2018-05-17
+  HBNC 44040710  HBNC          HORIZON BANCORP INDIANA 1996-03-14 2007-02-15
+  HNBK 40867E10  HBNK              HAMPDEN BANCORP INC 2007-01-18 2007-11-15
+  HBNK 42987910  HBNK             HIGHLAND BANCORP INC 1997-12-18 2000-01-20
+  HBSC 42692610  HBSC          HERITAGE BANCORP INC/SC 1998-11-19 1998-11-19
+  HCBC 44368310  HCBK          HUDSON CITY BANCORP INC 2005-09-15 2012-02-16
+  HCBC 44368310  HCBK         HUDSON CITY BANCORP INC. 1999-08-19 1999-09-16
+  HCBK 44367810   HCK     HUDSON CHARGERED BANCORP INC 1997-08-14 1998-02-19
+  HEMT 40391010  HEMT                   HF BANCORP INC 1995-12-14 1998-11-19
+  HEOP 42724R10  HEOP            HERITAGE OAKS BANCORP 2005-04-14 2005-04-14
+  HFBC 43973410  HFBC      HOPFED BANCORP INCORPORATED 1998-11-19 1998-11-19
+  HFMO 43692410  HFMO          HOME FED BANCORP MO INC 1992-01-16 1992-01-16
+  HFS2 41181910  HFSA               HARDIN BANCORP INC 1997-10-16 2000-05-18
+  HBSB 40700810  HFSB                 HAMILTON BANCORP 1994-06-16 1994-06-16
+  HLAN 42196210  HLAN                HEARTLAND BANCORP 1996-05-16 1998-06-18
+  HNFC 43341310  HNFC             ALLIANCE BANCORP INC 1993-02-18 1993-02-18
+  HNIS 42720710  HNIS         HERITAGE BANCORP INC DEL 1995-12-14 1995-12-14
+  HNIS 42720710  HNIS                 HERITAGE BANCORP 1988-10-20 1988-10-20
+  HNVR 41070910  HNVR              HANOVER BANCORP INC 2025-07-17 2025-07-17
+  HNVR 41071020  HNVR    HANOVER BANCORP INC (MINEOLA) 2022-07-14 2022-07-14
+  HNVR 41071020  HNVR              HANOVER BANCORP INC 2022-06-16 2022-06-16
+  HOBC 44249510  HOBC                   HOWARD BANCORP 1986-01-16 1986-01-16
+  HOMB 43710G10  HOME      HOME FEDERAL BANCORP INC/DE 2011-02-17 2012-02-16
+  HOMB 43709A10  HOME      HOME FEDERAL BANCORP INC/DE 2006-01-19 2006-01-19
+  HOMB 43710G10 HOMED      HOME FEDERAL BANCORP INC/DE 2007-12-20 2007-12-20
+  HOMF 43692610  HOMF             HOME FEDERAL BANCORP 1990-11-15 2001-08-16
+  HONE 41165Y10  HONE            HARBORONE BANCORP INC 2019-08-15 2020-05-14
+  HONE 41165F10  HONE            HARBORONE BANCORP INC 2016-06-16 2016-06-16
+  NARA 43940T10  HOPE                 HOPE BANCORP INC 2016-08-18 2016-08-18
+  HPBC 43730410  HPBC                HOME PORT BANCORP 1997-05-15 1998-02-19
+  HRBF 41151A10  HRBF       HARBOR FEDERAL BANCORP INC 1997-09-18 1998-05-14
+  HRBT 44412810  HRBT             HUDSON RIVER BANCORP 1998-08-20 2002-04-18
+  HRTG 42721010  HRTG                 HERITAGE BANCORP 1979-11-15 1979-11-15
+  CCFH 42727V10  HSBI HERITAGE SOUTHEAST BANCORPORATIO 2019-09-19 2019-09-19
+  HSBK 42867110  HSBK         EMERALD ISLE BANCORP INC 1995-12-14 1995-12-14
+  HSTD 43769810  HSTD         HOMESTEAD BANCORP INC/LA 1998-08-20 2004-10-14
+  BDRN 43785910  HTWN                 HOMETOWN BANCORP 1996-06-20 1996-06-20
+  BDRN 43785910  HTWN          HOMETOWN BANCORPORATION 1990-01-01 1990-01-01
+   HCO 44416510    HU            HUDSON UNITED BANCORP 1999-05-20 2001-01-18
+  HWEN 43708T10  HWEN           HOME FINANCIAL BANCORP 1997-10-16 2005-03-17
+  HWKB 42015510  HWKB                  HAWKEYE BANCORP 1982-09-16 1995-12-14
+  HWKB 42015510  HWKB           HAWKEYE BANCORPORATION 1990-05-17 1990-05-17
+   HZB 44040810   HZB                  HORIZON BANCORP 1984-03-15 1987-10-15
+  IBAN 45255610  IBAN                 IMPERIAL BANCORP 1987-01-15 1995-12-14
+  IBLB 44921910  IBLB         IBL BANCORP INCORPORATED 1998-10-15 2000-07-20
+  00HK 22190710  ICBK               COUNTY BANCORP INC 2015-02-19 2015-02-19
+   CWM 45660710  IDMC              INDYMAC BANCORP INC 2008-07-17 2008-07-17
+   CWM 45660710 IDMCQ              INDYMAC BANCORP INC 2008-11-20 2008-11-20
+   FBT 31959310  IHZZ         FIRST CITY BANCORP TEXAS 1993-06-17 1993-06-17
+   CWM 45660710   IMB              INDYMAC BANCORP INC 2007-05-17 2007-05-17
+  ITLA 45268010   IMP     IMPERIAL CAPITAL BANCORP INC 2007-08-16 2007-08-16
+  IBAN 45255610   IMP                 IMPERIAL BANCORP 1996-12-19 2000-02-17
+  ITLA 45268010  IMPC     IMPERIAL CAPITAL BANCORP INC 2009-01-15 2009-01-15
+  ITLA 45268010 IMPCQ     IMPERIAL CAPITAL BANCORP INC 2010-05-20 2010-05-20
+  INBI 45588210  INBI           INDUSTRIAL BANCORP INC 1995-12-14 2001-02-15
+  FIBP 32055710  INBK           FIRST INTERNET BANCORP 2013-03-14 2017-04-20
+  HOMF 45467410  INCB        INDIANA COMMUNITY BANCORP 2008-05-15 2008-05-15
+  CAYB 46334710  IROQ        IROQUOIS BANCORP NEW YORK 1990-03-15 2000-02-17
+  ISBC 46146L10  ISBC            INVESTORS BANCORP INC 2014-05-15 2014-05-15
+  ISBC 46146P10  ISBC            INVESTORS BANCORP INC 2005-09-15 2012-02-16
+  IUBC 45514910  IUBC           INDIANA UNITED BANCORP 1995-08-17 2000-01-20
+  IWBK 46093110  IWBK   INTERWEST BANCORP INCORPORATED 1995-08-17 2000-07-20
+  IWBK 46091610  IWBK   INTERWEST BANCORP INCORPORATED 1991-11-14 1991-11-14
+  JXSB 46924920  JAXB         JACKSONVILLE BANCORP INC 2013-11-14 2013-11-14
+  JXSB 46924910  JAXB         JACKSONVILLE BANCORP INC 2003-03-20 2004-06-17
+  JBNC 47236810  JBNC      JEFFERSON BANCORP INC / FLA 1992-12-17 1992-12-17
+  JEBC 47237010  JEBC       JEFFERSON BANCORP INC / LA 1995-10-19 1995-10-19
+  JFBC 47559A10  JFBC           JEFFERSONVILLE BANCORP 2003-10-16 2009-12-17
+  JHSL 41133710  JHSL              HANSON JOHN BANCORP 1990-09-20 1990-09-20
+  JMBI 47033810  JMBI             JAMES MONROE BANCORP 2003-06-19 2003-07-17
+  JMSB 47805L10  JMSB        JOHN MARSHALL BANCORP INC 2025-08-14 2025-08-14
+  JOAC 47767310  JOAC              JOACHIM BANCORP INC 1996-12-19 1998-05-14
+  JSBA 47490010  JSBA        JEFFERSON SAVINGS BANCORP 1993-06-17 2001-02-15
+  JXSB 46924P10  JXSB         JACKSONVILLE BANCORP INC 2002-05-16 2002-05-16
+  JXVL 46924810  JXVL      JACKSONVILLE BANCORP INC/TX 2003-05-15 2003-05-15
+  JXVL 46924810  JXVL     JACKSONVILLE BANCORP INC/OLD 2002-05-16 2002-05-16
+  JXVL 46924810  JXVL         JACKSONVILLE BANCORP INC 1998-01-15 2002-02-14
+  SOCI 49326710   KEY                          KEYCORP 1994-03-17 2001-01-18
+   KEY 49326310   KEY                          KEYCORP 1987-01-15 1987-01-15
+   KEY 49326310   KEY                        KEY BANKS 1986-01-16 1986-01-16
+   KEY 49326310   KEY                       KEYCORP NY 1980-11-20 1980-11-20
+  KEYB 49308N10  KEYB          KEY FLORIDA BANCORP INC 1998-07-16 1998-07-16
+  KFBI 49842P10  KFBI        KLAMATH FIRST BANCORP INC 1995-10-19 2001-01-18
+  KFBC 48246S10  KFED                    K-FED BANCORP 2004-05-20 2005-01-20
+  KFFB 49129210  KFFB   KENTUCKY FIRST FEDERAL BANCORP 2005-03-17 2006-08-17
+  KNBT 48292110  KNBT        KNBT BANCORP INCORPORATED 2003-11-20 2003-11-20
+  KNKB 48424310   KNK                 KANKAKEE BANCORP 1995-05-18 2002-03-14
+  KNKB 48424310  KNKB                 KANKAKEE BANCORP 1993-07-15 1993-07-15
+  KNWP 49178410  KNWP                  KENWOOD BANCORP 1997-10-16 1997-10-16
+  KSAV 48266R10  KSAV                  KS BANCORP INC. 1999-02-18 2005-02-17
+  KSAV 48266R20  KSBI                   KS BANCORP INC 2018-10-18 2018-10-18
+  KSAV 48266R20  KSBI                  KS BANCORP INC. 2005-04-14 2005-04-14
+  KSBK 48266710  KSBK                  KSB BANCORP INC 1997-10-16 1999-02-18
+   KYF 49129010   KYF       KENTUCKY FIRST BANCORP INC 1997-09-18 2001-07-19
+  LABN 50746710  LABN          LAKE ARIEL BANCORP INC. 1998-05-14 2000-02-17
+  LARK 51504L10  LARK             LANDMARK BANCORP INC 2001-10-18 2002-05-16
+  LBAI 51163710  LBAI             LAKELAND BANCORP INC 2002-06-20 2012-02-16
+  LBCI 53017410  LBCI                  LIBERTY BANCORP 1995-12-14 1995-12-14
+  LBCI 53017410  LBCI          LIBERTY BANCORP INC DEL 1993-02-18 1993-02-18
+  LBTM 53017Q10  LBCP              LIBERTY BANCORP INC 2006-08-17 2010-03-18
+  LIBN 53017510  LBNA         LIBERTY BANCORP INC OKLA 1992-06-18 1992-06-18
+  LEGC 52463G10  LEGC               LEGACY BANCORP INC 2005-12-15 2009-12-17
+  022U 52730D20  LEVL            LEVEL ONE BANCORP INC 2018-05-17 2018-05-17
+  LFSB 52989310  LFSB                  LFS BANCORP INC 1996-02-15 1996-02-15
+  LGFB 50191810  LGFB                      LGF BANCORP 1993-05-20 1993-05-20
+  LIBB 52990510  LIBB             LIBERTY BANCORP INC. 1998-11-19 1998-11-19
+  LIFB 53193210  LIFB               LIFE BANCORP, INC. 1995-03-16 1995-03-16
+  LISB 54266210  LISB          LONG ISLAND BANCORP INC 1994-06-16 1994-06-16
+   LJC 50345610   LJC                 LA JOLLA BANCORP 1988-01-14 1995-12-14
+  PBIB 53262L10  LMST            LIMESTONE BANCORP INC 2018-07-19 2018-07-19
+  LNBB 50210010  LNBB                      LNB BANCORP 2003-03-20 2003-04-17
+  LNBC 53079210  LNBC      LIBERTY NATL BANCORP INC KY 1990-01-18 1991-05-16
+  LNCB 53287910  LNCB                  LINCOLN BANCORP 1999-02-18 1999-09-16
+  LNKB 53578P10  LNKB                  LINKBANCORP INC 2022-10-20 2022-10-20
+  LNXC 52625310  LNXC                    LENOX BANCORP 1997-10-16 1998-04-16
+  LODE 20566510  LODE                 COMSTOCK BANCORP 1998-08-20 1998-08-20
+  LPSB 51665110  LPSB              LAPORTE BANCORP INC 2012-11-15 2015-05-14
+  LPSB 51665010  LPSB              LAPORTE BANCORP INC 2007-10-18 2011-05-19
+  LPSB 51665110 LPSBD              LAPORTE BANCORP INC 2012-10-18 2012-10-18
+   MAB 59591510   MAB              MID-AMERICA BANCORP 1997-11-20 2001-01-18
+  MAFB 55261R10  MAFB                  MAF BANCORP INC 1991-01-17 2001-02-15
+  MSBB 55351710   MBB                  MSB BANCORP INC 1996-09-19 1998-02-19
+  MBBC 61239H10  MBBC         MONTEREY BAY BANCORP INC 1997-07-17 2001-02-15
+   MBR 58734P10  MBCR     MERCANTILE BANCORP/QUINCY IL 2012-04-19 2012-04-19
+   MBR 58734P10 MBCRQ     MERCANTILE BANCORP/QUINCY IL 2013-07-18 2013-07-18
+  MBIA 58843810  MBIA        MERCHANTS BANCORP INC DEL 1994-06-16 1999-02-18
+  MBIN 58844R10  MBIN                MERCHANTS BANCORP 2017-12-14 2017-12-14
+  BCBF 55990610  MBNK          MAIN STREET BANCORP INC 1998-05-14 1998-05-14
+   MBP 59540G10   MBP             MID PENN BANCORP INC 2003-05-15 2003-07-17
+   MBR 58734P10   MBR     MERCANTILE BANCORP/QUINCY IL 2005-12-15 2005-12-15
+  MBSP 60650310  MBSP             MITCHELL BANCORP INC 1997-10-16 1998-08-20
+  MCBF 60904520  MCBF    MONARCH COMMUNITY BANCORP INC 2013-07-18 2013-07-18
+  MCBF 60904510  MCBF    MONARCH COMMUNITY BANCORP INC 2004-10-14 2012-10-18
+  MCBF 60904510  MCBF        MONARCH COMMUNITY BANCORP 2003-02-20 2003-02-20
+  MCBF 60904520 MCBFD    MONARCH COMMUNITY BANCORP INC 2013-06-20 2013-06-20
+  03HQ 62400410  MCBI    MOUNTAIN COMMERCE BANCORP INC 2021-06-17 2021-06-17
+  MO1K 60953910  MCBK       MONMOUTH COMMUNITY BANCORP 2004-04-15 2004-06-17
+  HMST 43785V10  MCHB                MECHANICS BANCORP 2025-09-18 2025-09-18
+   MDB 74311210   MDB         PROFESSIONAL BANCORP INC 1994-12-15 2000-03-16
+  MSBK 58413110  MDBK              MEDFORD BANCORP INC 1997-12-18 2002-01-17
+  MELR 58555310  MELR              MELROSE BANCORP INC 2014-11-20 2014-11-20
+  METB 59191310  METB           METROBANCORP / INDIANA 1995-10-19 2001-02-15
+  COBH 59161R10  METR                METRO BANCORP INC 2009-06-18 2012-02-16
+  ATAN G6063010  MFCB                  MFC BANCORP LTD 2017-11-16 2017-11-16
+  MFS1 57406110  MFSL             MARYLAND FED BANCORP 1993-04-15 1998-05-14
+  MGNB 56009010  MGNB     MAHONING NATIONAL BANCORP/OH 1997-11-20 1998-05-14
+  MGNL 55920010  MGNL              MAGNA BANCORP, INC. 1995-04-20 1995-04-20
+  MGYB 55977T20  MGYR               MAGYAR BANCORP INC 2021-07-15 2021-07-15
+  MGYB 55977T10  MGYR               MAGYAR BANCORP INC 2006-03-16 2006-03-16
+  MHBC 59451T10  MHBC   MICHIGAN HERITAGE BANCORP INC. 1998-11-19 2010-08-19
+  MHBC 59451T10 MHBCE   MICHIGAN HERITAGE BANCORP INC. 2010-06-17 2010-06-17
+  MLFB 55305M10  MLBC                   ML BANCORP INC 1996-09-19 1996-09-19
+  MLFB 55306W10  MLFB                   ML BANCORP INC 1994-12-15 1994-12-15
+  MLVF 56140910  MLVF              MALVERN BANCORP INC 2013-01-17 2013-01-17
+  MLVF 56140910  MLVF      MALVERN FEDERAL BANCORP INC 2012-11-15 2012-11-15
+  MLVF 56141010  MLVF      MALVERN FEDERAL BANCORP INC 2008-03-20 2009-11-19
+  MLVF 56140910 MLVFD      MALVERN FEDERAL BANCORP INC 2012-10-18 2012-10-18
+  MMBI 58832710  MMBI         MERCHANTS & MFRS BANCORP 2005-01-20 2006-07-20
+  MNBC 60324010  MNBC    HERITAGE BANCORP INCORPORATED 1992-09-17 1992-09-17
+   MBP 59540G10   MPB             MID PENN BANCORP INC 2008-08-14 2008-11-20
+  MRDN 58958010  MRDN             MERIDIAN BANCORP INC 1990-02-15 1994-01-20
+  MRDN 58958010  MRDN                 MERIDIAN BANCORP 1986-01-16 1989-07-20
+  LIFS 59027010  MRMK       MERRIMACK BANCORP INC MASS 1995-12-14 1995-12-14
+  MROE 61031310  MROE                   MONROE BANCORP 2001-10-18 2001-10-18
+  MSBB 55351710  MSBB                  MSB BANCORP INC 1996-02-15 1996-02-15
+  013T 59774210  MSBI       MIDLAND STATES BANCORP INC 2016-06-16 2016-07-14
+  MSBI 61219010  MSBI      MONTCLAIR BANCORPORATION NJ 1995-12-14 1995-12-14
+  MSEA 59175310  MSEA  METROPOLITAN BANCORP WASHINGTON 1993-09-16 1993-09-16
+  MSEA 59191410  MSEA  METROPOLITAN BANCORP WASHINGTON 1992-03-19 1992-03-19
+  MSLI 59803910   MSL             MIDSOUTH BANCORP INC 2001-11-15 2013-10-17
+  MSVB 59548Q10  MSVB         MID-SOUTHERN BANCORP INC 2018-07-19 2018-07-19
+  MTRC 58734210   MTL     MERCANTILE BANCORPORATION IN 1993-04-15 1999-02-18
+  MTRC 58734210  MTRC                 MERCNTLE BANCORP 1984-03-15 1984-03-15
+  MTXC 57681910  MTXC               MATRIX BANCORP INC 1999-01-14 1999-01-14
+  MVBC 60519710  MVBC     MISSION VALLEY BANCORP CALIF 1991-02-14 1991-02-14
+  ATAN 55271X20  MXBI                  MFC BANCORP LTD 2000-07-20 2001-04-19
+  ATAN 55271X10  MXBI                  MFC BANCORP LTD 1997-03-20 1999-05-20
+  ATAN 55271X20 MXBIF                  MFC BANCORP LTD 2003-03-20 2003-03-20
+  NARA 63080P10  NARA                 NARA BANCORP INC 2001-07-19 2005-07-14
+  NARA 63080P10 NARAE                 NARA BANCORP INC 2005-04-14 2005-04-14
+  NBAK 63258710  NBAK      NATIONAL BANCORP ALASKA INC 1995-12-14 1998-06-18
+  NBAK 63258710  NBAK                 NATIONAL BANCORP 1984-07-19 1984-07-19
+  NBBS 62872P10   NBB                  NBB BANCORP INC 1988-12-15 1988-12-15
+  LXBK 65080T10  NBBC                NEWBRIDGE BANCORP 2007-08-16 2012-02-16
+  NBBK 63945M10  NBBK                   NB BANCORP INC 2024-04-18 2024-04-18
+  NBCP 65291410  NBCP              NIAGARA BANCORP INC 1998-05-14 1998-05-14
+   NBD 62890010   NBD                      NBD BANCORP 1984-03-15 1988-01-14
+  NBIC 66405810  NBIC            NORTHEAST BANCORP INC 1995-12-14 1995-12-14
+   NBN 66405S10   NBN                NORTHEAST BANCORP 2019-05-16 2019-05-16
+   NBN 66390420   NBN                NORTHEAST BANCORP 2011-01-20 2011-01-20
+   NBN 66390410   NBN                NORTHEAST BANCORP 1998-10-15 2007-09-20
+  NTBY 62877810  NBTB                 NBT BANCORP INC. 2026-08-20 2026-08-20
+  NTBY 62877810  NBTB                  NBT BANCORP INC 2021-02-18 2021-02-18
+  NTBY 62877810  NBTB       N B T BANCORP INCORPORATED 1998-04-16 2012-02-16
+  NTBY 62877810  NBTB         NBT BANCORPINCORPORATION 1991-05-16 1991-05-16
+  NCBN 64353M10  NCBC          NEW CENTURY BANCORP INC 2003-11-20 2006-07-20
+  NCBC 63544910  NCBC     NATIONAL COMM BANCORPORATION 1991-04-18 2001-01-18
+  NCBH 65881010  NCBH             NORTH COUNTY BANCORP 1997-09-18 1999-02-18
+  NCBM 63531210  NCBM     NATIONAL CITY BANCORPORATION 1995-12-14 1998-02-19
+   CWM 45660710   NDE              INDYMAC BANCORP INC 2000-07-20 2001-02-15
+  NECI 66412110  NECB  NORTHEAST COMMUNITY BANCORP INC 2021-07-15 2021-07-15
+  NECI 66411210  NECB  NORTHEAST COMMUNITY BANCORP INC 2006-07-20 2008-12-18
+  NECB 64389010  NECB    NEW ENGLAND COMMUNITY BANCORP 1995-04-20 1999-02-18
+  NEIB 66419610  NEIB    NORTHEAST INDIANA BANCORP INC 1995-10-19 2001-02-15
+  NFBC 65942410   NFB     NORTH FORK BANCORPORATION NY 1995-12-14 2000-01-20
+  NFBK 66611T10  NFBK           NORTHFIELD BANCORP INC 2013-02-14 2013-02-14
+  NFBK 66611L10  NFBK           NORTHFIELD BANCORP INC 2007-11-15 2012-02-16
+  NFSB 65175410  NFSB              NEWPORT BANCORP INC 2006-08-17 2009-12-17
+  NEIB 66419620  NIDB    NORTHEAST INDIANA BANCORP INC 2005-07-14 2005-07-14
+  NMSB 65163310  NMIL               NEWMIL BANCORP INC 2004-10-14 2004-10-14
+  NMSB 65163310  NMIL                   NEWMIL BANCORP 2000-10-19 2002-11-14
+  NMSB 65163310  NMSB                   NEWMIL BANCORP 1988-03-17 2000-08-17
+   NOR 65653810   NOR                  NORSTAR BANCORP 1982-01-14 1987-04-16
+  NOVB 66304M20  NOVB             NORTH VALLEY BANCORP 2011-02-17 2012-02-16
+  NOVB 66304M10  NOVB             NORTH VALLEY BANCORP 1999-08-19 2002-02-14
+  NOVB 66304M20 NOVBD             NORTH VALLEY BANCORP 2011-01-20 2011-01-20
+  NRIM 66676210  NRIM             NORTHRIM BANCORP INC 2021-01-14 2021-01-14
+  NRIM 66676210  NRIM                 NORTHRIM BANCORP 2002-01-17 2012-02-16
+  NSBC 65249510  NSBC             NEWSOUTH BANCORP INC 1997-10-16 1998-06-18
+  NSBI 62892510  NSBI                  N S BANCORP INC 1991-05-16 1991-05-16
+  NSLB 62937R10  NSLB                   NS & L BANCORP 1995-08-17 2001-12-20
+  NSSY 62938H10  NSSY                  NSS BANCORP INC 1997-10-16 1998-02-19
+  NTBY 62877810  NTBY                  NBT BANCORP INC 1987-09-17 1987-09-17
+  NVBC 63035910   NVB              NAPA VALLEY BANCORP 1991-06-20 1991-06-20
+  NVBC 63035910  NVBC                  NAPA VY BANCORP 1987-11-19 1987-11-19
+  NWIB 66751210  NWIB                   NW ILL BANCORP 1987-04-16 1987-04-16
+  NWIN 66751610  NWIN        NORTHWEST INDIANA BANCORP 2006-05-18 2006-05-18
+  NWSB 66732810  NWSB            NORTHWEST BANCORP INC 1998-02-19 1998-08-20
+  QCSB 64944510   NYB   NEW YORK COMMUNITY BANCORP INC 2004-10-14 2004-10-14
+  QCSB 64944510   NYB       NEW YORK COMMUNITY BANCORP 2004-05-20 2004-05-20
+  NYBC 64938910   NYB     NEW YORK BANCORP INCORPORATE 1993-02-18 1993-02-18
+  NYBC 64938910  NYBC                 NEW YORK BANCORP 1988-09-15 1988-09-15
+  QCSB 64944540  NYCB   NEW YORK COMMUNITY BANCORP INC 2024-07-18 2024-07-18
+  QCSB 64944510  NYCB   NEW YORK COMMUNITY BANCORP INC 2012-11-15 2012-11-15
+  OABC 68216R10  OABC         OMNIAMERICAN BANCORP INC 2010-04-15 2012-02-16
+  OBNK 68621T10   OBK               ORIGIN BANCORP INC 2023-06-15 2023-06-15
+  OBNK 68621T10  OBNK               ORIGIN BANCORP INC 2018-06-14 2018-06-14
+  OCBI 68417L10   OBT        ORANGE COUNTY BANCORP INC 2021-08-19 2025-10-16
+  OCBI 68417L10  OCBI        ORANGE COUNTY BANCORP INC 2020-07-16 2020-07-16
+  OCSB 68863610  OCSB       OSWEGO COUNTY BANCORP INC. 1999-09-16 1999-09-16
+   OFB 67103X10   OFG                      OFG BANCORP 2013-05-16 2013-05-16
+  OHBC 67715110  OHBC                     OHIO BANCORP 1992-12-17 1992-12-17
+  OKSB 84476710  OKSB       SOUTHWEST BANCORP INC/OKLA 1994-06-16 2012-02-16
+  OLDB 68003310  OLDB     OLD NATIONAL BANCORP INDIANA 1995-02-16 2001-02-15
+  OLNB 68003610  OLNB                 OLD NATL BANCORP 1983-03-17 1983-03-17
+  OLTH 32018A10  OLTH  FIRST FEDERAL OF OLATHE BANCORP 2000-04-20 2000-05-18
+  OLDB 68003310   ONB             OLD NATIONAL BANCORP 2013-03-14 2013-08-15
+  OLDB 68003310   ONB     OLD NATIONAL BANCORP INDIANA 2002-03-14 2002-03-14
+  ONBK 68230310  ONBK                    ONBANCORP INC 1989-10-19 1998-02-19
+  OPBC 67155110  OPBC                 OAK PARK BANCORP 1984-12-20 1984-12-20
+  FSTA 67109R10  OPBK                       OP BANCORP 2020-05-14 2025-09-18
+  OSBC 68027710  OSBC          OLD SECOND BANCORP, INC 2026-06-18 2026-06-18
+  OSBC 68027710  OSBC           OLD SECOND BANCORP INC 2020-04-16 2020-04-16
+  OSBC 68027710  OSBC         OLD SECOND BANCORP, INC. 1995-04-20 2012-02-16
+  OVWV 68241910    OV           ONE VALLEY BANCORP INC 1997-06-19 2000-01-20
+  OVWV 68241910  OVWV           ONE VALLEY BANCORP INC 1995-12-14 1995-12-14
+  PABN 69404510  PABN          PACIFIC CAPITAL BANCORP 1996-02-15 1998-02-19
+  FCBP 69526310  PACW                  PACWEST BANCORP 2008-05-15 2012-02-16
+  PBAM 74274F10  PBAM   PRIVATE BANCORP OF AMERICA INC 2026-08-20 2026-08-20
+  PBCI 69773810  PBCI              PAMRAPO BANCORP INC 1991-01-17 1998-02-19
+  PBCP 74383A10  PBCP           PROVIDENT BANCORP INC. 2004-02-19 2004-02-19
+  PBCP 74383510  PBCP           PROVIDENT BANCORP INC. 1999-02-18 1999-09-16
+  PBHC 70319R10  PBHC PATHFINDER BANCORP INC (MARYLAND 2019-08-15 2019-08-15
+  PBHC 70319R10  PBHC           PATHFINDER BANCORP INC 2014-11-20 2014-11-20
+  PBHC 70320A10  PBHC           PATHFINDER BANCORP INC 1998-01-15 2000-05-18
+  PBIB 73623320  PBIB               PORTER BANCORP INC 2017-01-19 2017-01-19
+  PBIB 73623310  PBIB               PORTER BANCORP INC 2006-06-15 2006-11-16
+  PBIP 74431A10  PBIP           PRUDENTIAL BANCORP INC 2015-03-19 2015-03-19
+  PBIP 74431A10  PBIP PRUDENTIAL BANCORP INC OF PENNSY 2013-10-17 2013-10-17
+  PBIP 74431910  PBIP PRUDENTIAL BANCORP INC OF PENNSY 2005-07-14 2005-12-15
+  PSAB 74191410  PBNK                PRIME BANCORP INC 1997-11-20 1999-02-18
+  PBCP 74402810  PBNY       PROVIDENT NEW YORK BANCORP 2005-07-14 2012-04-19
+  PBS1 74391010  PBSB        PRUDENTIAL BANCORPORATION 1995-12-14 1995-12-14
+  PFCF 69320M10   PCB                      PCB BANCORP 2019-07-18 2025-10-16
+  SABB 69404P20  PCBC          PACIFIC CAPITAL BANCORP 2011-02-17 2012-02-16
+  SABB 69404P10  PCBC          PACIFIC CAPITAL BANCORP 2003-02-20 2003-02-20
+  SABB 69404P20 PCBCD          PACIFIC CAPITAL BANCORP 2011-01-20 2011-01-20
+  PCBI 71086E10  PCBI         PEOPLE COMMUNITY BANCORP 2003-10-16 2009-12-17
+   PDB 72010410   PDB             PIEDMONT BANCORP INC 1997-10-16 1998-08-20
+  PDLB 69290X10  PDLB            PDL COMMUNITY BANCORP 2017-10-19 2017-10-19
+  PEBK 71057710  PEBK PEOPLES BANCORP OF NORTH CAROLIN 2021-01-14 2021-01-14
+  PEBK 71057710  PEBK            PEOPLES BANCORP OF NC 2000-02-17 2000-02-17
+  PEBO 70978910  PEBO              PEOPLES BANCORP INC 2021-02-18 2021-02-18
+  PEBO 70978910  PEBO       PEOPLES BANCORP INC (OHIO) 1995-08-17 2012-02-16
+  PEDE 39115R10  PEDE       GREAT PEE DEE BANCORP INC. 1998-11-19 1998-11-19
+  PEOP 70978610  PEOP                  PEOPLES BANCORP 1982-09-16 1986-11-20
+  PERM 71419710  PERM            PERMANENT BANCORP INC 1997-09-18 2000-06-15
+  PFFB 69331W10   PFB                  PFF BANCORP INC 2002-01-17 2002-01-17
+  PFBI 74050M10  PFBI    PREMIER FINANCIAL BANCORP INC 1996-07-18 1998-02-19
+  PFE1 70016410  PFED                 PARK BANCORP INC 1996-10-17 2010-02-18
+  PFFB 69331W10   PFF                  PFF BANCORP INC 1997-03-20 1997-03-20
+  PFFB 69331W10  PFFB                  PFF BANCORP INC 1997-07-17 2008-08-14
+  PFFB 69331W10 PFFBE                  PFF BANCORP INC 2009-03-19 2009-03-19
+  PFFB 69331W10 PFFBQ                  PFF BANCORP INC 2008-12-18 2009-04-16
+  PFSS 69332B10  PFSI                PFSB BANCORP INC. 1999-04-15 2001-01-18
+  PFS1 73023410  PFSL           POCAHONTAS BANCORP INC 1998-04-16 2001-01-18
+  PHSB 69334710  PHSB                 PHS BANCORP INC. 1998-11-19 1998-11-19
+  PKBK 70088510  PKBK                PARKE BANCORP INC 2005-06-16 2009-12-17
+  PKVL 72140010  PKVL      COMMUNITY TRUST BANCORP INC 1995-08-17 1995-08-17
+  PL0K 72927310  PLBC                   PLUMAS BANCORP 2004-04-15 2005-05-19
+  PLSK 74535710  PLSK              PULASKI BANCORP INC 1999-07-15 1999-07-15
+  PMBC 69455210  PMBC       PACIFIC MERCANTILE BANCORP 2001-12-20 2012-02-16
+  PNBD 69793820   PNB              PANAMERICAN BANCORP 2004-08-19 2005-01-20
+  HCBK 74053F10   PNB            PREMIER NATL. BANCORP 1998-08-20 2001-02-15
+  PNBA 70807710  PNBA                      PENNBANCORP 1986-04-17 1986-04-17
+  PNBC 74228210  PNBC   PRINCETON NATIONAL BANCORP INC 2024-05-16 2024-05-16
+  PNBC 74228210  PNBC       PRINCETON NATIONAL BANCORP 1993-05-20 2001-01-18
+  PA26 70336F20  PNBK     PATRIOT NATIONAL BANCORP INC 2019-06-20 2019-06-20
+  PA26 70336F20  PNBK   PATRIOT NATIONAL BANCORP, INC. 2015-03-19 2015-03-19
+  PA26 70336F10  PNBK   PATRIOT NATIONAL BANCORP, INC. 2004-04-15 2004-07-15
+  IWBK 69466M10  PNWB        PACIFIC NORTHWEST BANCORP 2000-09-14 2000-09-14
+  LABS 74090010   PPA              PREMIER BANCORP INC 2002-11-14 2002-11-14
+  LFCO 69478X10  PPBI      PACIFIC PREMIER BANCORP INC 2005-12-15 2009-12-17
+  LFCO 69478X10  PPBI          PACIFIC PREMIER BANCORP 2002-09-19 2002-09-19
+  PRBC 74111510  PRBC             PRESTIGE BANCORP INC 1997-11-20 1998-02-19
+  PRBC 74111510  PRBC                 PRESTIGE BANCORP 1997-02-20 1997-02-20
+  PRWT 74092120  PRWT              PREMIERWEST BANCORP 2011-10-20 2011-10-20
+  PRWT 74092110  PRWT              PREMIERWEST BANCORP 2001-12-20 2009-12-17
+  PRWT 74092120 PRWTD              PREMIERWEST BANCORP 2011-02-17 2011-02-17
+  PSAB 74191410  PSAB                PRIME BANCORP INC 1991-03-14 1995-07-20
+  PSBC 69486410  PSBC            PACIFIC STATE BANCORP 2003-06-19 2010-10-14
+  PSBC 69486P10  PSBC            PACIFIC STATE BANCORP 2002-08-15 2003-05-15
+  PSBC 69486410 PSBCE            PACIFIC STATE BANCORP 2010-09-16 2010-09-16
+  PSBI 69360410  PSBI                  PSB BANCORP INC 1998-08-20 2000-01-20
+  PSBN 72356K10  PSBN                  PIONEER BANCORP 1989-01-19 1989-01-19
+   PUB 71270620   PUB            PEOPLE'S UTAH BANCORP 2015-07-16 2015-07-16
+  PULS 74586010  PULS                PULSE BANCORP INC 1992-11-19 1998-11-19
+  PVBC 74383L10  PVBC PROVIDENT BANCORP INC (MARYLAND) 2020-03-19 2020-03-19
+  PVBC 74383L10  PVBC            PROVIDENT BANCORP INC 2019-10-17 2019-10-17
+  PVBC 74383X10  PVBC            PROVIDENT BANCORP INC 2016-06-16 2018-01-18
+  PVTB 74296210  PVTB              PRIVATEBANCORP INC. 1999-09-16 2012-02-16
+  PWBK 70890410  PWBK             PENNWOOD BANCORP INC 1997-12-18 1998-12-17
+  PWST 69526210  PWST                  PACWEST BANCORP 1985-04-18 1985-04-18
+  QCBC 74731K10  QCBC          QUAKER CITY BANCORP INC 1995-08-17 2002-08-15
+  QCFB 74692410  QCFB                  QCF BANCORP INC 2003-03-20 2003-03-20
+  QCSB 74824210  QCSB        QUEENS COUNTY BANCORP INC 1994-06-16 2000-01-20
+  QTMB 74880310  QTMB     QUITMAN BANCORP INCORPORATED 1998-11-19 1998-11-19
+  RARB 75382110  RARB               RARITAN BANCORP NJ 1995-12-14 1999-02-18
+  RARB 75382110  RARB                  RARITAN BANCORP 1989-06-15 1989-06-15
+  RBAN 75086310  RBAN                  RAINIER BANCORP 1977-11-17 1977-11-17
+  01QJ 74930B10   RBB                      RBB BANCORP 2017-09-14 2017-09-14
+  RBCA 76028120  RBCA       REPUBLIC BANCORP INC OF KY 2001-08-16 2001-08-16
+  RBCA 76028120 RBCAA             REPUBLIC BANCORP INC 2021-01-14 2021-01-14
+  RBCA 76028120 RBCAA       REPUBLIC BANCORP INC OF KY 1998-11-19 2012-02-16
+  01S6 75956B10  RBNC              RELIANT BANCORP INC 2018-01-18 2018-01-18
+  RBNC 76028210  RBNC             REPUBLIC BANCORP INC 1992-08-20 1998-05-14
+  RDDB 75727P10  RDDB                  REDDING BANCORP 2001-12-20 2001-12-20
+   REB 75789710   REB           REDWOOD EMPIRE BANCORP 1992-06-18 1997-08-14
+   REB 75789710  REBC           REDWOOD EMPIRE BANCORP 1998-11-19 2002-01-17
+  REDF 75734110  REDF               REDFED BANCORP INC 1995-10-19 1998-02-19
+  RELB 75945110  RELY             RELIANCE BANCORP INC 1994-06-16 1999-08-19
+  RFES 74955U10  RFED                 RFS BANCORP INC. 1999-02-18 1999-02-18
+  RIVR 76847510  RIVR             RIVER VALLEY BANCORP 1998-11-19 2000-02-17
+  RNDB 75237810  RNDB             RANDOLPH BANCORP INC 2016-07-14 2016-07-14
+  ROME 77587P10  ROME        ROME BANCORP INCORPORATED 2005-05-19 2005-05-19
+  ROME 77587710  ROME        ROME BANCORP INCORPORATED 2002-04-18 2002-04-18
+  ROME 77587P10 ROMED        ROME BANCORP INCORPORATED 2005-04-14 2005-04-14
+  RSLN 77816210  RSLN                   ROSLYN BANCORP 1997-02-20 2004-06-17
+  RVSB 76939710  RVSB            RIVERVIEW BANCORP INC 1997-12-18 2012-02-16
+  SABB 69404P10  SABB          PACIFIC CAPITAL BANCORP 1999-01-14 2002-02-14
+  SABB 80123310  SABB            SANTA BARBARA BANCORP 1998-04-16 1998-05-14
+  SALB 79522610   SAL            SALISBURY BANCORP INC 2002-03-14 2013-01-17
+  PNBD 86664A20  SAMB             SUN AMERICAN BANCORP 2007-07-19 2010-01-14
+  PNBD 86664A10  SAMB             SUN AMERICAN BANCORP 2007-04-19 2007-04-19
+  PNBD 86664A20 SAMBD             SUN AMERICAN BANCORP 2007-06-14 2007-06-14
+  SASR 80036310  SASR         SANDY SPRING BANCORP INC 2024-05-16 2024-05-16
+  SASR 80036310  SASR  SANDY SPRING BANCORP INCORPORAT 1999-06-17 2012-02-16
+  SAVB 80474810  SAVB             SAVANNAH BANCORP INC 1991-07-18 2001-02-15
+   SBB 86924510   SBB                   SUSSEX BANCORP 2002-03-14 2005-05-19
+   SBB 78413T10  SBBX                   SB ONE BANCORP 2018-05-17 2018-05-17
+   SBB 86924510  SBBX                   SUSSEX BANCORP 2006-10-19 2006-10-19
+  SBCN 86434810  SBCN                 SUBURBAN BANCORP 1995-12-14 1995-12-14
+  SBCN 86434810  SBCN      SUBURBAN BANCORPORATION INC 1994-07-14 1994-07-14
+  01CQ 86777J10  SBCP             SUNSHINE BANCORP INC 2016-12-15 2016-12-15
+  PNBD 86664A10   SBK             SUN AMERICAN BANCORP 2006-02-16 2006-02-16
+  SBOS 10054810  SBOS                   BOSTON BANCORP 1985-03-14 1985-03-14
+  SBPR 80280910   SBP                SANTANDER BANCORP 2000-05-18 2000-05-18
+   SBT 85917W10   SBT             STERLING BANCORP INC 2018-01-18 2018-01-18
+  HFSA 81412510  SCBC                  SEC CAP BANCORP 1992-07-16 1992-07-16
+   SCK 78388010   SCK          SC BANCORP / CALIFORNIA 1995-10-19 1995-10-19
+  SUBK 86473910  SCNB                  SUFFOLK BANCORP 2016-01-14 2016-01-14
+  SOCI 83366330   SCY                          KEYCORP 1992-09-17 1992-09-17
+  SCYT 81377P10  SCYT SECURITY BANCORP OF TENNESSEE IN 2022-11-17 2022-11-17
+  SCYT 81377P10  SCYT             SECURITY BANCORP INC 1997-12-18 1998-02-19
+  SCZC 95217010  SCZC     WEST COAST COMMUNITY BANCORP 2023-09-14 2023-09-14
+  SEAB 81151110  SEAB              SEABOARD BANCORP VA 1995-12-14 1995-12-14
+  SECB 81377110  SECB                 SECURITY BANCORP 1987-02-19 1987-09-17
+  SECD 81311410  SECD               SECOND BANCORP INC 1994-06-16 2001-02-15
+  SVRC 81756X10  SERC              SERVICE BANCORP INC 1999-06-17 2006-05-18
+   SFB 85338610   SFB  STANDARD FEDERAL BANCORPORATION 1995-05-18 1995-05-18
+  SFBK 78412C10  SFBK                  SFB BANCORP INC 1997-12-18 1998-06-18
+  SFBM 81423910  SFBM                 SECURITY BANCORP 1991-10-17 1991-10-17
+  SFED 78416610  SFED                   SFS BANCORP IN 1997-12-18 1999-05-20
+  SFFB 84287010  SFFB       SOUTHERN FINANCIAL BANCORP 1997-12-18 2002-02-14
+  SFFS 83607V10  SFFS        SOUND FEDERAL BANCORP INC 2003-02-20 2003-02-20
+  SFFS 83607T10  SFFS            SOUND FEDERAL BANCORP 1998-10-15 1998-10-15
+  SFFS 83607V10 SFFSD        SOUND FEDERAL BANCORP INC 2003-01-16 2003-01-16
+  SGVB 78422T10  SGVB         SGV BANCORP INCORPORATED 1998-11-19 1999-08-19
+   SIB 85755010   SIB        STATEN ISLAND BANCORP INC 1998-02-19 1998-02-19
+   SIS 78427E10  SISB         SIS BANCORP INCORPORATED 1996-07-18 1997-08-14
+   SIS 85071510  SISB         SIS BANCORP INCORPORATED 1995-10-19 1995-10-19
+  SIYF 81423P10  SIYF         SECURITY FEDERAL BANCORP 1997-12-18 1997-12-18
+  SJSB 78427810  SJSB                  SJS BANCORP INC 1996-03-14 1996-03-14
+  SKAN 83050610  SKAN          SKANEATELES BANCORP INC 1997-04-17 1998-02-19
+  NCBN 81617L10  SLCT               SELECT BANCORP INC 2014-08-14 2014-08-14
+  SMBC 84338010  SMBC    SOUTHERN MISSOURI BANCORP INC 1996-08-15 2002-07-18
+  SMMT 86625810  SMMT    SUMMIT BANCORP INC WASHINGTON 1990-05-17 1990-05-17
+  KFBC 82886710  SMPL           SIMPLICITY BANCORP INC 2012-11-15 2012-11-15
+  SMTB 83244910  SMTB                SMITHTOWN BANCORP 2003-03-20 2004-06-17
+  SNBC 86663B20  SNBC               SUN BANCORP INC-NJ 2014-08-14 2014-08-14
+  SNBC 86663B10  SNBC               SUN BANCORP INC-NJ 1997-12-18 2012-02-16
+  SNBL 81319210  SNLB          SECOND NATIONAL BANCORP 1995-12-14 1998-04-16
+  SOBI 83358210  SOBI             SOBIESKI BANCORP INC 1996-08-15 2004-06-17
+  SOMH 83472810  SOMH           SOMERSET HILLS BANCORP 2003-02-20 2007-03-15
+  SOMH 06391310  SOMH           SOMERSET HILLS BANCORP 2002-09-19 2002-12-19
+  SOAN 84339510  SONA SOUTHERN NATIONAL BANCORP OF VIR 2006-11-16 2021-02-18
+  SOPN 33593910  SOPN       FIRST SAVINGS BANCORP INC. 1998-11-19 2000-07-20
+  PSVB 84590510   SOV            SOVEREIGN BANCORP INC 2001-07-19 2001-07-19
+  SPBC 79284810  SPBC     SAINT PAUL BANCORP INCORPORA 1995-12-14 1999-02-18
+  SPBC 79284810  SPBC                  ST PAUL BANCORP 1987-10-15 1987-10-15
+   SSM 86174710   SSM         STONE STREET BANCORP INC 1997-12-18 1998-02-19
+  STBC 85571610   STB            STATE BANCORP INC. NY 2003-06-19 2003-08-14
+  STBA 78385910  STBA                  S&T BANCORP INC 2021-02-18 2021-02-18
+  STBA 78385910  STBA                S & T BANCORP INC 1992-09-17 2012-02-16
+  STBC 85571610  STBC            STATE BANCORP INC. NY 2005-10-20 2005-10-20
+  STUR 86408710  STBI             STURGIS BANCORPS INC 2002-02-14 2006-07-20
+  STBN 84223910  STBN                 SOUTHERN BANCORP 1983-09-15 1983-09-15
+  STBS 82649710  STBS               SIERRAWEST BANCORP 1994-12-15 1996-02-15
+  CBTX 85892710  STEL              STELLAR BANCORP INC 2022-10-20 2022-10-20
+  PBCP 85917A10   STL                 STERLING BANCORP 2013-11-14 2013-11-14
+   STL 85915810   STL                 STERLING BANCORP 1994-02-17 2002-02-14
+  STWB 85765810  STWQ            STATEWIDE BANCORP N J 1995-12-14 1995-12-14
+   UJB 86600510   SUB                   SUMMIT BANCORP 1996-03-14 2001-01-18
+  SUBB 86434620  SUBB                 SUBURBAN BANCORP 1987-07-16 1987-07-16
+  SUBC 86434610  SUBC                 SUBURBAN BANCORP 1977-12-15 1977-12-15
+  SUBI 86663410  SUBI         SUN BANCORP INCORPORATED 2002-06-20 2002-06-20
+  SUBK 86473910  SUBK                  SUFFOLK BANCORP 1992-09-17 2012-02-16
+  SUBN 86600810  SUBN                 SUMMIT BANCORPOR 1984-03-15 1984-03-15
+  SUNY 86768H10  SUNY           SUNRISE BANCORP INC NY 1994-06-16 1994-06-16
+  TBNC 86806M20  SUPR                 SUPERIOR BANCORP 2008-08-14 2011-10-20
+  TBNC 86806M10  SUPR                 SUPERIOR BANCORP 2006-06-15 2006-06-15
+  TBNC 86806M20 SUPRD                 SUPERIOR BANCORP 2008-05-15 2008-05-15
+  SVBC 82979310  SVBC         SISTERSVILLE BANCORP INC 1997-12-18 1997-12-18
+  SVBI 81811M10  SVBI               SEVERN BANCORP INC 2019-10-17 2019-10-17
+  SVBI 81811M10  SVBI                   SEVERN BANCORP 2002-07-18 2009-12-17
+  PSVB 84590510  SVRN            SOVEREIGN BANCORP INC 1995-12-14 1998-07-16
+  SWB1 84476610   SWB                SOUTHWEST BANCORP 1995-12-14 1995-12-14
+  STBS 82652710  SWBS               SIERRAWEST BANCORP 1996-08-15 1999-02-18
+  SWBT 84476R10  SWBT       SOUTHWEST BANCORP OF TEXAS 1997-10-16 2002-02-14
+  SWCB 80021710  SWCB             SANDWICH BANCORP INC 1997-10-16 1998-02-19
+  SYBA 78506010  SYBA                 S.Y. BANCORP INC 1995-10-19 1997-11-20
+  SYBA 86102510  SYBT          STOCK YARDS BANCORP INC 2014-05-15 2014-05-15
+  SYBA 78506010  SYBT                   SY BANCORP INC 2005-08-18 2012-02-16
+  SYBA 78506010   SYI                   SY BANCORP INC 2005-05-19 2005-05-19
+  SYBA 78506010   SYI                 S.Y. BANCORP INC 1997-12-18 2002-02-14
+  EPIK 87485H10  TAMB                TAMALPAIS BANCORP 2008-06-19 2010-05-20
+  TBBK 05969A10  TBBK                      BANCORP INC 2005-02-17 2012-02-16
+  TBBK 05969F10  TBBK                 THE BANCORP BANK 2004-08-19 2004-08-19
+  TBBK 05969F10  TBBK                     BANCORP BANK 2004-05-20 2004-05-20
+  TBBK 05969A10 TBBKD                      BANCORP INC 2005-01-20 2005-01-20
+   TBK 89679E30   TBK              TRIUMPH BANCORP INC 2014-12-18 2014-12-18
+  TBNK 88145X10  TBNK          TERRITORIAL BANCORP INC 2009-07-16 2012-02-16
+  NWIB 88889P10  TDAY     TODAY'S BANCORP INCORPORATED 1995-01-19 1995-01-19
+  TRBC 89583510   TGL             TRIANGLE BANCORP INC 1998-01-15 1999-04-15
+  0000 87482X10  TLMR               TALMER BANCORP INC 2014-02-20 2014-03-20
+  TMCV 87972L10  TMCV      TEMECULA VALLEY BANCORP INC 2005-10-20 2009-09-17
+  TNCC 88043P10  TNCC   TENNESSEE COMMERCE BANCORP INC 2006-01-19 2013-01-17
+  TWBI 89170910  TOBC                TOWER BANCORP INC 2004-06-17 2012-02-16
+  TONE 68231610  TONE                      ONE BANCORP 1995-12-14 1995-12-14
+  TONE 68231610  TONE                     1 BANCORP ME 1986-10-16 1986-10-16
+  TRBC 89583510  TRBC             TRIANGLE BANCORP INC 1995-11-16 1997-08-14
+  CPBC 90207C10  TRCB                TWO RIVER BANCORP 2015-02-19 2015-02-19
+  CPBC 90207C10  TRCB               TWO RIVERS BANCORP 2013-07-18 2013-07-18
+  TRI2 89545210  TRIC           TRI-COUNTY BANCORP INC 1996-11-14 1998-12-17
+  TSBK 88709810  TSBK           TIMBERLAND BANCORP INC 2021-01-14 2021-01-14
+  TSBK 88709810  TSBK          TIMBERLAND BANCORP INC. 1998-11-19 1998-11-19
+  TSBS 70990910  TSBS         PEOPLES BANCORP INC (NJ) 1998-04-16 1998-04-16
+  TSBS 70990810  TSBS         PEOPLES BANCORP INC (NJ) 1997-07-17 1997-07-17
+  TSBS 89522410  TSBS         PEOPLES BANCORP INC (NJ) 1995-12-14 1995-12-14
+  TWIN 90141210  TWIN            TWIN CITY BANCORP INC 1998-01-15 2000-07-20
+  TWBN 89213F10  TWNE                TOWNE BANCORP INC 2007-11-15 2010-09-16
+  UBAB 90944R10  UBAB UNITED BANCORPORATION OF ALABAMA 2021-02-18 2021-02-18
+  UBAN 91729210  UBAN                 USBANCORP INC PA 1992-11-19 2000-02-17
+  UBAZ 90944210  UBAZ                 UNITD BANCORP AZ 1982-08-19 1985-03-14
+  UBCD 90890810  UBCD           UNIONBANCORP INC (DEL) 1997-10-16 2000-02-17
+  UBCZ 90991110  UBCP               UNITED BANCORP INC 2021-01-14 2021-01-14
+  UBCZ 90991110  UBCP                   UNITED BANCORP 2003-06-19 2005-01-20
+  UBCP 90457810  UBCP                    UNIBANCORP IL 1987-08-20 1987-08-20
+  RCKB 91030410  UBNK     UNITED FINANCIAL BANCORP INC 2014-05-15 2014-05-15
+  UBNK 91030T10  UBNK     UNITED FINANCIAL BANCORP INC 2008-01-17 2012-02-16
+  UBNK 91030R10  UBNK     UNITED FINANCIAL BANCORP INC 2005-10-20 2006-02-16
+  UBNK 91030T10 UBNKD     UNITED FINANCIAL BANCORP INC 2007-12-20 2007-12-20
+  UCBA 90984R10  UCBA     UNITED COMMUNITY BANCORP INC 2016-12-15 2016-12-15
+  UCBA 90984R10  UCBA         UNITED COMMUNITY BANCORP 2013-01-17 2013-01-17
+  UCBA 90984H10  UCBA         UNITED COMMUNITY BANCORP 2006-06-15 2006-10-19
+  UCBC 90605410  UCBC          UNION COMMUNITY BANCORP 1998-11-19 2001-01-18
+  UFBI 90266710  UFBI                   UF BANCORP INC 1993-06-17 1993-06-17
+  UFB1 91025010  UFBK                  UTD FED BANCORP 1989-04-20 1989-04-20
+   UJB 90276010   UJB                   SUMMIT BANCORP 1995-12-14 1995-12-14
+  ULTB 90390310  ULTB             ULTRA BANCORPORATION 1995-12-14 1995-12-14
+  ULTB 90390310  ULTB                 ULTRA BANCORPORA 1986-01-16 1989-06-15
+  UNBJ 91090910  UNBJ      UNITED NATIONAL BANCORP N J 1992-11-19 2001-01-18
+  UNTY 91329010  UNTY                UNITY BANCORP INC 2003-02-20 2004-02-19
+  FNAC 90297330   USB                       US BANCORP 2004-09-16 2004-09-16
+  FNAC 90297330   USB                 US BANCORP (NEW) 2001-03-15 2001-03-15
+   FBS 90297310   USB                     U.S. BANCORP 1997-08-14 2001-02-15
+  USBC 91159610  USBC                  U S BANCORP ORE 1976-01-15 1988-10-20
+  USBC 91159610  USBC                      U S BANCORP 1984-03-15 1985-03-14
+  USBN 91146A10  USBN     UNITED SECURITY BANCORP / WA 1995-09-14 2001-02-15
+  UTBC 90882310  UTBC                 UNION TR BANCORP 1979-07-19 1979-07-19
+  UTBN 91733110  UTBN                 UTAH BANCORPORAT 1983-08-18 1983-08-18
+  UVTB 91315210  UVTB         UNITED VT BANCORPORATION 1990-02-15 1991-05-16
+  MTXC 91320110  UWBK       UNITED WESTERN BANCORP INC 2006-09-14 2006-09-14
+  MTXC 91320110 UWBKQ       UNITED WESTERN BANCORP INC 2012-03-15 2012-03-15
+  VBNJ 92830R10  VBNJ                VISTA BANCORP INC 1996-05-16 1998-03-19
+  VCBI 92778Q10  VCBI        VIRGINIA COMM BANCORP INC 2003-03-20 2012-02-16
+  VFBK 27626910  VFBK                  EASTERN BANCORP 1987-09-17 1987-09-17
+  VLLY 91929R10  VLLY           VALLEY BANCORP(NEVADA) 2004-11-18 2004-11-18
+  VNBP 91979410   VLY          VALLEY NATIONAL BANCORP 2015-12-17 2022-06-16
+  VNBP 91979410   VLY       VALLEY NATIONAL BANCORP NJ 1993-12-16 2002-01-17
+  VNBC 92742610  VNBC         VINEYARD NATL BANCORP CO 2002-02-14 2009-05-14
+  VNBC 92742610 VNBCQ         VINEYARD NATL BANCORP CO 2009-08-20 2009-08-20
+  VRBA 91828110  VRBA                      VRB BANCORP 1998-02-19 1998-02-19
+  VSBC 91828310  VSBC                      VSB BANCORP 1989-09-14 1989-09-14
+  VYBN 91929110  VYBN                 VALLEY BANCORPOR 1986-01-16 1986-01-16
+  WSAM 95709010  WABC              WESTAMERICA BANCORP 2014-09-18 2014-09-18
+  WSAM 95709010  WABC       WESTAMERICA BANCORPORATION 1994-05-19 2012-02-16
+  WALN 95763810   WAL         WESTERN ALLIANCE BANCORP 2005-07-14 2016-05-19
+  WALN 95763810   WAL  WESTERN ALLIANCE BANCORPORATION 2015-07-16 2015-07-16
+  WASH 94061010  WASH     WASHINGTON TRUST BANCORP INC 2021-02-18 2021-02-18
+  WASH 94061010  WASH            WASHINGTON TR BANCORP 1990-01-18 2012-02-16
+  WBAN 95190110  WBAN       WEST COAST BANCORP INC FLA 1993-06-17 1993-06-17
+  WCBC 95214310  WCBC     WEST COAST BANCORP CALIF NEW 1990-07-19 1990-07-19
+  WCBI 95750410  WCBI               WESTCO BANCORP INC 1993-02-18 1998-01-15
+  WCBN 95214520  WCBO               WEST COAST BANCORP 2013-03-14 2013-03-14
+  WCBN 95214520  WCBO      WEST COAST BANCORP / OREGON 2011-07-14 2012-02-16
+  WCBN 95214510  WCBO      WEST COAST BANCORP / OREGON 1995-10-19 2002-02-14
+  WCBN 95214520 WCBOD      WEST COAST BANCORP / OREGON 2011-06-16 2011-06-16
+  SCZC 95217010  WCCB     WEST COAST COMMUNITY BANCORP 2025-05-15 2025-05-15
+  WCFB 92940L10  WCFB                  WCF BANCORP INC 2016-08-18 2016-08-18
+  WCFB 92940L10  WCFB     WEBSTER CITY FEDERAL BANCORP 2016-07-14 2016-07-14
+  WEBC 95768310  WEBC                  WESTERN BANCORP 1997-11-20 1999-02-18
+  WEBK 95269810  WEBK          WEST ESSEX BANCORP INC. 1999-06-17 1999-06-17
+  MFGI 95482810  WEST                 WEST ONE BANCORP 1989-05-18 1995-08-17
+  WGBC 97111W10  WFBC     WILLOW FINANCIAL BANCORP INC 2006-10-19 2006-10-19
+  WFS1 33690910  WFSB     FIRST WASHINGTON BANCORP INC 1995-07-20 1995-07-20
+  WGBC 97111W10  WGBC        WILLOW GROVE BANCORP INC. 2002-04-18 2002-05-16
+  WGBC 97111E10  WGBC        WILLOW GROVE BANCORP INC. 1999-06-17 2000-08-17
+  WSBS 97186T10  WIBC             WILSHIRE BANCORP INC 2004-09-16 2012-02-16
+  COBK 93119210  WLDN                   WALDEN BANCORP 1995-12-14 1995-12-14
+  WMPN 96927A10  WMPN             WILLIAM PENN BANCORP 2021-11-18 2021-11-18
+  WMPN 96927A10  WMPN         WILLIAM PENN BANCORP INC 2021-10-14 2021-10-14
+   WFD 95889210  WNEB  WESTERN NEW ENGLAND BANCORP INC 2016-11-17 2016-11-17
+  WNNB 94429310  WNNB            WAYNE BANCORP INC./OH 2002-01-17 2002-01-17
+  WOBS 33759210  WOBS         FIRST WOBURN BANCORP INC 1995-12-14 1995-12-14
+  WPBC 98308610  WPBC   WYMAN PARK BANCORPORATION INC. 1998-11-19 1998-11-19
+  WRKB 98138L10  WRKB             WORKMENS BANCORP INC 1990-02-15 1990-02-15
+  WFCS 93471010  WRNB            WARREN BANCORPORATION 1995-12-14 2000-02-17
+  WFCS 93471010  WRNB                   WARREN BANCORP 1988-09-15 1988-09-15
+  WROB 98163010   WRO                 WORONOCO BANCORP 1999-04-15 1999-04-15
+  WSBA 95952210  WSBA           WESTERN SIERRA BANCORP 2000-02-17 2002-02-14
+  WSBI 93655910  WSBI        WARWICK COMMUNITY BANCORP 1998-05-14 1998-05-14
+  WTBA 95123P10  WTBA          WEST BANCORPORATION INC 2021-02-18 2021-02-18
+  WTBA 95123P10  WTBA              WEST BANCORPORATION 1996-03-14 2012-02-16
+  WWBC 93727020  WWBC          WASHINGTON BANCORP D.C. 1995-12-14 1995-12-14
+  WYNE 94429110  WYNE                WAYNE BANCORP/DEL 1998-01-15 1998-05-14
+  YANB 98502110  YANB       YARDVILLE NATIONAL BANCORP 1996-04-18 1999-09-16
+  ZAPS 08459710  ZAPS            BERKSHIRE BANCORP INC 1999-04-15 1999-04-15
+  ZION 98970110  ZION ZIONS BANCORPORATION, NATIONAL A 2026-08-20 2026-08-20
+  ZION 98970110  ZION          ZIONS BANCORPORATION NA 2018-12-20 2018-12-20
+  ZION 98970110  ZION                    ZIONS BANCORP 1987-05-14 2016-05-19
+  ZION 98970110  ZION             ZIONS BANCORPORATION 1995-12-14 2012-02-16
+
+Candidates with quarterly EPS actuals since 2021-01-01:
+ticker  n_actuals     latest
+  NECI         25 2026-07-24
+  013S         23 2026-07-29
+  013T         23 2026-07-23
+  01QJ         23 2026-07-20
+  CE1E         23 2026-07-23
+  FFBC         23 2026-07-21
+  FFPR         23 2026-07-22
+  FFSM         23 2026-07-23
+  FIBP         23 2026-07-30
+  FINW         23 2026-07-29
+  FITB         23 2026-07-17
+  FMAO         23 2026-07-27
+  FMCB         23 2026-07-20
+  FNAC         23 2026-07-16
+  FPTB         23 2026-07-29
+  FSBW         23 2026-07-21
+  FSTA         23 2026-07-23
+  FWMC         23 2026-07-21
+  FWWB         23 2026-07-22
+  GCBC         23 2026-07-23
+  GSBC         23 2026-07-15
+  HBCP         23 2026-07-20
+  HBNC         23 2026-07-22
+  HMST         23 2026-07-29
+  KFFB         23 2026-08-11
+  MBIN         23 2026-07-28
+   MBP         23 2026-07-22
+  NARA         23 2026-07-27
+   NBN         23 2026-07-27
+  NRIM         23 2026-07-22
+  NTBY         23 2026-07-27
+  NWIN         23 2026-07-28
+  NWSB         23 2026-07-27
+  OBNK         23 2026-07-22
+  OCBI         23 2026-07-28
+   OFB         23 2026-07-21
+  OLDB         23 2026-07-22
+  OSBC         23 2026-07-22
+  PBAM         23 2026-07-16
+  PDLB         23 2026-07-27
+  PEBO         23 2026-07-21
+  PFCF         23 2026-07-23
+  PKVL         23 2026-07-15
+  QCSB         23 2026-07-24
+  RBCA         23 2026-07-24
+  RVSB         23 2026-07-28
+  SMBC         23 2026-07-22
+  SOAN         23 2026-07-23
+  SOCI         23 2026-07-21
+  STBA         23 2026-07-23
+  SYBA         23 2026-07-29
+  TBBK         23 2026-07-30
+   TBK         23 2026-07-21
+  TSBK         23 2026-07-29
+  UBCZ         23 2026-08-12
+  UNTY         23 2026-07-14
+  VNBP         23 2026-07-23
+  WALN         23 2026-07-21
+  WASH         23 2026-07-20
+   WFD         23 2026-07-28
+  WSAM         23 2026-07-16
+  WTBA         23 2026-07-23
+  ZION         23 2026-07-20
+  02AQ         23 2026-07-27
+  02DY         23 2026-07-23
+  03HC         23 2026-07-22
+  AA3O         23 2026-07-23
+  AA5G         23 2026-07-27
+  ABCB         23 2026-07-23
+  BA3T         23 2026-07-27
+  BC05         23 2026-08-03
+  BDGE         23 2026-07-23
+   BHL         23 2026-07-29
+  BNHI         23 2026-07-27
+  BPRN         23 2026-07-23
+  BSRR         23 2026-07-27
+    BY         23 2026-07-23
+  CATY         23 2026-07-22
+  CUUU         23 2026-07-23
+  CZWI         23 2026-07-27
+  EA0V         23 2026-07-28
+  EBGN         23 2026-07-22
+  EWBC         23 2026-07-21
+  FBNC         23 2026-07-22
+  CBTX         22 2026-04-28
+  NFBK         22 2026-04-20
+  BANA         21 2026-01-22
+  UBAB         21 2026-01-30
+  03HQ         21 2026-01-20
+  BLFY         21 2026-03-31
+  HNVR         20 2026-07-23
+  PVBC         20 2025-10-23
+  PL0K         20 2026-07-15
+  BRKL         19 2025-07-23
+  LFCO         19 2025-07-24
+  HONE         19 2025-07-24
+  ESSA         18 2025-05-09
+   SBT         17 2025-01-30
+  HLAN         17 2025-01-28
+  LNKB         17 2026-01-26
+  EVBN         17 2025-02-04
+  SASR         17 2025-01-28
+  TBNK         17 2025-01-31
+  WMPN         15 2025-01-15
+  02IL         15 2024-07-29
+  FBBN         15 2026-07-27
+  LBAI         14 2024-04-19
+  SCZC         14 2026-07-21
+  CATC         14 2024-04-23
+  FCBP         12 2023-10-24
+  AA3F         11 2024-04-25
+  CBNA         11 2026-07-28
+  SALB         11 2023-07-26
+  FSUN         11 2026-07-27
+  NBBK         11 2026-07-22
+  MLVF         10 2023-05-12
+  RFBI         10 2023-05-01
+  PBIB         10 2023-04-25
+  LARK          9 2026-07-29
+  GRRB          8 2022-10-17
+  FLGS          8 2022-10-26
+  RNDB          7 2022-07-27
+  JMSB          7 2026-07-22
+  05K3          7 2026-07-23
+  PBIP          6 2022-04-29
+  PBCP          5 2022-01-19
+   GWB          5 2022-01-27
+  022U          5 2022-01-28
+  FMBI          5 2022-01-18
+  ISBC          5 2022-01-26
+  00HK          4 2021-10-21
+  FCCY          4 2021-10-22
+  01S6          4 2021-10-19
+  01JE          4 2021-10-25
+  EBSB          4 2021-10-21
+  HBMD          4 2021-10-20
+  PMBC          3 2021-07-26
+  NCBN          3 2021-08-02
+   PUB          3 2021-07-28
+  RDDB          3 2021-07-23
+  BPBC          2 2021-04-22
+  027W          2 2021-04-26
+
+=== 2. Compustat formats for our banks ===
+indfmt  n_rows  n_banks
+  INDL     440       20
+comp tables with 'bank' in the name: ['bank_aacctchg', 'bank_adesind', 'bank_afnd1', 'bank_afnd2', 'bank_afnddc1', 'bank_afnddc2', 'bank_afntind', 'bank_funda', 'bank_funda_fncd', 'bank_fundq', 'bank_fundq_fncd', 'bank_iacctchg', 'bank_idesind', 'bank_ifndq', 'bank_ifndytd', 'bank_ifntq', 'bank_ifntytd', 'bank_names', 'bank_namesq']
+
+=== 3. Non-EPS measures for CHL (JPM) since 2023 ===
+ibes.statsumu_xepsus: GPS (380), DPS (371), BPS (309), CPS (45)
+ibes.detu_xepsus: GPS (2791), BPS (2024), DPS (766), EPX (205), CPS (42)
+ibes.det_xepsus: SAL (2965), NET (2909), GPS (2791), PRE (2419), BPS (2024), EBI (1896), ROA (1643), ROE (1593), DPS (766), NAV (579), EPX (205), CPS (42), OPR (13), GRM (3)
+ibes.statsum_xepsus: GPS (380), ROA (373), ROE (372), DPS (371), NET (370), NAV (368), EBI (353), SAL (344), PRE (329), BPS (309), CPS (45), OPR (39), NDT (29), GRM (9)
+=== finished 2026-10-13 19:58:05
+=== 05_wrds_pull.py rerun (I/B/E/S overrides, bank_fundq, statsum_xepsus) started 2026-10-13 19:59:10
+Loading library list...
+Done
+[ok]   compustat company: comp.company -> 20 rows
+[ok]   compustat fundq: comp.fundq -> 440 rows
+[ok]   compustat bank_fundq: comp.bank_fundq -> 660 rows
+[ok]   compustat segments: comp_segments_hist_daily.wrds_segmerged -> 1,369 rows
+[ok]   ccm link: crsp.ccmxpf_lnkhist -> 25 rows
+[ok]   crsp daily: crsp.dsf_v2 -> 25,100 rows
+[ok]   market / factors: ff.factors_daily -> 1,421 rows
+[ok]   ibes-crsp link: wrdsapps_link_crsp_ibes.ibcrsphist -> 43 rows
+I/B/E/S override: USB <NA> -> FNAC
+I/B/E/S override: KEY KEY -> SOCI
+Crosswalk: 20 companies -> reference/id_crosswalk.csv
+[ok]   ibes actuals: ibes.actu_epsus -> 580 rows
+[ok]   ibes consensus eps: ibes.statsumu_epsus -> 11,684 rows
+[ok]   ibes consensus other: ibes.statsumu_xepsus -> 38,625 rows
+[ok]   ibes consensus other (adjusted table): ibes.statsum_xepsus -> 117,098 rows
+[ok]   ibes detail: ibes.detu_epsus -> 66,879 rows
+[skip] ibes guidance: ibes_guidance.det_guidance ((psycopg2.errors.UndefinedTable) relation "ibes_guidance.det_guidance" does not exist)
+[skip] ibes guidance: tr_ibes_guidance.det_guidance ((psycopg2.errors.InsufficientPrivilege) permission denied for schema tr_ibes_guidance)
+[skip] ibes guidance: ibes.det_guidance ((psycopg2.errors.InsufficientPrivilege) permission denied for schema tr_ibes_guidance)
+[ok]   ciq gvkey link: ciq_common.wrds_gvkey -> 22 rows
+[skip] ciq transcript list: ciq_transcripts.wrds_transcript_detail ((psycopg2.errors.InsufficientPrivilege) permission denied for schema ciq_transcripts)
+[skip] ciq transcript list: ciq.wrds_transcript_detail ((psycopg2.errors.InsufficientPrivilege) permission denied for schema ciq_transcripts)
+
+=== Summary ===
+compustat company                   20  comp.company
+compustat fundq                    440  comp.fundq
+compustat bank_fundq               660  comp.bank_fundq
+compustat segments               1,369  comp_segments_hist_daily.wrds_segmerged
+ccm link                            25  crsp.ccmxpf_lnkhist
+crsp daily                      25,100  crsp.dsf_v2
+market / factors                 1,421  ff.factors_daily
+ibes-crsp link                      43  wrdsapps_link_crsp_ibes.ibcrsphist
+ibes actuals                       580  ibes.actu_epsus
+ibes consensus eps              11,684  ibes.statsumu_epsus
+ibes consensus other            38,625  ibes.statsumu_xepsus
+ibes consensus other (adjusted table)   117,098  ibes.statsum_xepsus
+ibes detail                     66,879  ibes.detu_epsus
+ibes guidance                        0  FAILED - none of the table names worked
+ciq gvkey link                      22  ciq_common.wrds_gvkey
+ciq transcript list                  0  FAILED - none of the table names worked
+=== finished 2026-10-13 19:59:18
+25/910 filings done
+50/910 filings done
+75/910 filings done
+100/910 filings done
+125/910 filings done
+150/910 filings done
+175/910 filings done
+200/910 filings done
+225/910 filings done
+250/910 filings done
+275/910 filings done
+300/910 filings done
+325/910 filings done
+350/910 filings done
+375/910 filings done
+400/910 filings done
+425/910 filings done
+450/910 filings done
+475/910 filings done
+500/910 filings done
+525/910 filings done
+550/910 filings done
+575/910 filings done
+600/910 filings done
+625/910 filings done
+650/910 filings done
+675/910 filings done
+700/910 filings done
+725/910 filings done
+750/910 filings done
+775/910 filings done
+800/910 filings done
+825/910 filings done
+850/910 filings done
+875/910 filings done
+900/910 filings done
+Done. Manifest: /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/inventory/doc_manifest.csv
+=== finished 2026-10-13 20:06:04
+=== 03 finished; 04_xbrl_facts.py started 2026-10-13 20:06:17
+JPM      19166 facts
+BAC      12434 facts
+C        25621 facts
+WFC      13735 facts
+GS       16432 facts
+MS       14945 facts
+BNY      16201 facts
+STT      12124 facts
+NTRS     13061 facts
+USB      13403 facts
+PNC      10630 facts
+TFC      12723 facts
+MTB      10995 facts
+FITB     14407 facts
+HBAN     11930 facts
+RF       11556 facts
+KEY      11616 facts
+CFG      12005 facts
+COF      11499 facts
+SCHW     10623 facts
+
+275,106 facts; 142,739 first-reported values; 3,927 later revised (see restated_values.csv)
+=== finished 2026-10-13 20:06:32
+=== 12_exhibit_map.py started 2026-10-13 20:06:55
+1066 EX-99 files -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/exhibit_map.csv
+
+Earnings 8-Ks (Item 2.02): role of each exhibit number, with counts
+  JPM   EX-99.1=release x16; EX-99.2=supplement x16
+  BAC   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=supplement x15
+  C     EX-99.1=historical_supplement x1; EX-99.1=release x16; EX-99.2=historical_supplement x1; EX-99.2=other x1; EX-99.2=supplement x15; EX-99.3=other x16
+  WFC   EX-99.1=release x16; EX-99.2=supplement x16; EX-99.3=deck x16
+  GS    EX-99.1=release x12; EX-99.1=unknown x4; EX-99.2=deck x16
+  MS    EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x4
+  BNY   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  STT   EX-99.1=deck x5; EX-99.1=release x10; EX-99.2=release x15; EX-99.3=deck x15
+  NTRS  EX-99.1=release x16; EX-99.2=deck x16; EX-99.3=release x16
+  USB   EX-99.1=release x15; EX-99.2=deck x5; EX-99.2=supplement x10; EX-99.3=deck x10
+  PNC   EX-99.1=deck x4; EX-99.1=release x15; EX-99.2=supplement x15
+  TFC   EX-99.1=deck x2; EX-99.1=release x13; EX-99.2=release x4; EX-99.2=unknown x11; EX-99.3=deck x5; EX-99.3=unknown x10
+  MTB   EX-99.1=release x14; EX-99.2=deck x9; EX-99=release x1
+  FITB  EX-99.1=release x15; EX-99.2=deck x15
+  HBAN  EX-99.1=release x2; EX-99.1=unknown x15; EX-99.2=deck x1; EX-99.2=supplement x15
+  RF    EX-99.1=release x15; EX-99.1=unknown x1; EX-99.2=supplement x15; EX-99.3=release x14; EX-99.3=unknown x1
+  KEY   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=unknown x15; EX-99.4=unknown x1
+  CFG   EX-99.1=release x15; EX-99.2=deck x14; EX-99.3=deck x1; EX-99.3=supplement x14
+  COF   EX-99.1=release x15; EX-99.2=supplement x15
+  SCHW  EX-99.1=release x12; EX-99.1=supplement x3
+
+Unknown roles: 161 (check these by hand)
+=== 12_exhibit_map.py rerun (rule order fix) 2026-10-13 20:08:31
+1066 EX-99 files -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/exhibit_map.csv
+
+Earnings 8-Ks (Item 2.02): role of each exhibit number, with counts
+  JPM   EX-99.1=release x16; EX-99.2=supplement x16
+  BAC   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=supplement x15
+  C     EX-99.1=historical_supplement x1; EX-99.1=release x16; EX-99.2=historical_supplement x1; EX-99.2=other x1; EX-99.2=supplement x15; EX-99.3=other x16
+  WFC   EX-99.1=release x16; EX-99.2=supplement x16; EX-99.3=deck x16
+  GS    EX-99.1=release x16; EX-99.2=deck x2; EX-99.2=release x14
+  MS    EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x4
+  BNY   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  STT   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  NTRS  EX-99.1=release x16; EX-99.2=deck x16; EX-99.3=historical_supplement x16
+  USB   EX-99.1=release x15; EX-99.2=deck x5; EX-99.2=supplement x10; EX-99.3=deck x10
+  PNC   EX-99.1=deck x4; EX-99.1=release x15; EX-99.2=supplement x15
+  TFC   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  MTB   EX-99.1=release x14; EX-99.2=deck x9; EX-99=release x1
+  FITB  EX-99.1=release x15; EX-99.2=deck x11; EX-99.2=release x4
+  HBAN  EX-99.1=release x16; EX-99.1=unknown x1; EX-99.2=deck x1; EX-99.2=supplement x15
+  RF    EX-99.1=release x15; EX-99.1=unknown x1; EX-99.2=supplement x15; EX-99.3=deck x15
+  KEY   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=supplement x15; EX-99.4=unknown x1
+  CFG   EX-99.1=release x15; EX-99.2=deck x14; EX-99.3=deck x1; EX-99.3=supplement x14
+  COF   EX-99.1=release x15; EX-99.2=supplement x15
+  SCHW  EX-99.1=release x14; EX-99.1=supplement x1
+
+Unknown roles: 103 (check these by hand)
+=== 12_exhibit_map.py rerun (deck titles, historical rule) 2026-10-13 20:09:39
+1066 EX-99 files -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/exhibit_map.csv
+
+Earnings 8-Ks (Item 2.02): role of each exhibit number, with counts
+  JPM   EX-99.1=release x16; EX-99.2=supplement x16
+  BAC   EX-99.1=release x15; EX-99.2=deck x11; EX-99.2=release x4; EX-99.3=supplement x15
+  C     EX-99.1=historical_supplement x1; EX-99.1=release x16; EX-99.2=other x1; EX-99.2=supplement x16; EX-99.3=other x16
+  WFC   EX-99.1=release x16; EX-99.2=release x15; EX-99.2=supplement x1; EX-99.3=deck x16
+  GS    EX-99.1=release x16; EX-99.2=deck x14; EX-99.2=release x2
+  MS    EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x4
+  BNY   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  STT   EX-99.1=deck x2; EX-99.1=release x13; EX-99.2=supplement x15; EX-99.3=deck x15
+  NTRS  EX-99.1=release x16; EX-99.2=deck x16; EX-99.3=supplement x16
+  USB   EX-99.1=release x15; EX-99.2=deck x5; EX-99.2=supplement x10; EX-99.3=deck x10
+  PNC   EX-99.1=deck x4; EX-99.1=release x15; EX-99.2=supplement x15
+  TFC   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  MTB   EX-99.1=release x14; EX-99.2=deck x9; EX-99=release x1
+  FITB  EX-99.1=release x15; EX-99.2=deck x15
+  HBAN  EX-99.1=release x17; EX-99.2=deck x1; EX-99.2=supplement x15
+  RF    EX-99.1=release x15; EX-99.1=unknown x1; EX-99.2=supplement x15; EX-99.3=deck x15
+  KEY   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=supplement x15; EX-99.4=unknown x1
+  CFG   EX-99.1=release x15; EX-99.2=deck x14; EX-99.3=deck x1; EX-99.3=supplement x14
+  COF   EX-99.1=release x15; EX-99.2=supplement x15
+  SCHW  EX-99.1=release x15
+
+Unknown roles: 101 (check these by hand)
+=== 12_exhibit_map.py rerun (two-step release titles) 2026-10-13 20:10:37
+1066 EX-99 files -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/exhibit_map.csv
+
+Earnings 8-Ks (Item 2.02): role of each exhibit number, with counts
+  JPM   EX-99.1=release x16; EX-99.2=supplement x16
+  BAC   EX-99.1=release x15; EX-99.2=deck x11; EX-99.2=release x4; EX-99.3=supplement x15
+  C     EX-99.1=historical_supplement x1; EX-99.1=release x16; EX-99.2=other x1; EX-99.2=supplement x16; EX-99.3=other x16
+  WFC   EX-99.1=release x16; EX-99.2=supplement x16; EX-99.3=deck x16
+  GS    EX-99.1=release x16; EX-99.2=deck x14; EX-99.2=release x2
+  MS    EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x4
+  BNY   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  STT   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x9; EX-99.3=supplement x6
+  NTRS  EX-99.1=release x16; EX-99.2=deck x16; EX-99.3=supplement x16
+  USB   EX-99.1=release x15; EX-99.2=deck x5; EX-99.2=supplement x10; EX-99.3=deck x10
+  PNC   EX-99.1=deck x4; EX-99.1=release x15; EX-99.2=supplement x15
+  TFC   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  MTB   EX-99.1=release x14; EX-99.2=deck x9; EX-99=release x1
+  FITB  EX-99.1=release x15; EX-99.2=deck x15
+  HBAN  EX-99.1=release x17; EX-99.2=deck x1; EX-99.2=supplement x15
+  RF    EX-99.1=release x15; EX-99.1=unknown x1; EX-99.2=supplement x15; EX-99.3=deck x15
+  KEY   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=supplement x15; EX-99.4=unknown x1
+  CFG   EX-99.1=release x15; EX-99.2=deck x14; EX-99.3=deck x1; EX-99.3=supplement x14
+  COF   EX-99.1=release x15; EX-99.2=supplement x15
+  SCHW  EX-99.1=release x15
+
+Unknown roles: 101 (check these by hand)
+=== 12_exhibit_map.py rerun (filename first, BAC/GS defaults) 2026-10-13 20:11:41
+1066 EX-99 files -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/reference/exhibit_map.csv
+
+Earnings 8-Ks (Item 2.02): role of each exhibit number, with counts
+  JPM   EX-99.1=release x16; EX-99.2=supplement x16
+  BAC   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=supplement x15
+  C     EX-99.1=historical_supplement x1; EX-99.1=release x16; EX-99.2=other x1; EX-99.2=supplement x16; EX-99.3=other x16
+  WFC   EX-99.1=release x16; EX-99.2=supplement x16; EX-99.3=deck x16
+  GS    EX-99.1=release x16; EX-99.2=deck x16
+  MS    EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x4
+  BNY   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  STT   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  NTRS  EX-99.1=release x16; EX-99.2=deck x16; EX-99.3=supplement x16
+  USB   EX-99.1=release x15; EX-99.2=deck x5; EX-99.2=supplement x10; EX-99.3=deck x10
+  PNC   EX-99.1=deck x4; EX-99.1=release x15; EX-99.2=supplement x15
+  TFC   EX-99.1=release x15; EX-99.2=supplement x15; EX-99.3=deck x15
+  MTB   EX-99.1=release x14; EX-99.2=deck x9; EX-99=release x1
+  FITB  EX-99.1=release x15; EX-99.2=deck x15
+  HBAN  EX-99.1=release x17; EX-99.2=deck x1; EX-99.2=supplement x15
+  RF    EX-99.1=release x15; EX-99.1=unknown x1; EX-99.2=supplement x15; EX-99.3=deck x15
+  KEY   EX-99.1=release x15; EX-99.2=deck x15; EX-99.3=supplement x15; EX-99.4=unknown x1
+  CFG   EX-99.1=release x15; EX-99.2=deck x14; EX-99.3=deck x1; EX-99.3=supplement x14
+  COF   EX-99.1=release x15; EX-99.2=supplement x15
+  SCHW  EX-99.1=release x15
+
+Unknown roles: 101 (check these by hand)
+=== 10_coverage.py started 2026-10-13 20:12:32
+Using exhibit roles from exhibit_map.csv (1066 files)
+!! HBAN 2025Q2: 2 release files (off-cycle 8-K? check reference/exhibit_map.csv)
+!! HBAN 2025Q3: 2 release files (off-cycle 8-K? check reference/exhibit_map.csv)
+!! NTRS 2024Q1: 2 release files (off-cycle 8-K? check reference/exhibit_map.csv)
+Letters: F=filing  R=release  S=supplement  D=deck  T=transcript  X=xbrl  C=compustat  I=ibes
+ticker   2023Q1   2023Q2   2023Q3   2023Q4   2024Q1   2024Q2   2024Q3   2024Q4   2025Q1   2025Q2   2025Q3   2025Q4   2026Q1   2026Q2   2026Q3  public_transcripts_fy2024plus
+   JPM FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI .RSD....                              5
+   BAC FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSD.XCI FRSD.XCI FRSD.XCI FRSD.XCI FRSD.XCI ........                              5
+     C FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS..XCI FRS..XCI FRS..XCI FRS...CI FRS...CI .RS.....                              5
+   WFC FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI .RSD....                              5
+    GS FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.D.XCI FR.D.XCI FR.D.XCI FR.D.XCI FR.D.XCI .R.D....                              5
+    MS FRS.TXCI FRS.TXCI FRS.TXCI FRSDT.CI FRS.TXCI FRS.TXCI FRS.TXCI FRSDT.CI FRS.TXCI FRS..XCI FRS..XCI FRSD..CI FRS..XCI FRS..XCI ........                              5
+   BNY FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI ........                              5
+   STT FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSD.XCI FRSD.XCI FRSD.XCI FRSD.XCI FRSD.XCI ........                              5
+  NTRS FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI ........                              5
+   USB FR.DTXCI FR.DTXCI FR.DTXCI FR.DT.CI FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI ........                              5
+   PNC FRS.TXCI FRS.TXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI ........                              5
+   TFC FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI ........                              5
+   MTB FR..TXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DTXCI FR.DT.CI FR.DTXCI FR.D.XCI FR.D.XCI FR.D..CI FR.D.XCI FR.D.XCI ........                              5
+  FITB FR.DTXCI FR.DTXCI FR.DTXCI FR.DT.CI FR.DTXCI FR.DTXCI FR.DTXCI FR.DT.CI FR.DTXCI FR.D.XCI FR.D.XCI FR.D..CI FR.D.XCI FR.D.XCI ........                              5
+  HBAN FRS.TXCI FRS.TXCI FRS.TXCI FRS.T.CI FRS.TXCI FRS.TXCI FRS.TXCI FRS.T.CI FRS.TXCI FRSD.XCI FRS..XCI FRS...CI FRS..XCI FRS...CI ........                              5
+    RF FRSDTXCI FRSDTXCI FRSDTXCI FRSDT.CI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI ........                              5
+   KEY FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSD.XCI FRSD.XCI FRSD.XCI FRSD.XCI FRSD.XCI ........                              5
+   CFG FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FR.DTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSDTXCI FRSD.XCI FRSD.XCI FRSD..CI FRSD.XCI FRSD.XCI ........                              5
+   COF FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS.TXCI FRS..XCI FRS..XCI FRS..XCI FRS..XCI FRS..XCI ........                              5
+  SCHW FR..TXCI FR..TXCI FR..TXCI FR..T.CI FR..TXCI FR..TXCI FR..TXCI FR..T.CI FR..TXCI FR...XCI FR...XCI FR....CI FR...XCI FR...XCI ........                              5
+
+Missing in the document window (2023Q1-2026Q2):
+missing
+deck           69
+supplement     61
+transcript    100
+=== 13_q3_archive_log.py + 14_request_for_stuart.py 2026-10-13 20:12:51
+ticker side  report      release     suppl.      deck        transcript 10-Q
+JPM    DEV   2026-10-13  2026-10-13  2026-10-13  2026-10-13  -          -
+BAC    DEV   2026-10-14  -           -           -           -          -
+C      TEST  2026-10-13  2026-10-13  2026-10-13  -           -          -
+WFC    TEST  2026-10-13  2026-10-13  2026-10-13  2026-10-13  -          -
+GS     DEV   2026-10-13  2026-10-13  -           2026-10-13  -          -
+MS     TEST  2026-10-14  -           -           -           -          -
+BNY    DEV   2026-10-15  -           -           -           -          -
+STT    TEST  2026-10-14  -           -           -           -          -
+NTRS   TEST  2026-10-21  -           -           -           -          -
+USB    DEV   2026-10-15  -           -           -           -          -
+PNC    TEST  2026-10-15  -           -           -           -          -
+TFC    DEV   2026-10-16  -           -           -           -          -
+MTB    DEV   2026-10-16  -           -           -           -          -
+FITB   TEST  2026-10-19  -           -           -           -          -
+HBAN   DEV   2026-10-22  -           -           -           -          -
+RF     TEST  2026-10-16  -           -           -           -          -
+KEY    DEV   2026-10-20  -           -           -           -          -
+CFG    TEST  2026-10-16  -           -           -           -          -
+COF    DEV   2026-10-20  -           -           -           -          -
+SCHW   TEST  2026-10-15  -           -           -           -          -
+
+Saved /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/inventory/q3_2026_archive_log.csv
+Request for Stuart (priority, document): count
+  0 held-out (development bank)    transcript  10
+  0 held-out test (test bank)      transcript  10
+  1 development                    deck        23
+  1 prior quarter for test         deck        3
+  1 prior quarter for test         transcript  10
+  2 recent history                 deck        25
+  2 recent history                 transcript  90
+
+171 rows -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/inventory/request_for_stuart.csv
+61 supplement gaps (check IR sites) -> /Users/a65911/Desktop/Fordham/Sem 3 syllabus/Quantitative Asset Mgmt Capstone/Boosted AI/Data/BoostedAI_bloomberg/wctq_banks/inventory/supplement_gaps.csv

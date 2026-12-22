@@ -1,0 +1,11 @@
+record_type,run,actual_material,expected_full_material,automatic_recall,reviewed_lower,reviewed_upper,full_material_lost,gold_only_v3,status,level,kind,full_id_suffix,retr_id_suffix,gold_id_suffix,category,topic_type,metric_or_topic,kpi,basis,likely_cause
+score,full_5Nov_verified,35,35,0.4872,0.5385,0.5897,,,verified_main_scorer_matches_pilot_runs,,,,,,,,,,,
+score,retrieval_v3,37,,0.5385,0.5385,0.5385,,,verified_main_scorer,,,,,,,,,,,
+comparison,v3_vs_5Nov_full,37,35,,,,7,"auto:019,023,032; reviewed-clear:032",do_not_adopt,,,,,,,,,,,
+,,,,,,,,,,material,lost,122,,,6,earnings-call comment,Share buybacks,,none,no v3 topic at similarity 0.6; nearby v3 buyback item is differently worded
+,,,,,,,,,,material,lost,123,,036,6,earnings-call comment,NII trajectory and over-earning,,none,no matching v3 topic; gold 036 is a plausible reviewed pair on the full run
+,,,,,,,,,,material,lost,124,,025,6,earnings-call comment,Investment banking / capital markets conditions,,none,no matching v3 topic; gold 025 is a plausible reviewed pair on the full run
+,,,,,,,,,,material,lost,125,,,7,outlook / target,"Regulatory recalibration of SLR, ECLR and CET1",,none,no matching v3 outlook topic
+,,,,,,,,,,material,lost,126,,,7,outlook / target,2025 expense outlook and investment spending,,none,"related v3 item is an analyst question (cat 8), so same-category matcher does not count it"
+,,,,,,,,,,material,lost,127,,,7,outlook / target,ROTCE target and normalized returns,,none,no matching v3 outlook topic
+,,,,,,,,,,material,lost,130,,019,8,analyst question,Competition from private-venue market makers,,none,wording differs from v3 question; gold 019 is still found automatically by v3 under a different topic

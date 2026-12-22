@@ -1,0 +1,301 @@
+ticker,quarter,bank_set,labeled,has_release,n_release_files,has_supplement,n_supplement_files,has_sec_report,sec_report_forms,n_sec_report_files,has_pipeline_deck,pipeline_deck_source,has_edgar_deck,has_boosted_deck,has_boosted_report,n_deck_files,has_transcript,transcript_sources,n_transcript_files,has_xbrl,notes
+JPM,2023Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,4,true,boosted;hf_kurry,2,true,
+JPM,2023Q2,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+JPM,2023Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+JPM,2023Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+JPM,2024Q1,dev,false,true,1,true,2,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,
+JPM,2024Q2,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+JPM,2024Q3,dev,true,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+JPM,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+JPM,2025Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,
+JPM,2025Q2,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+JPM,2025Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+JPM,2025Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted,1,false,
+JPM,2026Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+JPM,2026Q2,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+JPM,2026Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+BAC,2023Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2023Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2023Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2023Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2024Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2024Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2024Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2025Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BAC,2025Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BAC,2025Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BAC,2025Q4,dev,false,true,1,true,2,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BAC,2026Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BAC,2026Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BAC,2026Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+GS,2023Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2023Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2023Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2023Q4,dev,false,true,1,false,0,true,10-K;10-K/A,2,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2024Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2024Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2024Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2024Q4,dev,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2025Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2025Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2025Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2025Q4,dev,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2026Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2026Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+GS,2026Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs); no EDGAR supplement (EX-99.2 / role=supplement)
+BNY,2023Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2023Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2023Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2023Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2024Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2024Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2024Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2025Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+BNY,2025Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BNY,2025Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BNY,2025Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,false,
+BNY,2026Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BNY,2026Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+BNY,2026Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+USB,2023Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+USB,2023Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+USB,2023Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+USB,2023Q4,dev,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,false,no EDGAR supplement (EX-99.2 / role=supplement)
+USB,2024Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+USB,2024Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+USB,2024Q3,dev,true,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+USB,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+USB,2025Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+USB,2025Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+USB,2025Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,
+USB,2025Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted,1,false,
+USB,2026Q1,dev,false,true,1,true,2,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+USB,2026Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+USB,2026Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+TFC,2023Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+TFC,2023Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+TFC,2023Q3,dev,false,true,3,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+TFC,2023Q4,dev,false,true,2,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,false,
+TFC,2024Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+TFC,2024Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+TFC,2024Q3,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+TFC,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+TFC,2025Q1,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+TFC,2025Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+TFC,2025Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+TFC,2025Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted,1,false,
+TFC,2026Q1,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+TFC,2026Q2,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+TFC,2026Q3,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+MTB,2023Q1,dev,false,true,1,false,0,true,10-Q;10-Q/A,2,false,,true,false,false,2,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2023Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2023Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2023Q4,dev,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2024Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2024Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2024Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2024Q4,dev,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,false,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2025Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2025Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2025Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2025Q4,dev,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,2,true,boosted,1,false,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2026Q1,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2026Q2,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+MTB,2026Q3,dev,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs); no EDGAR supplement (EX-99.2 / role=supplement)
+HBAN,2023Q1,dev,false,true,1,true,1,true,10-Q,1,true,boosted,true,true,false,3,true,boosted;hf_kurry,2,true,
+HBAN,2023Q2,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+HBAN,2023Q3,dev,false,true,1,true,1,true,10-Q,1,true,boosted,true,true,false,3,true,boosted;hf_kurry,2,true,
+HBAN,2023Q4,dev,false,true,2,true,1,true,10-K,1,true,boosted,true,true,false,3,true,boosted;hf_kurry,2,false,
+HBAN,2024Q1,dev,false,true,2,true,1,true,10-Q,1,true,boosted,true,true,false,2,true,boosted;hf_kurry,2,true,
+HBAN,2024Q2,dev,false,true,1,true,1,true,10-Q,1,true,boosted,true,true,false,2,true,boosted;hf_kurry,2,true,
+HBAN,2024Q3,dev,false,true,1,true,1,true,10-Q,1,true,boosted,true,true,false,3,true,boosted;hf_kurry,2,true,
+HBAN,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,boosted,true,true,false,3,true,boosted;hf_kurry,2,false,
+HBAN,2025Q1,dev,false,true,1,true,1,true,10-Q,1,true,boosted,true,true,false,2,true,boosted;hf_kurry,2,true,
+HBAN,2025Q2,dev,false,true,2,true,1,true,10-Q,1,true,edgar,true,true,false,3,true,boosted,1,true,
+HBAN,2025Q3,dev,false,true,3,true,1,true,10-Q,1,true,boosted,true,true,false,2,true,boosted,1,true,
+HBAN,2025Q4,dev,false,true,1,true,1,true,10-K,1,true,boosted,true,true,false,3,true,boosted,1,false,
+HBAN,2026Q1,dev,false,true,1,true,1,true,10-Q,1,false,,true,false,false,2,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation)
+HBAN,2026Q2,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,false,
+HBAN,2026Q3,dev,false,true,1,true,1,true,10-Q,1,true,boosted,true,true,false,2,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+KEY,2023Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2023Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2023Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2023Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2024Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2024Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2024Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+KEY,2025Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+KEY,2025Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+KEY,2025Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,3,true,boosted,1,true,
+KEY,2025Q4,dev,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted,1,true,
+KEY,2026Q1,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,
+KEY,2026Q2,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+KEY,2026Q3,dev,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+COF,2023Q1,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2023Q2,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2023Q3,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2023Q4,dev,false,true,2,true,1,true,10-K,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2024Q1,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2024Q2,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2024Q3,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2024Q4,dev,false,true,1,true,1,true,10-K,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2025Q1,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+COF,2025Q2,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,true,
+COF,2025Q3,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,true,
+COF,2025Q4,dev,false,true,2,true,1,true,10-K,1,true,boosted,false,true,false,1,true,boosted,1,true,
+COF,2026Q1,dev,false,true,1,true,1,true,10-Q,1,false,,false,false,false,0,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation)
+COF,2026Q2,dev,false,true,1,true,1,true,10-Q,1,false,,false,false,false,0,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation)
+COF,2026Q3,dev,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+C,2023Q1,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2023Q2,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2023Q3,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2023Q4,test,false,true,1,true,1,true,10-K,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2024Q1,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2024Q2,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2024Q4,test,false,true,1,true,1,true,10-K,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2025Q1,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+C,2025Q2,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,true,
+C,2025Q3,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,true,
+C,2025Q4,test,false,true,1,true,1,true,10-K,1,true,boosted,false,true,false,1,true,boosted,1,true,
+C,2026Q1,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,false,
+C,2026Q2,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,false,
+C,2026Q3,test,true,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+WFC,2023Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+WFC,2023Q2,test,false,true,1,true,1,true,10-Q;10-Q/A,2,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+WFC,2023Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+WFC,2023Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+WFC,2024Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+WFC,2024Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+WFC,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+WFC,2024Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+WFC,2025Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+WFC,2025Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+WFC,2025Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+WFC,2025Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,false,
+WFC,2026Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+WFC,2026Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+WFC,2026Q3,test,true,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+MS,2023Q1,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+MS,2023Q2,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+MS,2023Q3,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+MS,2023Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,true,false,2,true,boosted;hf_kurry,2,false,
+MS,2024Q1,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+MS,2024Q2,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+MS,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+MS,2024Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,true,false,2,true,boosted;hf_kurry,2,false,
+MS,2025Q1,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted;hf_kurry,2,true,
+MS,2025Q2,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,true,
+MS,2025Q3,test,false,true,1,true,1,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,true,
+MS,2025Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,true,false,2,true,boosted,1,false,
+MS,2026Q1,test,false,true,1,true,1,true,10-Q,1,false,,false,false,false,0,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation)
+MS,2026Q2,test,false,true,1,true,1,true,10-Q,1,false,,false,false,false,0,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation)
+MS,2026Q3,test,true,true,1,true,1,true,10-Q,1,false,,false,false,false,0,true,boosted,1,false,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+STT,2023Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+STT,2023Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+STT,2023Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+STT,2023Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,false,
+STT,2024Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+STT,2024Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+STT,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+STT,2024Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,false,
+STT,2025Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+STT,2025Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+STT,2025Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+STT,2025Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,true,
+STT,2026Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+STT,2026Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+STT,2026Q3,test,true,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+NTRS,2023Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,
+NTRS,2023Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+NTRS,2023Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+NTRS,2023Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+NTRS,2024Q1,test,false,true,2,true,2,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,
+NTRS,2024Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+NTRS,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+NTRS,2024Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+NTRS,2025Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+NTRS,2025Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+NTRS,2025Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+NTRS,2025Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted,1,false,
+NTRS,2026Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,
+NTRS,2026Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+NTRS,2026Q3,test,true,true,3,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+PNC,2023Q1,test,false,true,1,true,1,true,10-Q,1,false,,false,false,false,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation)
+PNC,2023Q2,test,false,true,1,true,1,true,10-Q,1,false,,false,false,false,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation)
+PNC,2023Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,
+PNC,2023Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,false,
+PNC,2024Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+PNC,2024Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+PNC,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+PNC,2024Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+PNC,2025Q1,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+PNC,2025Q2,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+PNC,2025Q3,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,
+PNC,2025Q4,test,false,true,2,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,false,
+PNC,2026Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+PNC,2026Q2,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+PNC,2026Q3,test,true,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+FITB,2023Q1,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2023Q2,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2023Q3,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2023Q4,test,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,false,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2024Q1,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2024Q2,test,false,true,2,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2024Q3,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2024Q4,test,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,false,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2025Q1,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,3,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2025Q2,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2025Q3,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,4,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2025Q4,test,false,true,1,false,0,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,false,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2026Q1,test,false,true,2,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2026Q2,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,2,true,boosted,1,true,no EDGAR supplement (EX-99.2 / role=supplement)
+FITB,2026Q3,test,true,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs); no EDGAR supplement (EX-99.2 / role=supplement)
+RF,2023Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+RF,2023Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+RF,2023Q3,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+RF,2023Q4,test,false,true,2,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,false,
+RF,2024Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+RF,2024Q2,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+RF,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+RF,2024Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+RF,2025Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+RF,2025Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+RF,2025Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+RF,2025Q4,test,false,true,2,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,false,
+RF,2026Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+RF,2026Q2,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+RF,2026Q3,test,true,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+CFG,2023Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+CFG,2023Q2,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+CFG,2023Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+CFG,2023Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+CFG,2024Q1,test,false,true,1,false,0,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,no EDGAR supplement (EX-99.2 / role=supplement)
+CFG,2024Q2,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+CFG,2024Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,2,true,boosted;hf_kurry,2,true,
+CFG,2024Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+CFG,2025Q1,test,false,true,2,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted;hf_kurry,2,true,
+CFG,2025Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+CFG,2025Q3,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+CFG,2025Q4,test,false,true,1,true,1,true,10-K,1,true,edgar,true,false,false,1,true,boosted,1,false,
+CFG,2026Q1,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+CFG,2026Q2,test,false,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,true,
+CFG,2026Q3,test,true,true,1,true,1,true,10-Q,1,true,edgar,true,false,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs)
+SCHW,2023Q1,test,false,true,1,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2023Q2,test,false,true,1,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2023Q3,test,false,true,1,false,0,true,10-Q,1,false,,false,false,false,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2023Q4,test,false,true,1,false,0,true,10-K,1,false,,false,false,false,0,true,boosted;hf_kurry,2,false,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2024Q1,test,false,true,2,false,0,true,10-Q,1,false,,false,false,false,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2024Q2,test,false,true,1,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2024Q3,test,false,true,2,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2024Q4,test,false,true,2,false,0,true,10-K,1,false,,false,false,true,0,true,boosted;hf_kurry,2,false,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2025Q1,test,false,true,1,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted;hf_kurry,2,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2025Q2,test,false,true,1,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2025Q3,test,false,true,2,false,0,true,10-Q,1,false,,true,false,true,1,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2025Q4,test,false,true,3,false,0,true,10-K,1,false,,false,false,true,0,true,boosted,1,false,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2026Q1,test,false,true,1,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2026Q2,test,false,true,1,false,0,true,10-Q,1,false,,false,false,true,0,true,boosted,1,true,no pipeline earnings deck (no same-day EDGAR deck and no Boosted presentation); a Boosted report file exists but is not used as the quarterly earnings deck; no EDGAR supplement (EX-99.2 / role=supplement)
+SCHW,2026Q3,test,true,true,1,false,0,true,10-Q,1,true,boosted,false,true,false,1,true,boosted,1,false,no XBRL extract for 2026Q3 (frozen company-facts file predates these 10-Qs); no EDGAR supplement (EX-99.2 / role=supplement)

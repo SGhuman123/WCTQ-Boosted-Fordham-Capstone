@@ -1,0 +1,54 @@
+item_id,item_type,name,query,doc_types,k,method
+M01,metric,total_net_revenue,total net revenue reported and managed basis quarter,release|supplement,4,hybrid
+M02,metric,nii,net interest income quarter,release|supplement,4,hybrid
+M03,metric,nii_ex_markets,net interest income excluding Markets NII ex-Markets,release|supplement|deck,4,hybrid
+M04,metric,noninterest_income,noninterest revenue noninterest income,release|supplement,3,hybrid
+M05,metric,noninterest_expense,noninterest expense total expense,release|supplement,4,hybrid
+M06,metric,ppnr,pre-provision profit,release|supplement,3,hybrid
+M07,metric,provision,provision for credit losses net reserve build release,release|supplement,4,hybrid
+M08,metric,pretax_income,income before income tax expense,release|supplement,3,hybrid
+M09,metric,net_income,net income quarter,release|supplement,3,hybrid
+M10,metric,eps_diluted,earnings per share diluted,release|supplement,3,hybrid
+M11,metric,eps_adjusted,adjusted EPS excluding significant items,release|deck,3,hybrid
+M12,metric,ib_fees,investment banking fees,release|supplement,3,hybrid
+M13,metric,markets_revenue,Markets revenue total markets,release|supplement,3,hybrid
+M14,metric,fixed_income_markets,Fixed Income Markets revenue,release|supplement,3,hybrid
+M15,metric,equity_markets,Equity Markets revenue,release|supplement,3,hybrid
+M16,metric,nim,net interest margin net yield on interest-earning assets,release|supplement,3,hybrid
+M17,metric,efficiency_ratio,overhead ratio efficiency ratio,release|supplement,3,hybrid
+M18,metric,rotce,return on tangible common equity ROTCE,release|supplement,3,hybrid
+M19,metric,roe,return on common equity ROE,release|supplement,3,hybrid
+M20,metric,deposit_cost,cost of deposits rate paid on interest-bearing deposits,supplement|transcript,3,hybrid
+M21,metric,tbvps,tangible book value per share,release|supplement,3,hybrid
+M22,metric,avg_loans,average loans,release|supplement,3,hybrid
+M23,metric,avg_deposits,average deposits,release|supplement,3,hybrid
+M24,metric,period_end_loans,period-end loans total loans,release|supplement,3,hybrid
+M25,metric,period_end_deposits,period-end deposits total deposits,release|supplement,3,hybrid
+M26,metric,acl,allowance for credit losses allowance for loan losses,release|supplement,3,hybrid
+M27,metric,acl_ratio,allowance for loan losses to retained loans ratio,supplement,3,hybrid
+M28,metric,nco,net charge-offs,release|supplement,3,hybrid
+M29,metric,nco_ratio,net charge-off rate,release|supplement,3,hybrid
+M30,metric,npl,nonperforming assets nonaccrual loans,release|supplement,3,hybrid
+M31,metric,card_nco_rate,Card Services net charge-off rate,release|supplement|deck,3,hybrid
+M32,metric,card_delinquency_30plus,credit card 30+ day delinquency rate,supplement,3,hybrid
+M33,metric,cet1_ratio,CET1 capital ratio Standardized,release|supplement|deck,3,hybrid
+M34,metric,slr,supplementary leverage ratio SLR,release|supplement,3,hybrid
+M35,metric,buybacks,common stock repurchases share buybacks,release|supplement|transcript,3,hybrid
+M36,metric,dividend_per_share,cash dividends declared per common share,release|supplement,3,hybrid
+M37,metric,auc_a,assets under custody client assets custody,release|supplement,3,hybrid
+M38,metric,aum,assets under management AUM,release|supplement,3,hybrid
+M39,metric,client_assets,client assets,release|supplement,3,hybrid
+M40,metric,net_new_assets,net inflows long-term net flows net new assets,release|supplement,3,hybrid
+M41,metric,segment_revenue,segment net revenue CCB CIB AWM Corporate,release|supplement,5,hybrid
+M42,metric,segment_net_income,segment net income by line of business,release|supplement,4,hybrid
+M43,metric,notable_item,significant items notable items one-time gains losses,release|deck|transcript,4,hybrid
+M44,metric,other,headline results highlights quarter,release|deck,3,hybrid
+G01,guidance,nii_guidance,outlook full-year net interest income guidance,deck|transcript,5,hybrid
+G02,guidance,nii_ex_markets_guidance,outlook NII ex-Markets expected full year,deck|transcript,4,hybrid
+G03,guidance,expense_guidance,outlook adjusted expense full year expected,deck|transcript,4,hybrid
+G04,guidance,card_nco_guidance,outlook card net charge-off rate expected,deck|transcript,4,hybrid
+G05,guidance,next_year_outlook,next year outlook expectations 2025 NII expense,deck|transcript,4,hybrid
+G06,guidance,capital_buyback_outlook,capital buybacks outlook excess capital Basel III endgame,transcript|deck,4,hybrid
+G07,guidance,credit_outlook,credit normalization outlook reserve consumer health,transcript,4,hybrid
+N01,narrative,management_commentary,CEO remarks economy outlook geopolitical risks,release|transcript,4,hybrid
+N02,narrative,analyst_questions,analyst question on guidance deposits NII trajectory,transcript,5,hybrid

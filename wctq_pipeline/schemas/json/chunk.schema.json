@@ -1,0 +1,75 @@
+{
+  "properties": {
+    "chunk_id": {
+      "description": "unique and stable: <doc_id>#<running number>",
+      "title": "Chunk Id",
+      "type": "string"
+    },
+    "doc_id": {
+      "description": "doc_id from inventory/doc_manifest.csv, or the transcript doc_id",
+      "title": "Doc Id",
+      "type": "string"
+    },
+    "ticker": {
+      "title": "Ticker",
+      "type": "string"
+    },
+    "quarter": {
+      "description": "calendar quarter the document reports on, e.g. 2024Q3",
+      "title": "Quarter",
+      "type": "string"
+    },
+    "doc_type": {
+      "enum": [
+        "release",
+        "supplement",
+        "deck",
+        "10q",
+        "10k",
+        "transcript",
+        "other"
+      ],
+      "title": "Doc Type",
+      "type": "string"
+    },
+    "section": {
+      "default": "",
+      "description": "nearest heading, table title or transcript part",
+      "title": "Section",
+      "type": "string"
+    },
+    "page": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "page number if the source has pages, else None",
+      "title": "Page"
+    },
+    "is_table": {
+      "default": false,
+      "title": "Is Table",
+      "type": "boolean"
+    },
+    "text": {
+      "description": "chunk text; table rows as 'cell | cell | cell', one row per line",
+      "title": "Text",
+      "type": "string"
+    }
+  },
+  "required": [
+    "chunk_id",
+    "doc_id",
+    "ticker",
+    "quarter",
+    "doc_type",
+    "text"
+  ],
+  "title": "Chunk",
+  "type": "object"
+}

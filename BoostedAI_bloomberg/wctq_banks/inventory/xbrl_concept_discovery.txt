@@ -1,0 +1,97 @@
+===== InterestIncomeExpenseNet
+concept
+InterestIncomeExpenseNet    20
+===== InterestAndDividendIncome
+concept
+InterestAndDividendIncomeOperating                   18
+OtherInterestAndDividendIncome                       11
+InterestAndDividendIncomeSecurities                   7
+InterestAndDividendIncomeSecuritiesHeldToMaturity     4
+===== InterestExpense
+concept
+InterestExpenseOperating       20
+InterestExpense                20
+NoninterestExpense             20
+InterestExpenseDeposits        19
+OtherNoninterestExpense        18
+InterestExpenseLongTermDebt    15
+===== NoninterestIncome
+concept
+NoninterestIncome                        19
+NoninterestIncomeOtherOperatingIncome    10
+NoninterestIncomeOther                    9
+===== NoninterestExpense
+concept
+NoninterestExpense         20
+OtherNoninterestExpense    18
+===== Provision
+concept
+DeferredTaxAssetsTaxDeferredExpenseReservesAndAccrualsProvisionForLoanLosses    15
+InterestIncomeExpenseAfterProvisionForLoanLoss                                  13
+ProvisionForLoanLeaseAndOtherLosses                                              9
+ProvisionForLoanLossesExpensed                                                   5
+ProvisionForLoanAndLeaseLosses                                                   2
+TaxAdjustmentsSettlementsAndUnusualProvisions                                    2
+===== ChargeOff
+Series([], )
+===== Deposits
+concept
+Deposits                                   20
+InterestExpenseDeposits                    19
+IncreaseDecreaseInDeposits                 18
+InterestBearingDepositsInBanks             17
+TimeDeposits                               17
+TimeDepositsAtOrAboveFDICInsuranceLimit     9
+===== LoansAndLeases
+concept
+InterestAndFeeIncomeLoansAndLeases                   16
+TransferOfPortfolioLoansAndLeasesToHeldForSale1       8
+LoansAndLeasesReceivableImpairedCommitmentToLend      8
+PaymentsToAcquireLoansAndLeasesHeldForInvestment      6
+PaymentsForProceedsFromLoansAndLeases                 5
+InterestAndFeeIncomeLoansAndLeasesHeldInPortfolio     5
+===== FinancingReceivable
+concept
+FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest            18
+FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss      17
+FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss       16
+FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff    16
+FinancingReceivableExcludingAccruedInterestCreditLossExpenseReversal         14
+FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossRecovery    13
+===== Allowance
+concept
+DeferredTaxAssetsValuationAllowance                                                18
+FinancingReceivableAllowanceForCreditLossExcludingAccruedInterest                  18
+FinancingReceivableExcludingAccruedInterestBeforeAllowanceForCreditLoss            17
+FinancingReceivableExcludingAccruedInterestAllowanceForCreditLossWriteoff          16
+FinancingReceivableExcludingAccruedInterestAfterAllowanceForCreditLoss             16
+DebtSecuritiesHeldToMaturityExcludingAccruedInterestAfterAllowanceForCreditLoss    15
+===== Tier1
+Series([], )
+===== TierOne
+concept
+TierOneLeverageCapitalRequiredForCapitalAdequacyToAverageAssets          8
+TierOneRiskBasedCapitalRequiredForCapitalAdequacyToRiskWeightedAssets    7
+CommonEquityTierOneCapital                                               6
+TierOneLeverageCapitalToAverageAssets                                    6
+TierOneRiskBasedCapital                                                  6
+TierOneRiskBasedCapitalToRiskWeightedAssets                              5
+===== CommonEquityTier
+concept
+CommonEquityTierOneCapital                                                         6
+CommonEquityTierOneCapitalRatio                                                    4
+BankingRegulationCommonEquityTierOneRiskBasedCapitalRatioCapitalAdequacyMinimum    2
+BankingRegulationCommonEquityTierOneRiskBasedCapitalRatioWellCapitalizedMinimum    1
+CommonEquityTierOneCapitalRequiredForCapitalAdequacy                               1
+===== RiskWeighted
+concept
+CapitalRequiredForCapitalAdequacyToRiskWeightedAssets                     7
+TierOneRiskBasedCapitalRequiredForCapitalAdequacyToRiskWeightedAssets     7
+CapitalToRiskWeightedAssets                                               5
+TierOneRiskBasedCapitalToRiskWeightedAssets                               5
+CapitalRequiredToBeWellCapitalizedToRiskWeightedAssets                    3
+TierOneRiskBasedCapitalRequiredToBeWellCapitalizedToRiskWeightedAssets    2
+===== Revenues
+concept
+Revenues                        13
+RevenuesNetOfInterestExpense     5

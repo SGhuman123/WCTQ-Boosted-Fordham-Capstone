@@ -1,0 +1,14 @@
+pair,ticker,quarter,labeler,reconciled_gold,rubric,original_path,handoff_path,n_rows,n_material,n_high_priority
+JPM_2024Q3,JPM,2024Q3,gold,true,v2.1 (reconciled),labels/JPM_2024Q3/gold.csv,handoff/labels/JPM_2024Q3_gold.csv,39,39,10
+USB_2024Q3,USB,2024Q3,an,false,v2.x (no reconciled gold),labels/USB_2024Q3/an.csv,handoff/labels/USB_2024Q3_an.csv,19,19,4
+USB_2024Q3,USB,2024Q3,aryan,false,v2.x (no reconciled gold),labels/USB_2024Q3/aryan.csv,handoff/labels/USB_2024Q3_aryan.csv,35,29,6
+C_2026Q3,C,2026Q3,james,false,v2.2,labels/C_2026Q3/james.csv,handoff/labels/C_2026Q3_james.csv,59,44,10
+WFC_2026Q3,WFC,2026Q3,james,false,v2.2,labels/WFC_2026Q3/james.csv,handoff/labels/WFC_2026Q3_james.csv,55,41,8
+PNC_2026Q3,PNC,2026Q3,james,false,v2.2,labels/PNC_2026Q3/james.csv,handoff/labels/PNC_2026Q3_james.csv,49,36,10
+FITB_2026Q3,FITB,2026Q3,james,false,v2.2,labels/FITB_2026Q3/james.csv,handoff/labels/FITB_2026Q3_james.csv,63,39,10
+MS_2026Q3,MS,2026Q3,aryan,false,v2.2,labels/MS_2026Q3/aryan.csv,handoff/labels/MS_2026Q3_aryan.csv,25,24,5
+STT_2026Q3,STT,2026Q3,aryan,false,v2.2,labels/STT_2026Q3/aryan.csv,handoff/labels/STT_2026Q3_aryan.csv,20,16,4
+NTRS_2026Q3,NTRS,2026Q3,aryan,false,v2.2,labels/NTRS_2026Q3/aryan.csv,handoff/labels/NTRS_2026Q3_aryan.csv,23,22,7
+SCHW_2026Q3,SCHW,2026Q3,aryan,false,v2.2,labels/SCHW_2026Q3/aryan.csv,handoff/labels/SCHW_2026Q3_aryan.csv,17,13,4
+RF_2026Q3,RF,2026Q3,an,false,v2.2,labels/RF_2026Q3/an.csv,handoff/labels/RF_2026Q3_an.csv,25,23,3
+CFG_2026Q3,CFG,2026Q3,an,false,v2.2,labels/CFG_2026Q3/an.csv,handoff/labels/CFG_2026Q3_an.csv,25,22,3

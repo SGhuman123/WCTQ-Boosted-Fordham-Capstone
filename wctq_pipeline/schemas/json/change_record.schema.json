@@ -1,0 +1,218 @@
+{
+  "$defs": {
+    "Basis": {
+      "enum": [
+        "qoq",
+        "yoy",
+        "guidance",
+        "consensus",
+        "none"
+      ],
+      "title": "Basis",
+      "type": "string"
+    },
+    "Citation": {
+      "properties": {
+        "doc_id": {
+          "description": "doc_id from inventory/doc_manifest.csv, or the transcript doc_id",
+          "title": "Doc Id",
+          "type": "string"
+        },
+        "location": {
+          "default": "",
+          "description": "page, section, table or chunk_id inside the document",
+          "title": "Location",
+          "type": "string"
+        }
+      },
+      "required": [
+        "doc_id"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "Confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "title": "Confidence",
+      "type": "string"
+    },
+    "Direction": {
+      "enum": [
+        "up",
+        "down",
+        "flat",
+        "beat",
+        "miss",
+        "in_line",
+        "raised",
+        "lowered",
+        "initiated",
+        "withdrawn",
+        "narrowed",
+        "widened",
+        "reaffirmed",
+        "added",
+        "dropped",
+        "redefined",
+        "emerged",
+        "disappeared",
+        "shift",
+        "na"
+      ],
+      "title": "Direction",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "change_id": {
+      "description": "unique within a file, e.g. JPM_2024Q3_system_007",
+      "title": "Change Id",
+      "type": "string"
+    },
+    "ticker": {
+      "title": "Ticker",
+      "type": "string"
+    },
+    "quarter": {
+      "description": "calendar quarter of the results, e.g. 2024Q3",
+      "title": "Quarter",
+      "type": "string"
+    },
+    "source": {
+      "description": "system, b1, b2, or human:<name>",
+      "title": "Source",
+      "type": "string"
+    },
+    "category": {
+      "maximum": 11,
+      "minimum": 1,
+      "title": "Category",
+      "type": "integer"
+    },
+    "metric_or_topic": {
+      "description": "what changed, in words, e.g. 'Net interest income' or 'Office CRE'",
+      "title": "Metric Or Topic",
+      "type": "string"
+    },
+    "kpi": {
+      "default": "",
+      "description": "canonical KPI key from the bank template, blank for narrative items",
+      "title": "Kpi",
+      "type": "string"
+    },
+    "basis": {
+      "$ref": "#/$defs/Basis"
+    },
+    "direction": {
+      "$ref": "#/$defs/Direction"
+    },
+    "size": {
+      "default": "",
+      "description": "size as text in the source's own units, e.g. '+3%' or '+12 bp'",
+      "title": "Size",
+      "type": "string"
+    },
+    "size_value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "size as a number, in size_unit",
+      "title": "Size Value"
+    },
+    "size_unit": {
+      "default": "",
+      "description": "pct, bp, usd, usd_per_share, count",
+      "title": "Size Unit",
+      "type": "string"
+    },
+    "current_value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Current Value"
+    },
+    "prior_value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Prior Value"
+    },
+    "value_unit": {
+      "default": "",
+      "description": "unit of current_value/prior_value: usd, pct, usd_per_share, ...",
+      "title": "Value Unit",
+      "type": "string"
+    },
+    "citations": {
+      "items": {
+        "$ref": "#/$defs/Citation"
+      },
+      "title": "Citations",
+      "type": "array"
+    },
+    "confidence": {
+      "$ref": "#/$defs/Confidence",
+      "default": "medium"
+    },
+    "material": {
+      "default": true,
+      "title": "Material",
+      "type": "boolean"
+    },
+    "abstained": {
+      "default": false,
+      "title": "Abstained",
+      "type": "boolean"
+    },
+    "abstain_reason": {
+      "default": "",
+      "title": "Abstain Reason",
+      "type": "string"
+    },
+    "comparability_flag": {
+      "default": "",
+      "description": "merger, recast, basis difference, ...",
+      "title": "Comparability Flag",
+      "type": "string"
+    },
+    "notes": {
+      "default": "",
+      "title": "Notes",
+      "type": "string"
+    }
+  },
+  "required": [
+    "change_id",
+    "ticker",
+    "quarter",
+    "source",
+    "category",
+    "metric_or_topic",
+    "basis",
+    "direction"
+  ],
+  "title": "ChangeRecord",
+  "type": "object"
+}

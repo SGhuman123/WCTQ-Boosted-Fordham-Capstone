@@ -1,0 +1,42 @@
+Loading library list...
+Done
+[ok]   compustat company: comp.company -> 20 rows
+[ok]   compustat fundq: comp.fundq -> 440 rows
+[ok]   compustat bank_fundq: comp.bank_fundq -> 660 rows
+[ok]   compustat segments: comp_segments_hist_daily.wrds_segmerged -> 1,369 rows
+[ok]   ccm link: crsp.ccmxpf_lnkhist -> 25 rows
+[ok]   crsp daily: crsp.dsf_v2 -> 25,100 rows
+[ok]   market / factors: ff.factors_daily -> 1,421 rows
+[ok]   ibes-crsp link: wrdsapps_link_crsp_ibes.ibcrsphist -> 43 rows
+I/B/E/S override: USB <NA> -> FNAC
+I/B/E/S override: KEY KEY -> SOCI
+Crosswalk: 20 companies -> reference/id_crosswalk.csv
+[ok]   ibes actuals: ibes.actu_epsus -> 580 rows
+[ok]   ibes consensus eps: ibes.statsumu_epsus -> 11,684 rows
+[ok]   ibes consensus other: ibes.statsumu_xepsus -> 38,625 rows
+[ok]   ibes consensus other (adjusted table): ibes.statsum_xepsus -> 117,098 rows
+[ok]   ibes detail: ibes.detu_epsus -> 66,879 rows
+[skip] ibes guidance: ibes_guidance.det_guidance ((psycopg2.errors.UndefinedTable) relation "ibes_guidance.det_guidance" does not exist)
+[skip] ibes guidance: tr_ibes_guidance.det_guidance ((psycopg2.errors.InsufficientPrivilege) permission denied for schema tr_ibes_guidance)
+[skip] ibes guidance: ibes.det_guidance ((psycopg2.errors.InsufficientPrivilege) permission denied for schema tr_ibes_guidance)
+[ok]   ciq gvkey link: ciq_common.wrds_gvkey -> 22 rows
+[skip] ciq transcript list: ciq_transcripts.wrds_transcript_detail ((psycopg2.errors.InsufficientPrivilege) permission denied for schema ciq_transcripts)
+[skip] ciq transcript list: ciq.wrds_transcript_detail ((psycopg2.errors.InsufficientPrivilege) permission denied for schema ciq_transcripts)
+
+=== Summary ===
+compustat company                   20  comp.company
+compustat fundq                    440  comp.fundq
+compustat bank_fundq               660  comp.bank_fundq
+compustat segments               1,369  comp_segments_hist_daily.wrds_segmerged
+ccm link                            25  crsp.ccmxpf_lnkhist
+crsp daily                      25,100  crsp.dsf_v2
+market / factors                 1,421  ff.factors_daily
+ibes-crsp link                      43  wrdsapps_link_crsp_ibes.ibcrsphist
+ibes actuals                       580  ibes.actu_epsus
+ibes consensus eps              11,684  ibes.statsumu_epsus
+ibes consensus other            38,625  ibes.statsumu_xepsus
+ibes consensus other (adjusted table)   117,098  ibes.statsum_xepsus
+ibes detail                     66,879  ibes.detu_epsus
+ibes guidance                        0  FAILED - none of the table names worked
+ciq gvkey link                      22  ciq_common.wrds_gvkey
+ciq transcript list                  0  FAILED - none of the table names worked

@@ -1,0 +1,11 @@
+pydantic>=2.7
+anthropic>=1.0
+pandas
+pyarrow
+beautifulsoup4
+lxml
+# retrieval (Aryan, task 6.1); without them search falls back to BM25
+sentence-transformers
+faiss-cpu
+jsonschema
+openpyxl

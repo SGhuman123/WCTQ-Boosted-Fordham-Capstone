@@ -1,0 +1,23 @@
+library,purpose,readable,example_table
+comp,"Compustat quarterly fundamentals (fundq), company header",yes,aco_amda
+comp_segments_hist,Compustat historical segments,not visible,
+comp_segments_hist_daily,Compustat segments (daily-updated version),yes,names_seg
+compsnap,Compustat Snapshot = point-in-time / as-first-reported,not visible,
+comp_snapshot,Compustat Snapshot (alternate library name),not visible,
+crsp,CRSP prices and returns; CCM link table,yes,acti
+crsp_a_ccm,CRSP-Compustat merged link table,yes,ccm_lookup
+ibes,"I/B/E/S consensus, actuals, announcement dates",yes,act_epsint
+tr_ibes,I/B/E/S (alternate library name),yes,act_epsint
+ibes_guidance,I/B/E/S Guidance (management guidance history),not visible,
+tr_ibes_guidance,I/B/E/S Guidance (alternate library name),not visible,
+ciq,"Capital IQ (company IDs, key developments)",yes,chars
+ciq_transcripts,Capital IQ Transcripts = the main data gap,not visible,
+ciq_common,Capital IQ common tables incl. gvkey links,yes,chars
+ciq_keydev,"Capital IQ Key Developments (events, guidance flags)",not visible,
+optionm,OptionMetrics (implied move around earnings) - optional,not visible,
+optionm_all,OptionMetrics (alternate library name) - optional,not visible,
+ravenpack,RavenPack news analytics - optional,not visible,
+rpna,RavenPack (alternate library name) - optional,not visible,
+wrdsapps,WRDS linking tables (IBES-CRSP link),yes,_eq_2_bm_
+wrdsapps_link_crsp_ibes,IBES-CRSP link (newer library name),yes,ibcrsphist
+ff,Fama-French factors,yes,factors_china
